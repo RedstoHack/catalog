@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Apps catalog</title>
+  <script>
+    /* Theme and language are resolved before first paint to avoid flashing. */
+    (function () {
+      var theme = null, lang = null;
+      try { theme = localStorage.getItem("theme"); lang = localStorage.getItem("lang"); } catch (e) {}
+      if (theme !== "dark" && theme !== "light") {
+        theme = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      if (lang !== "ru" && lang !== "en") {
+        lang = /^ru\b/i.test(navigator.language || "") ? "ru" : "en";
+      }
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.lang = lang;
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/" id="brand"></a>
+    <div class="tools">
+      <button class="icon-btn lang-btn" id="lang-btn" type="button"></button>
+      <button class="icon-btn" id="theme-btn" type="button"></button>
+      <a class="icon-btn" id="gh-link" href="https://github.com/RedstoHack/catalog" rel="noopener" aria-label="GitHub" title="GitHub" hidden></a>
+    </div>
+  </header>
+
+  <main id="app" aria-live="polite">
+    <p class="muted center">…</p>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

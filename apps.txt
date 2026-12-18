@@ -1,0 +1,59 @@
+# ---------------------------------------------------------------------------
+#  Repository list. One repository per line, comma-separated fields:
+#
+#     repository_url, Name, Section
+#
+#  - Name    is also the folder with images: apps/<Name>/
+#  - Section is one of: Encryption, Communication, Tools (see config.json;
+#            the Russian names are accepted too)
+#  - Line order = app order on the site and inside the archives
+#  - Empty lines and lines starting with # are ignored
+# ---------------------------------------------------------------------------
+
+# -- Encryption
+https://github.com/Kunzisoft/KeePassDX, KeePassDX, Encryption
+https://github.com/keepassxreboot/keepassxc, KeePassXC, Encryption
+https://github.com/beemdevelopment/Aegis, Aegis, Encryption
+https://github.com/hardcore-sushi/DroidFS, DroidFS, Encryption
+https://github.com/umutcamliyurt/DroidCrypt, DroidCrypt, Encryption
+https://github.com/ElCruncharino/mage, Mage, Encryption
+https://github.com/norsehorse-dev/AgePonyAndroid, AgePony, Encryption
+https://github.com/R00tedbrain/Encrypt-Decrypt-AndroidAPK, Encrypt-Decrypt APK, Encryption
+https://github.com/swisslite/Kryptos, Kryptos, Encryption
+https://github.com/FiloSottile/age, age, Encryption
+
+# -- Communication
+https://github.com/2dust/v2rayNG, v2rayNG, Communication
+https://github.com/2dust/v2rayN, v2rayN, Communication
+https://github.com/MatsuriDayo/NekoBoxForAndroid, NekoBox, Communication
+https://github.com/hiddify/hiddify-app, Hiddify, Communication
+https://github.com/throneproj/ThroneForAndroid, Throne, Communication
+https://github.com/KaringX/karing, Karing, Communication
+https://github.com/SaeedDev94/Xray, Xray Android, Communication
+https://github.com/wgtunnel/android, WG Tunnel, Communication
+https://github.com/amnezia-vpn/amnezia-client, AmneziaVPN, Communication
+https://github.com/Gedsh/InviZible, InviZible Pro, Communication
+https://github.com/romanvht/ByeByeDPI, ByeByeDPI, Communication
+https://github.com/dovecoteescapee/ByeDPIAndroid, ByeDPI Android, Communication
+https://github.com/ttrroyy/Rawline, Rawline, Communication
+https://github.com/ttrroyy/RawlineMobile, Rawline Mobile, Communication
+https://github.com/p1neappleXpress/OpenFluxAndroid, OpenFlux Android, Communication
+https://github.com/damnurmum/OpenFlux-Android, OpenFlux App, Communication
+https://github.com/ghostlane-project/ghostlane, Ghostlane, Communication
+https://github.com/Memosik/LetsTune, LetsTune, Communication
+https://github.com/lesovoi53/tuna-vpn, TUNA VPN, Communication
+https://github.com/Oleglog/OlConnect, OlConnect, Communication
+https://github.com/ttrroyy/MRTT, MRTT, Communication
+https://github.com/alananisimov/olcbox, Olcbox, Communication
+https://github.com/telegramdesktop/tdesktop, Telegram Desktop, Communication
+https://github.com/AyuGram/AyuGramDesktop, AyuGram Desktop, Communication
+https://github.com/session-foundation/session-android, Session, Communication
+https://github.com/simplex-chat/simplex-chat, SimpleX Chat, Communication
+https://github.com/element-hq/element-x-android, Element X, Communication
+https://github.com/deltachat/deltachat-android, Delta Chat, Communication
+https://github.com/permissionlesstech/bitchat-android, bitchat, Communication
+https://github.com/mumble-voip/mumble, Mumble, Communication
+
+# -- Tools
+https://github.com/organicmaps/organicmaps, Organic Maps, Tools
+https://github.com/termux/termux-app, Termux, Tools

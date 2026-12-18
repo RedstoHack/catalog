@@ -1,0 +1,32 @@
+{
+  "release_tag": "library-latest",
+  "release_title": "All apps/programs",
+  "archive_prefix": "Apps",
+  "max_archive_mb": 1900,
+  "categories": [
+    {
+      "id": "encryption",
+      "title": "Encryption",
+      "title_ru": "Шифрование",
+      "icon": "🔐",
+      "description": "Protect your files, passwords and data",
+      "description_ru": "Защита файлов, паролей и данных"
+    },
+    {
+      "id": "communication",
+      "title": "Communication",
+      "title_ru": "Связь",
+      "icon": "💬",
+      "description": "Messengers and calls",
+      "description_ru": "Мессенджеры и звонки"
+    },
+    {
+      "id": "tools",
+      "title": "Tools",
+      "title_ru": "Инструменты",
+      "icon": "🧰",
+      "description": "Handy everyday utilities",
+      "description_ru": "Полезные утилиты на каждый день"
+    }
+  ]
+}
