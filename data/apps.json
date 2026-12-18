@@ -1,0 +1,3094 @@
+{
+  "repo": "RedstoHack/catalog",
+  "repo_url": "https://github.com/RedstoHack/catalog",
+  "categories": [
+    {
+      "id": "encryption",
+      "title": "Encryption",
+      "title_ru": "Шифрование",
+      "icon": "🔐",
+      "description": "Protect your files, passwords and data",
+      "description_ru": "Защита файлов, паролей и данных",
+      "count": 10
+    },
+    {
+      "id": "communication",
+      "title": "Communication",
+      "title_ru": "Связь",
+      "icon": "💬",
+      "description": "Messengers and calls",
+      "description_ru": "Мессенджеры и звонки",
+      "count": 30
+    },
+    {
+      "id": "tools",
+      "title": "Tools",
+      "title_ru": "Инструменты",
+      "icon": "🧰",
+      "description": "Handy everyday utilities",
+      "description_ru": "Полезные утилиты на каждый день",
+      "count": 2
+    }
+  ],
+  "apps": [
+    {
+      "id": "KeePassDX",
+      "name": "KeePassDX",
+      "category": "encryption",
+      "repo": "Kunzisoft/KeePassDX",
+      "repo_url": "https://github.com/Kunzisoft/KeePassDX",
+      "description": "Lightweight vault and password manager for Android, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.",
+      "version": "4.6.2",
+      "release_title": "🔓 Love lock",
+      "published_at": "2026-12-13T12:18:24Z",
+      "release_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.2",
+      "assets": [
+        {
+          "name": "KeePassDX-4.6.2-free.apk",
+          "size": 16365888,
+          "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.2/KeePassDX-4.6.2-free.apk"
+        },
+        {
+          "name": "KeePassDX-4.6.2-libre.apk",
+          "size": 16359011,
+          "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.2/KeePassDX-4.6.2-libre.apk"
+        }
+      ],
+      "icon": "apps/KeePassDX/icon.png",
+      "screenshots": [
+        "apps/KeePassDX/screenshots/1.jpg",
+        "apps/KeePassDX/screenshots/2.jpg",
+        "apps/KeePassDX/screenshots/3.jpg",
+        "apps/KeePassDX/screenshots/4.jpg",
+        "apps/KeePassDX/screenshots/5.jpg",
+        "apps/KeePassDX/screenshots/6.jpg",
+        "apps/KeePassDX/screenshots/7.jpg",
+        "apps/KeePassDX/screenshots/8.jpg"
+      ]
+    },
+    {
+      "id": "KeePassXC",
+      "name": "KeePassXC",
+      "category": "encryption",
+      "repo": "keepassxreboot/keepassxc",
+      "repo_url": "https://github.com/keepassxreboot/keepassxc",
+      "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
+      "version": "2.8.0",
+      "release_title": "Release 2.8.0",
+      "published_at": "2026-10-21T21:57:23Z",
+      "release_url": "https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0",
+      "assets": [
+        {
+          "name": "KeePassXC-2.8.0-1-aarch64.AppImage",
+          "size": 51272200,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-aarch64.AppImage.DIGEST",
+          "size": 101,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-aarch64.AppImage.sig",
+          "size": 525,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-aarch64.AppImage.zsync",
+          "size": 175487,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage.zsync"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-aarch64.AppImage.zsync.DIGEST",
+          "size": 107,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage.zsync.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-aarch64.AppImage.zsync.sig",
+          "size": 525,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage.zsync.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-arm64.dmg",
+          "size": 47786914,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-arm64.dmg"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-arm64.dmg.DIGEST",
+          "size": 94,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-arm64.dmg.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-arm64.dmg.sig",
+          "size": 525,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-arm64.dmg.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.AppImage",
+          "size": 52062712,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.AppImage.DIGEST",
+          "size": 100,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.AppImage.sig",
+          "size": 525,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.AppImage.zsync",
+          "size": 178187,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage.zsync"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.AppImage.zsync.DIGEST",
+          "size": 106,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage.zsync.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.AppImage.zsync.sig",
+          "size": 525,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage.zsync.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.dmg",
+          "size": 49791713,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.dmg"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.dmg.DIGEST",
+          "size": 95,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.dmg.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.dmg.sig",
+          "size": 525,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.dmg.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-aarch64.AppImage",
+          "size": 51268104,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-aarch64.AppImage"
+        },
+        {
+          "name": "KeePassXC-2.8.0-aarch64.AppImage.DIGEST",
+          "size": 99,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-aarch64.AppImage.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-aarch64.AppImage.sig",
+          "size": 488,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-aarch64.AppImage.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-aarch64.AppImage.zsync",
+          "size": 175473,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-aarch64.AppImage.zsync"
+        },
+        {
+          "name": "KeePassXC-2.8.0-aarch64.AppImage.zsync.DIGEST",
+          "size": 105,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-aarch64.AppImage.zsync.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-aarch64.AppImage.zsync.sig",
+          "size": 488,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-aarch64.AppImage.zsync.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-arm64.dmg",
+          "size": 47298038,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-arm64.dmg"
+        },
+        {
+          "name": "KeePassXC-2.8.0-arm64.dmg.DIGEST",
+          "size": 92,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-arm64.dmg.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-arm64.dmg.sig",
+          "size": 488,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-arm64.dmg.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-ARM64.msi",
+          "size": 58859520,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi"
+        },
+        {
+          "name": "KeePassXC-2.8.0-ARM64.msi.DIGEST",
+          "size": 93,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-ARM64.msi.sig",
+          "size": 537,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-ARM64.zip",
+          "size": 59703797,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.zip"
+        },
+        {
+          "name": "KeePassXC-2.8.0-ARM64.zip.DIGEST",
+          "size": 93,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.zip.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-ARM64.zip.sig",
+          "size": 537,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.zip.sig"
+        },
+        {
+          "name": "keepassxc-2.8.0-src.tar.xz",
+          "size": 10867052,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/keepassxc-2.8.0-src.tar.xz"
+        },
+        {
+          "name": "keepassxc-2.8.0-src.tar.xz.DIGEST",
+          "size": 93,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/keepassxc-2.8.0-src.tar.xz.DIGEST"
+        },
+        {
+          "name": "keepassxc-2.8.0-src.tar.xz.sig",
+          "size": 488,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/keepassxc-2.8.0-src.tar.xz.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x64.msi",
+          "size": 69419008,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x64.msi.DIGEST",
+          "size": 91,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x64.msi.sig",
+          "size": 537,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x64.zip",
+          "size": 70348471,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.zip"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x64.zip.DIGEST",
+          "size": 91,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.zip.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x64.zip.sig",
+          "size": 537,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.zip.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.AppImage",
+          "size": 52062712,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.AppImage.DIGEST",
+          "size": 98,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.AppImage.sig",
+          "size": 488,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.AppImage.zsync",
+          "size": 178187,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage.zsync"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.AppImage.zsync.DIGEST",
+          "size": 104,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage.zsync.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.AppImage.zsync.sig",
+          "size": 488,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage.zsync.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.dmg",
+          "size": 49264037,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.dmg"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.dmg.DIGEST",
+          "size": 93,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.dmg.DIGEST"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.dmg.sig",
+          "size": 488,
+          "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.dmg.sig"
+        }
+      ],
+      "icon": "apps/KeePassXC/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "Aegis",
+      "name": "Aegis",
+      "category": "encryption",
+      "repo": "beemdevelopment/Aegis",
+      "repo_url": "https://github.com/beemdevelopment/Aegis",
+      "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
+      "version": "v3.4.3",
+      "release_title": "v3.4.3",
+      "published_at": "2026-09-06T10:31:12Z",
+      "release_url": "https://github.com/beemdevelopment/Aegis/releases/tag/v3.4.3",
+      "assets": [
+        {
+          "name": "aegis-v3.4.3.apk",
+          "size": 6881897,
+          "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk"
+        }
+      ],
+      "icon": "apps/Aegis/icon.png",
+      "screenshots": [
+        "apps/Aegis/screenshots/1.jpg",
+        "apps/Aegis/screenshots/2.jpg",
+        "apps/Aegis/screenshots/3.jpg",
+        "apps/Aegis/screenshots/4.jpg",
+        "apps/Aegis/screenshots/5.jpg",
+        "apps/Aegis/screenshots/6.jpg",
+        "apps/Aegis/screenshots/7.jpg",
+        "apps/Aegis/screenshots/8.jpg"
+      ]
+    },
+    {
+      "id": "DroidFS",
+      "name": "DroidFS",
+      "category": "encryption",
+      "repo": "hardcore-sushi/DroidFS",
+      "repo_url": "https://github.com/hardcore-sushi/DroidFS",
+      "description": "Encrypted overlay filesystems implementation for Android. Also available on Tangled.",
+      "version": "v2.3.3",
+      "release_title": "DroidFS v2.3.3",
+      "published_at": "2026-10-23T17:15:25Z",
+      "release_url": "https://github.com/hardcore-sushi/DroidFS/releases/tag/v2.3.3",
+      "assets": [
+        {
+          "name": "DroidFS-v2.3.3-arm64-v8a.apk",
+          "size": 11044156,
+          "url": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.3/DroidFS-v2.3.3-arm64-v8a.apk"
+        },
+        {
+          "name": "DroidFS-v2.3.3-armeabi-v7a.apk",
+          "size": 10741072,
+          "url": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.3/DroidFS-v2.3.3-armeabi-v7a.apk"
+        },
+        {
+          "name": "DroidFS-v2.3.3-universal.apk",
+          "size": 26238439,
+          "url": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.3/DroidFS-v2.3.3-universal.apk"
+        },
+        {
+          "name": "DroidFS-v2.3.3-x86.apk",
+          "size": 11412736,
+          "url": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.3/DroidFS-v2.3.3-x86.apk"
+        },
+        {
+          "name": "DroidFS-v2.3.3-x86_64.apk",
+          "size": 11449630,
+          "url": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.3/DroidFS-v2.3.3-x86_64.apk"
+        },
+        {
+          "name": "mapping.txt",
+          "size": 35312980,
+          "url": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.3/mapping.txt"
+        }
+      ],
+      "icon": "apps/DroidFS/icon.png",
+      "screenshots": [
+        "apps/DroidFS/screenshots/1.jpg",
+        "apps/DroidFS/screenshots/2.jpg",
+        "apps/DroidFS/screenshots/3.jpg",
+        "apps/DroidFS/screenshots/4.jpg",
+        "apps/DroidFS/screenshots/5.jpg",
+        "apps/DroidFS/screenshots/6.jpg"
+      ]
+    },
+    {
+      "id": "DroidCrypt",
+      "name": "DroidCrypt",
+      "category": "encryption",
+      "repo": "umutcamliyurt/DroidCrypt",
+      "repo_url": "https://github.com/umutcamliyurt/DroidCrypt",
+      "description": "A file and text encryption tool for Android",
+      "version": "v1.1",
+      "release_title": "v1.1",
+      "published_at": "2024-10-22T14:59:34Z",
+      "release_url": "https://github.com/umutcamliyurt/DroidCrypt/releases/tag/v1.1",
+      "assets": [
+        {
+          "name": "DroidCrypt.apk",
+          "size": 6174307,
+          "url": "https://github.com/umutcamliyurt/DroidCrypt/releases/download/v1.1/DroidCrypt.apk"
+        }
+      ],
+      "icon": "apps/DroidCrypt/icon.png",
+      "screenshots": [
+        "apps/DroidCrypt/screenshots/1.jpg"
+      ]
+    },
+    {
+      "id": "Mage",
+      "name": "Mage",
+      "category": "encryption",
+      "repo": "ElCruncharino/mage",
+      "repo_url": "https://github.com/ElCruncharino/mage",
+      "description": "Mage — an Android GUI for age file encryption, built on kage.",
+      "version": "v0.1.13",
+      "release_title": "Mage v0.1.13",
+      "published_at": "2026-12-07T01:05:29Z",
+      "release_url": "https://github.com/ElCruncharino/mage/releases/tag/v0.1.13",
+      "assets": [
+        {
+          "name": "Mage-0.1.13.apk",
+          "size": 3110731,
+          "url": "https://github.com/ElCruncharino/mage/releases/download/v0.1.13/Mage-0.1.13.apk"
+        }
+      ],
+      "icon": "apps/Mage/icon.png",
+      "screenshots": [
+        "apps/Mage/screenshots/1.jpg",
+        "apps/Mage/screenshots/2.jpg",
+        "apps/Mage/screenshots/3.jpg",
+        "apps/Mage/screenshots/4.jpg",
+        "apps/Mage/screenshots/5.jpg",
+        "apps/Mage/screenshots/6.jpg",
+        "apps/Mage/screenshots/7.jpg"
+      ]
+    },
+    {
+      "id": "AgePony",
+      "name": "AgePony",
+      "category": "encryption",
+      "repo": "norsehorse-dev/AgePonyAndroid",
+      "repo_url": "https://github.com/norsehorse-dev/AgePonyAndroid",
+      "description": "Kotlin implementation of the age encryption protocol for Android, with SSH key support. Encrypt and decrypt files locally — no servers, no accounts.",
+      "version": "v5.3.1",
+      "release_title": "AgePony 5.3.1",
+      "published_at": "2026-12-13T06:26:48Z",
+      "release_url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/tag/v5.3.1",
+      "assets": [
+        {
+          "name": "AgePony-5.3.1-foss.apk",
+          "size": 6767495,
+          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.3.1/AgePony-5.3.1-foss.apk"
+        },
+        {
+          "name": "AgePony-5.3.1-foss.apk.asc",
+          "size": 265,
+          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.3.1/AgePony-5.3.1-foss.apk.asc"
+        },
+        {
+          "name": "AgePony-5.3.1-foss.apk.sha256",
+          "size": 89,
+          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.3.1/AgePony-5.3.1-foss.apk.sha256"
+        }
+      ],
+      "icon": "apps/AgePony/icon.png",
+      "screenshots": [
+        "apps/AgePony/screenshots/1.jpg",
+        "apps/AgePony/screenshots/2.jpg",
+        "apps/AgePony/screenshots/3.jpg",
+        "apps/AgePony/screenshots/4.jpg",
+        "apps/AgePony/screenshots/5.jpg"
+      ]
+    },
+    {
+      "id": "Encrypt-Decrypt APK",
+      "name": "Encrypt-Decrypt APK",
+      "category": "encryption",
+      "repo": "R00tedbrain/Encrypt-Decrypt-AndroidAPK",
+      "repo_url": "https://github.com/R00tedbrain/Encrypt-Decrypt-AndroidAPK",
+      "description": "Encrypt and Decryp with secret KEY, in some apps can encrypt decrypt in the same app, and if cant can share  and encrypt/decrypt on the APK",
+      "version": "V10",
+      "release_title": "V10",
+      "published_at": "2025-02-07T11:15:24Z",
+      "release_url": "https://github.com/R00tedbrain/Encrypt-Decrypt-AndroidAPK/releases/tag/V10",
+      "assets": [
+        {
+          "name": "Encrypt-DecryptV10.apk",
+          "size": 5600477,
+          "url": "https://github.com/R00tedbrain/Encrypt-Decrypt-AndroidAPK/releases/download/V10/Encrypt-DecryptV10.apk"
+        }
+      ],
+      "icon": "apps/Encrypt-Decrypt APK/icon.png",
+      "screenshots": [
+        "apps/Encrypt-Decrypt APK/screenshots/1.jpg",
+        "apps/Encrypt-Decrypt APK/screenshots/2.jpg",
+        "apps/Encrypt-Decrypt APK/screenshots/3.jpg",
+        "apps/Encrypt-Decrypt APK/screenshots/4.jpg"
+      ]
+    },
+    {
+      "id": "Kryptos",
+      "name": "Kryptos",
+      "category": "encryption",
+      "repo": "swisslite/Kryptos",
+      "repo_url": "https://github.com/swisslite/Kryptos",
+      "description": "Encrypt right inside any messenger: the keyboard encrypts, the screen decrypts, no jumping between apps. iOS and Android, Signal Protocol, fully offline.",
+      "version": "v3.0",
+      "release_title": "Kryptos 3.0",
+      "published_at": "2026-12-16T22:49:53Z",
+      "release_url": "https://github.com/swisslite/Kryptos/releases/tag/v3.0",
+      "assets": [
+        {
+          "name": "Kryptos.apk",
+          "size": 29812365,
+          "url": "https://github.com/swisslite/Kryptos/releases/download/v3.0/Kryptos.apk"
+        },
+        {
+          "name": "Kryptos.ipa",
+          "size": 30767108,
+          "url": "https://github.com/swisslite/Kryptos/releases/download/v3.0/Kryptos.ipa"
+        }
+      ],
+      "icon": "apps/Kryptos/icon.png",
+      "screenshots": [
+        "apps/Kryptos/screenshots/1.jpg",
+        "apps/Kryptos/screenshots/2.jpg",
+        "apps/Kryptos/screenshots/3.jpg",
+        "apps/Kryptos/screenshots/4.jpg",
+        "apps/Kryptos/screenshots/5.jpg"
+      ]
+    },
+    {
+      "id": "age",
+      "name": "age",
+      "category": "encryption",
+      "repo": "FiloSottile/age",
+      "repo_url": "https://github.com/FiloSottile/age",
+      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
+      "version": "v1.4.0",
+      "release_title": "age v1.4.0: post-quantum by default",
+      "published_at": "2026-12-01T14:22:08Z",
+      "release_url": "https://github.com/FiloSottile/age/releases/tag/v1.4.0",
+      "assets": [
+        {
+          "name": "age-v1.4.0-darwin-amd64.tar.gz",
+          "size": 19402088,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-amd64.tar.gz"
+        },
+        {
+          "name": "age-v1.4.0-darwin-amd64.tar.gz.proof",
+          "size": 1996,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-amd64.tar.gz.proof"
+        },
+        {
+          "name": "age-v1.4.0-darwin-arm64.tar.gz",
+          "size": 18128277,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-arm64.tar.gz"
+        },
+        {
+          "name": "age-v1.4.0-darwin-arm64.tar.gz.proof",
+          "size": 1996,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-arm64.tar.gz.proof"
+        },
+        {
+          "name": "age-v1.4.0-freebsd-amd64.tar.gz",
+          "size": 18809266,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-freebsd-amd64.tar.gz"
+        },
+        {
+          "name": "age-v1.4.0-freebsd-amd64.tar.gz.proof",
+          "size": 1996,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-freebsd-amd64.tar.gz.proof"
+        },
+        {
+          "name": "age-v1.4.0-linux-amd64.tar.gz",
+          "size": 19429511,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz"
+        },
+        {
+          "name": "age-v1.4.0-linux-amd64.tar.gz.proof",
+          "size": 1996,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz.proof"
+        },
+        {
+          "name": "age-v1.4.0-linux-arm.tar.gz",
+          "size": 19061921,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm.tar.gz"
+        },
+        {
+          "name": "age-v1.4.0-linux-arm.tar.gz.proof",
+          "size": 1921,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm.tar.gz.proof"
+        },
+        {
+          "name": "age-v1.4.0-linux-arm64.tar.gz",
+          "size": 17791351,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm64.tar.gz"
+        },
+        {
+          "name": "age-v1.4.0-linux-arm64.tar.gz.proof",
+          "size": 1921,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm64.tar.gz.proof"
+        },
+        {
+          "name": "age-v1.4.0-source.tar.gz",
+          "size": 2404447,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-source.tar.gz"
+        },
+        {
+          "name": "age-v1.4.0-source.tar.gz.proof",
+          "size": 1921,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-source.tar.gz.proof"
+        },
+        {
+          "name": "age-v1.4.0-windows-amd64.zip",
+          "size": 20272849,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-amd64.zip"
+        },
+        {
+          "name": "age-v1.4.0-windows-amd64.zip.proof",
+          "size": 1921,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-amd64.zip.proof"
+        },
+        {
+          "name": "age-v1.4.0-windows-arm64.zip",
+          "size": 18487701,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-arm64.zip"
+        },
+        {
+          "name": "age-v1.4.0-windows-arm64.zip.proof",
+          "size": 1771,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-arm64.zip.proof"
+        }
+      ],
+      "icon": "apps/age/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "v2rayNG",
+      "name": "v2rayNG",
+      "category": "communication",
+      "repo": "2dust/v2rayNG",
+      "repo_url": "https://github.com/2dust/v2rayNG",
+      "description": "A V2Ray client for Android, support Xray core and v2fly core",
+      "version": "2.3.15",
+      "release_title": "2.3.15",
+      "published_at": "2026-11-01T06:59:32Z",
+      "release_url": "https://github.com/2dust/v2rayNG/releases/tag/2.3.15",
+      "assets": [
+        {
+          "name": "v2rayN-public-key.asc",
+          "size": 547,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayN-public-key.asc"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_arm64-v8a.apk",
+          "size": 32462388,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_arm64-v8a.apk"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_arm64-v8a.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_arm64-v8a.apk.sig"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_armeabi-v7a.apk",
+          "size": 33004234,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_armeabi-v7a.apk"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_armeabi-v7a.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_armeabi-v7a.apk.sig"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_universal.apk",
+          "size": 71869421,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_universal.apk"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_universal.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_universal.apk.sig"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_x86.apk",
+          "size": 34031118,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_x86.apk"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_x86.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_x86.apk.sig"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_x86_64.apk",
+          "size": 33514211,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_x86_64.apk"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_x86_64.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_x86_64.apk.sig"
+        },
+        {
+          "name": "v2rayNG_2.3.15_arm64-v8a.apk",
+          "size": 32462468,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk"
+        },
+        {
+          "name": "v2rayNG_2.3.15_arm64-v8a.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk.sig"
+        },
+        {
+          "name": "v2rayNG_2.3.15_armeabi-v7a.apk",
+          "size": 33004314,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_armeabi-v7a.apk"
+        },
+        {
+          "name": "v2rayNG_2.3.15_armeabi-v7a.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_armeabi-v7a.apk.sig"
+        },
+        {
+          "name": "v2rayNG_2.3.15_universal.apk",
+          "size": 71869497,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_universal.apk"
+        },
+        {
+          "name": "v2rayNG_2.3.15_universal.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_universal.apk.sig"
+        },
+        {
+          "name": "v2rayNG_2.3.15_x86.apk",
+          "size": 34031194,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_x86.apk"
+        },
+        {
+          "name": "v2rayNG_2.3.15_x86.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_x86.apk.sig"
+        },
+        {
+          "name": "v2rayNG_2.3.15_x86_64.apk",
+          "size": 33514283,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_x86_64.apk"
+        },
+        {
+          "name": "v2rayNG_2.3.15_x86_64.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_x86_64.apk.sig"
+        }
+      ],
+      "icon": "apps/v2rayNG/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "v2rayN",
+      "name": "v2rayN",
+      "category": "communication",
+      "repo": "2dust/v2rayN",
+      "repo_url": "https://github.com/2dust/v2rayN",
+      "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+      "version": "7.25.6",
+      "release_title": "7.25.6",
+      "published_at": "2026-10-11T05:59:58Z",
+      "release_url": "https://github.com/2dust/v2rayN/releases/tag/7.25.6",
+      "assets": [
+        {
+          "name": "v2rayN-linux-64.deb",
+          "size": 86619748,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.deb"
+        },
+        {
+          "name": "v2rayN-linux-64.deb.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.deb.sig"
+        },
+        {
+          "name": "v2rayN-linux-64.zip",
+          "size": 142814357,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.zip"
+        },
+        {
+          "name": "v2rayN-linux-64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.zip.sig"
+        },
+        {
+          "name": "v2rayN-linux-arm64.deb",
+          "size": 78251484,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-arm64.deb"
+        },
+        {
+          "name": "v2rayN-linux-arm64.deb.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-arm64.deb.sig"
+        },
+        {
+          "name": "v2rayN-linux-arm64.zip",
+          "size": 134147380,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-arm64.zip"
+        },
+        {
+          "name": "v2rayN-linux-arm64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-arm64.zip.sig"
+        },
+        {
+          "name": "v2rayN-linux-loong64.deb",
+          "size": 74266148,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-loong64.deb"
+        },
+        {
+          "name": "v2rayN-linux-loong64.deb.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-loong64.deb.sig"
+        },
+        {
+          "name": "v2rayN-linux-rhel-64.rpm",
+          "size": 95991224,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-64.rpm"
+        },
+        {
+          "name": "v2rayN-linux-rhel-64.rpm.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-64.rpm.sig"
+        },
+        {
+          "name": "v2rayN-linux-rhel-arm64.rpm",
+          "size": 89654209,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-arm64.rpm"
+        },
+        {
+          "name": "v2rayN-linux-rhel-arm64.rpm.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-arm64.rpm.sig"
+        },
+        {
+          "name": "v2rayN-linux-rhel-loong64.rpm",
+          "size": 85261781,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-loong64.rpm"
+        },
+        {
+          "name": "v2rayN-linux-rhel-loong64.rpm.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-loong64.rpm.sig"
+        },
+        {
+          "name": "v2rayN-linux-rhel-riscv64.rpm",
+          "size": 88744588,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-riscv64.rpm"
+        },
+        {
+          "name": "v2rayN-linux-rhel-riscv64.rpm.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-riscv64.rpm.sig"
+        },
+        {
+          "name": "v2rayN-linux-riscv64.deb",
+          "size": 147686188,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-riscv64.deb"
+        },
+        {
+          "name": "v2rayN-linux-riscv64.deb.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-riscv64.deb.sig"
+        },
+        {
+          "name": "v2rayN-macos-64.dmg",
+          "size": 142743437,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.dmg"
+        },
+        {
+          "name": "v2rayN-macos-64.dmg.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.dmg.sig"
+        },
+        {
+          "name": "v2rayN-macos-64.zip",
+          "size": 144964687,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.zip"
+        },
+        {
+          "name": "v2rayN-macos-64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.zip.sig"
+        },
+        {
+          "name": "v2rayN-macos-arm64.dmg",
+          "size": 135534635,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-arm64.dmg"
+        },
+        {
+          "name": "v2rayN-macos-arm64.dmg.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-arm64.dmg.sig"
+        },
+        {
+          "name": "v2rayN-macos-arm64.zip",
+          "size": 137451000,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-arm64.zip"
+        },
+        {
+          "name": "v2rayN-macos-arm64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-arm64.zip.sig"
+        },
+        {
+          "name": "v2rayN-public-key.asc",
+          "size": 547,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-public-key.asc"
+        },
+        {
+          "name": "v2rayN-windows-64-desktop.zip",
+          "size": 144735873,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64-desktop.zip"
+        },
+        {
+          "name": "v2rayN-windows-64-desktop.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64-desktop.zip.sig"
+        },
+        {
+          "name": "v2rayN-windows-64.zip",
+          "size": 168730000,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64.zip"
+        },
+        {
+          "name": "v2rayN-windows-64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64.zip.sig"
+        },
+        {
+          "name": "v2rayN-windows-86-desktop.zip",
+          "size": 145408272,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-86-desktop.zip"
+        },
+        {
+          "name": "v2rayN-windows-86-desktop.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-86-desktop.zip.sig"
+        },
+        {
+          "name": "v2rayN-windows-86.zip",
+          "size": 141128830,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-86.zip"
+        },
+        {
+          "name": "v2rayN-windows-86.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-86.zip.sig"
+        },
+        {
+          "name": "v2rayN-windows-arm64-desktop.zip",
+          "size": 134940538,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64-desktop.zip"
+        },
+        {
+          "name": "v2rayN-windows-arm64-desktop.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64-desktop.zip.sig"
+        },
+        {
+          "name": "v2rayN-windows-arm64.zip",
+          "size": 155862162,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64.zip"
+        },
+        {
+          "name": "v2rayN-windows-arm64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64.zip.sig"
+        }
+      ],
+      "icon": "apps/v2rayN/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "NekoBox",
+      "name": "NekoBox",
+      "category": "communication",
+      "repo": "MatsuriDayo/NekoBoxForAndroid",
+      "repo_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+      "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
+      "version": "1.4.2",
+      "release_title": "1.4.2",
+      "published_at": "2026-02-09T03:55:00Z",
+      "release_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/tag/1.4.2",
+      "assets": [
+        {
+          "name": "NekoBox-1.4.2-arm64-v8a.apk",
+          "size": 15252519,
+          "url": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-arm64-v8a.apk"
+        },
+        {
+          "name": "NekoBox-1.4.2-armeabi-v7a.apk",
+          "size": 15509280,
+          "url": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-armeabi-v7a.apk"
+        },
+        {
+          "name": "NekoBox-1.4.2-x86.apk",
+          "size": 16222828,
+          "url": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-x86.apk"
+        },
+        {
+          "name": "NekoBox-1.4.2-x86_64.apk",
+          "size": 15934699,
+          "url": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-x86_64.apk"
+        }
+      ],
+      "icon": "apps/NekoBox/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "Hiddify",
+      "name": "Hiddify",
+      "category": "communication",
+      "repo": "hiddify/hiddify-app",
+      "repo_url": "https://github.com/hiddify/hiddify-app",
+      "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
+      "version": "v5.9.15",
+      "release_title": "v5.9.15",
+      "published_at": "2026-11-19T07:44:59Z",
+      "release_url": "https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15",
+      "assets": [
+        {
+          "name": "Hiddify-Android-arm64.apk",
+          "size": 67260345,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-arm64.apk"
+        },
+        {
+          "name": "Hiddify-Android-arm7.apk",
+          "size": 65520115,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-arm7.apk"
+        },
+        {
+          "name": "Hiddify-Android-universal.apk",
+          "size": 187973042,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-universal.apk"
+        },
+        {
+          "name": "Hiddify-Android-x86_64.apk",
+          "size": 70429596,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-x86_64.apk"
+        },
+        {
+          "name": "Hiddify-Debian-arm64.deb",
+          "size": 54700510,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Debian-arm64.deb"
+        },
+        {
+          "name": "Hiddify-Debian-x64.deb",
+          "size": 57827856,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Debian-x64.deb"
+        },
+        {
+          "name": "Hiddify-iOS.ipa",
+          "size": 117699653,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa"
+        },
+        {
+          "name": "Hiddify-Linux-arm64.AppImage",
+          "size": 69876232,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-arm64.AppImage"
+        },
+        {
+          "name": "Hiddify-Linux-arm64.AppImage.tar.gz",
+          "size": 69307104,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-arm64.AppImage.tar.gz"
+        },
+        {
+          "name": "Hiddify-Linux-x64.AppImage",
+          "size": 73644536,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-x64.AppImage"
+        },
+        {
+          "name": "Hiddify-Linux-x64.AppImage.tar.gz",
+          "size": 73069200,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-x64.AppImage.tar.gz"
+        },
+        {
+          "name": "Hiddify-MacOS-Installer.pkg",
+          "size": 125540614,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-MacOS-Installer.pkg"
+        },
+        {
+          "name": "Hiddify-MacOS.dmg",
+          "size": 125188029,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-MacOS.dmg"
+        },
+        {
+          "name": "Hiddify-rpm-arm64.rpm",
+          "size": 65180452,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-rpm-arm64.rpm"
+        },
+        {
+          "name": "Hiddify-rpm-x64.rpm",
+          "size": 68637690,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-rpm-x64.rpm"
+        },
+        {
+          "name": "Hiddify-Windows-Portable-x64.zip",
+          "size": 70480719,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Portable-x64.zip"
+        },
+        {
+          "name": "Hiddify-Windows-Setup-x64.exe",
+          "size": 51208848,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Setup-x64.exe"
+        },
+        {
+          "name": "Hiddify-Windows-Setup-x64.Msix",
+          "size": 71786050,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Setup-x64.Msix"
+        },
+        {
+          "name": "install.sh",
+          "size": 13740,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/install.sh"
+        }
+      ],
+      "icon": "apps/Hiddify/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "Throne",
+      "name": "Throne",
+      "category": "communication",
+      "repo": "throneproj/ThroneForAndroid",
+      "repo_url": "https://github.com/throneproj/ThroneForAndroid",
+      "description": "Android GUI proxy utility (Empowered by sing-box)",
+      "version": "v2.1.2",
+      "release_title": "v2.1.2",
+      "published_at": "2026-12-17T04:03:40Z",
+      "release_url": "https://github.com/throneproj/ThroneForAndroid/releases/tag/v2.1.2",
+      "assets": [
+        {
+          "name": "SHA256SUMS",
+          "size": 278,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/SHA256SUMS"
+        },
+        {
+          "name": "Throne-2.1.2-arm64-v8a.apk",
+          "size": 43504768,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/Throne-2.1.2-arm64-v8a.apk"
+        },
+        {
+          "name": "Throne-2.1.2-armeabi-v7a.apk",
+          "size": 43746846,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/Throne-2.1.2-armeabi-v7a.apk"
+        },
+        {
+          "name": "Throne-2.1.2-x86_64.apk",
+          "size": 45944777,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/Throne-2.1.2-x86_64.apk"
+        },
+        {
+          "name": "throne-update.json",
+          "size": 834,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/throne-update.json"
+        }
+      ],
+      "icon": "apps/Throne/icon.png",
+      "screenshots": [
+        "apps/Throne/screenshots/1.jpg"
+      ]
+    },
+    {
+      "id": "Karing",
+      "name": "Karing",
+      "category": "communication",
+      "repo": "KaringX/karing",
+      "repo_url": "https://github.com/KaringX/karing",
+      "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
+      "version": "v1.2.28.3100",
+      "release_title": "v1.2.28.3100",
+      "published_at": "2026-12-13T10:06:37Z",
+      "release_url": "https://github.com/KaringX/karing/releases/tag/v1.2.28.3100",
+      "assets": [
+        {
+          "name": "karing_1.2.28.3100_android_arm.apk",
+          "size": 108211178,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm.apk"
+        },
+        {
+          "name": "karing_1.2.28.3100_android_arm64-v8a.apk",
+          "size": 61647250,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm64-v8a.apk"
+        },
+        {
+          "name": "karing_1.2.28.3100_android_armeabi-v7a.apk",
+          "size": 62081736,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_armeabi-v7a.apk"
+        },
+        {
+          "name": "karing_1.2.28.3100_linux_amd64.AppImage",
+          "size": 73677304,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.AppImage"
+        },
+        {
+          "name": "karing_1.2.28.3100_linux_amd64.deb",
+          "size": 50923412,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.deb"
+        },
+        {
+          "name": "karing_1.2.28.3100_linux_amd64.rpm",
+          "size": 62916993,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.rpm"
+        },
+        {
+          "name": "karing_1.2.28.3100_macos_universal.dmg",
+          "size": 121489913,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_macos_universal.dmg"
+        },
+        {
+          "name": "karing_1.2.28.3100_macos_universal.pkg",
+          "size": 122280816,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_macos_universal.pkg"
+        },
+        {
+          "name": "karing_1.2.28.3100_windows_x64.exe",
+          "size": 52417846,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_windows_x64.exe"
+        },
+        {
+          "name": "karing_1.2.28.3100_windows_x64.zip",
+          "size": 75623047,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_windows_x64.zip"
+        }
+      ],
+      "icon": "apps/Karing/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "Xray Android",
+      "name": "Xray Android",
+      "category": "communication",
+      "repo": "SaeedDev94/Xray",
+      "repo_url": "https://github.com/SaeedDev94/Xray",
+      "description": "Xray GUI Client For Android",
+      "version": "v13.4.0",
+      "release_title": "v13.4.0",
+      "published_at": "2026-12-17T17:35:20Z",
+      "release_url": "https://github.com/SaeedDev94/Xray/releases/tag/v13.4.0",
+      "assets": [
+        {
+          "name": "Xray-v13.4.0-1321.apk",
+          "size": 41577983,
+          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.4.0/Xray-v13.4.0-1321.apk"
+        },
+        {
+          "name": "Xray-v13.4.0-1322.apk",
+          "size": 42347519,
+          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.4.0/Xray-v13.4.0-1322.apk"
+        },
+        {
+          "name": "Xray-v13.4.0-1323.apk",
+          "size": 41670215,
+          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.4.0/Xray-v13.4.0-1323.apk"
+        },
+        {
+          "name": "Xray-v13.4.0-1324.apk",
+          "size": 44858097,
+          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.4.0/Xray-v13.4.0-1324.apk"
+        }
+      ],
+      "icon": "apps/Xray Android/icon.png",
+      "screenshots": [
+        "apps/Xray Android/screenshots/1.jpg",
+        "apps/Xray Android/screenshots/2.jpg",
+        "apps/Xray Android/screenshots/3.jpg",
+        "apps/Xray Android/screenshots/4.jpg"
+      ]
+    },
+    {
+      "id": "WG Tunnel",
+      "name": "WG Tunnel",
+      "category": "communication",
+      "repo": "wgtunnel/android",
+      "repo_url": "https://github.com/wgtunnel/android",
+      "description": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
+      "version": "5.14.0",
+      "release_title": "5.14.0",
+      "published_at": "2026-12-16T08:18:59Z",
+      "release_url": "https://github.com/wgtunnel/android/releases/tag/5.14.0",
+      "assets": [
+        {
+          "name": "wgtunnel-fdroid-v5.14.0-arm64.apk",
+          "size": 19855474,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-fdroid-v5.14.0-arm64.apk"
+        },
+        {
+          "name": "wgtunnel-fdroid-v5.14.0-armv7.apk",
+          "size": 19395302,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-fdroid-v5.14.0-armv7.apk"
+        },
+        {
+          "name": "wgtunnel-fdroid-v5.14.0.apk",
+          "size": 57704415,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-fdroid-v5.14.0.apk"
+        },
+        {
+          "name": "wgtunnel-standalone-v5.14.0-arm64.apk",
+          "size": 19878066,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-standalone-v5.14.0-arm64.apk"
+        },
+        {
+          "name": "wgtunnel-standalone-v5.14.0-armv7.apk",
+          "size": 19417894,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-standalone-v5.14.0-armv7.apk"
+        },
+        {
+          "name": "wgtunnel-standalone-v5.14.0.apk",
+          "size": 57727007,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-standalone-v5.14.0.apk"
+        }
+      ],
+      "icon": "apps/WG Tunnel/icon.png",
+      "screenshots": [
+        "apps/WG Tunnel/screenshots/1.jpg",
+        "apps/WG Tunnel/screenshots/2.jpg",
+        "apps/WG Tunnel/screenshots/3.jpg",
+        "apps/WG Tunnel/screenshots/4.jpg"
+      ]
+    },
+    {
+      "id": "AmneziaVPN",
+      "name": "AmneziaVPN",
+      "category": "communication",
+      "repo": "amnezia-vpn/amnezia-client",
+      "repo_url": "https://github.com/amnezia-vpn/amnezia-client",
+      "description": "Amnezia VPN Client (Desktop+Mobile)",
+      "version": "5.1.1.10",
+      "release_title": "5.1.1.10",
+      "published_at": "2026-11-19T04:40:43Z",
+      "release_url": "https://github.com/amnezia-vpn/amnezia-client/releases/tag/5.1.1.10",
+      "assets": [
+        {
+          "name": "AmneziaVPN_5.1.1.10_android11+_arm64-v8a.apk",
+          "size": 77619170,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android11%2B_arm64-v8a.apk"
+        },
+        {
+          "name": "AmneziaVPN_5.1.1.10_android11+_armeabi-v7a.apk",
+          "size": 73781650,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android11%2B_armeabi-v7a.apk"
+        },
+        {
+          "name": "AmneziaVPN_5.1.1.10_android11+_x86.apk",
+          "size": 84204994,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android11%2B_x86.apk"
+        },
+        {
+          "name": "AmneziaVPN_5.1.1.10_android11+_x86_64.apk",
+          "size": 80927948,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android11%2B_x86_64.apk"
+        },
+        {
+          "name": "AmneziaVPN_5.1.1.10_android9-10_arm64-v8a.apk",
+          "size": 77545952,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android9-10_arm64-v8a.apk"
+        },
+        {
+          "name": "AmneziaVPN_5.1.1.10_android9-10_armeabi-v7a.apk",
+          "size": 73717488,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android9-10_armeabi-v7a.apk"
+        },
+        {
+          "name": "AmneziaVPN_5.1.1.10_android9-10_x86.apk",
+          "size": 84146764,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android9-10_x86.apk"
+        },
+        {
+          "name": "AmneziaVPN_5.1.1.10_android9-10_x86_64.apk",
+          "size": 80865742,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android9-10_x86_64.apk"
+        },
+        {
+          "name": "AmneziaVPN_5.1.1.10_linux_x64.run",
+          "size": 98397611,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_linux_x64.run"
+        },
+        {
+          "name": "AmneziaVPN_5.1.1.10_macos_x64.pkg",
+          "size": 116501830,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_macos_x64.pkg"
+        },
+        {
+          "name": "AmneziaVPN_5.1.1.10_windows_x64.exe",
+          "size": 116049160,
+          "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_windows_x64.exe"
+        }
+      ],
+      "icon": "apps/AmneziaVPN/icon.png",
+      "screenshots": [
+        "apps/AmneziaVPN/screenshots/1.jpg",
+        "apps/AmneziaVPN/screenshots/2.jpg",
+        "apps/AmneziaVPN/screenshots/3.jpg",
+        "apps/AmneziaVPN/screenshots/4.jpg",
+        "apps/AmneziaVPN/screenshots/5.jpg",
+        "apps/AmneziaVPN/screenshots/6.jpg",
+        "apps/AmneziaVPN/screenshots/7.jpg"
+      ]
+    },
+    {
+      "id": "InviZible Pro",
+      "name": "InviZible Pro",
+      "category": "communication",
+      "repo": "Gedsh/InviZible",
+      "repo_url": "https://github.com/Gedsh/InviZible",
+      "description": "Android application for online privacy and security",
+      "version": "v2.7.9-beta",
+      "release_title": "InviZible Pro Beta v2.7.9",
+      "published_at": "2026-12-12T19:55:53Z",
+      "release_url": "https://github.com/Gedsh/InviZible/releases/tag/v2.7.9-beta",
+      "assets": [
+        {
+          "name": "Invizible_Pro__beta_ver.2.7.9.apk",
+          "size": 47079006,
+          "url": "https://github.com/Gedsh/InviZible/releases/download/v2.7.9-beta/Invizible_Pro__beta_ver.2.7.9.apk"
+        },
+        {
+          "name": "Invizible_Pro__beta_ver.2.7.9_arm64.apk",
+          "size": 47857317,
+          "url": "https://github.com/Gedsh/InviZible/releases/download/v2.7.9-beta/Invizible_Pro__beta_ver.2.7.9_arm64.apk"
+        },
+        {
+          "name": "Invizible_Pro__beta_ver.2.7.9_x86_64.apk",
+          "size": 50157784,
+          "url": "https://github.com/Gedsh/InviZible/releases/download/v2.7.9-beta/Invizible_Pro__beta_ver.2.7.9_x86_64.apk"
+        }
+      ],
+      "icon": "apps/InviZible Pro/icon.png",
+      "screenshots": [
+        "apps/InviZible Pro/screenshots/1.jpg",
+        "apps/InviZible Pro/screenshots/2.jpg",
+        "apps/InviZible Pro/screenshots/3.jpg",
+        "apps/InviZible Pro/screenshots/4.jpg",
+        "apps/InviZible Pro/screenshots/5.jpg",
+        "apps/InviZible Pro/screenshots/6.jpg",
+        "apps/InviZible Pro/screenshots/7.jpg",
+        "apps/InviZible Pro/screenshots/8.jpg"
+      ]
+    },
+    {
+      "id": "ByeByeDPI",
+      "name": "ByeByeDPI",
+      "category": "communication",
+      "repo": "romanvht/ByeByeDPI",
+      "repo_url": "https://github.com/romanvht/ByeByeDPI",
+      "description": "Приложение локально запускает ByeDPI и перенаправляет весь трафик через него",
+      "version": "v.1.8.3",
+      "release_title": "ByeByeDPI v1.8.3",
+      "published_at": "2026-12-10T15:39:34Z",
+      "release_url": "https://github.com/romanvht/ByeByeDPI/releases/tag/v.1.8.3",
+      "assets": [
+        {
+          "name": "ByeByeDPI-v1.8.3-arm64-v8a-release.apk",
+          "size": 2776228,
+          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.3/ByeByeDPI-v1.8.3-arm64-v8a-release.apk"
+        },
+        {
+          "name": "ByeByeDPI-v1.8.3-armeabi-v7a-release.apk",
+          "size": 2753942,
+          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.3/ByeByeDPI-v1.8.3-armeabi-v7a-release.apk"
+        },
+        {
+          "name": "ByeByeDPI-v1.8.3-universal-release.apk",
+          "size": 3338041,
+          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.3/ByeByeDPI-v1.8.3-universal-release.apk"
+        },
+        {
+          "name": "ByeByeDPI-v1.8.3-x86-release.apk",
+          "size": 2780014,
+          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.3/ByeByeDPI-v1.8.3-x86-release.apk"
+        },
+        {
+          "name": "ByeByeDPI-v1.8.3-x86_64-release.apk",
+          "size": 2783305,
+          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.3/ByeByeDPI-v1.8.3-x86_64-release.apk"
+        }
+      ],
+      "icon": "apps/ByeByeDPI/icon.png",
+      "screenshots": [
+        "apps/ByeByeDPI/screenshots/1.jpg",
+        "apps/ByeByeDPI/screenshots/2.jpg",
+        "apps/ByeByeDPI/screenshots/3.jpg",
+        "apps/ByeByeDPI/screenshots/4.jpg"
+      ]
+    },
+    {
+      "id": "ByeDPI Android",
+      "name": "ByeDPI Android",
+      "category": "communication",
+      "repo": "dovecoteescapee/ByeDPIAndroid",
+      "repo_url": "https://github.com/dovecoteescapee/ByeDPIAndroid",
+      "description": "App to bypass censorship on Android",
+      "version": "v1.2.0",
+      "release_title": "ByeDPI 1.2.0",
+      "published_at": "2024-08-23T15:47:16Z",
+      "release_url": "https://github.com/dovecoteescapee/ByeDPIAndroid/releases/tag/v1.2.0",
+      "assets": [
+        {
+          "name": "byedpi-1.2.0.apk",
+          "size": 5956613,
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/releases/download/v1.2.0/byedpi-1.2.0.apk"
+        }
+      ],
+      "icon": "apps/ByeDPI Android/icon.png",
+      "screenshots": [
+        "apps/ByeDPI Android/screenshots/1.jpg",
+        "apps/ByeDPI Android/screenshots/2.jpg",
+        "apps/ByeDPI Android/screenshots/3.jpg"
+      ]
+    },
+    {
+      "id": "Rawline",
+      "name": "Rawline",
+      "category": "communication",
+      "repo": "ttrroyy/Rawline",
+      "repo_url": "https://github.com/ttrroyy/Rawline",
+      "description": "Rawline: клиент sing-box/Xray для Windows, Linux и macOS с поддержкой MRTT, qWDTT, WDTT Plus, CSQTT, FreeTurn, olcRTC, OpenFlux, DNS-туннелей и S3 Bypass",
+      "version": "rawline-1.2.5",
+      "release_title": "1.2.5",
+      "published_at": "2026-12-16T20:22:42Z",
+      "release_url": "https://github.com/ttrroyy/Rawline/releases/tag/rawline-1.2.5",
+      "assets": [
+        {
+          "name": "Rawline-1.2.5-alt-x86_64.rpm",
+          "size": 225365840,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-alt-x86_64.rpm"
+        },
+        {
+          "name": "Rawline-1.2.5-arch-x86_64.pkg.tar.zst",
+          "size": 257851802,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-arch-x86_64.pkg.tar.zst"
+        },
+        {
+          "name": "Rawline-1.2.5-debian-amd64-system-qt.deb",
+          "size": 193276264,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-debian-amd64-system-qt.deb"
+        },
+        {
+          "name": "Rawline-1.2.5-debian-amd64.deb",
+          "size": 216734884,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-debian-amd64.deb"
+        },
+        {
+          "name": "Rawline-1.2.5-debian-arm64-system-qt.deb",
+          "size": 181057044,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-debian-arm64-system-qt.deb"
+        },
+        {
+          "name": "Rawline-1.2.5-debian-arm64.deb",
+          "size": 204860878,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-debian-arm64.deb"
+        },
+        {
+          "name": "Rawline-1.2.5-fedora-amd64-system-qt.rpm",
+          "size": 193278313,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-fedora-amd64-system-qt.rpm"
+        },
+        {
+          "name": "Rawline-1.2.5-fedora-amd64.rpm",
+          "size": 216750065,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-fedora-amd64.rpm"
+        },
+        {
+          "name": "Rawline-1.2.5-fedora-arm64-system-qt.rpm",
+          "size": 181075319,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-fedora-arm64-system-qt.rpm"
+        },
+        {
+          "name": "Rawline-1.2.5-fedora-arm64.rpm",
+          "size": 204885449,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-fedora-arm64.rpm"
+        },
+        {
+          "name": "Rawline-1.2.5-linux-amd64.zip",
+          "size": 263565073,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-linux-amd64.zip"
+        },
+        {
+          "name": "Rawline-1.2.5-linux-arm64.zip",
+          "size": 249617020,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-linux-arm64.zip"
+        },
+        {
+          "name": "Rawline-1.2.5-macos-amd64.zip",
+          "size": 260006007,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-macos-amd64.zip"
+        },
+        {
+          "name": "Rawline-1.2.5-macos-arm64.zip",
+          "size": 243881603,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-macos-arm64.zip"
+        },
+        {
+          "name": "Rawline-1.2.5-macoslegacy-amd64.zip",
+          "size": 225140348,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-macoslegacy-amd64.zip"
+        },
+        {
+          "name": "Rawline-1.2.5-windows-arm64.zip",
+          "size": 219998835,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-windows-arm64.zip"
+        },
+        {
+          "name": "Rawline-1.2.5-windows-universal-installer.exe",
+          "size": 568744406,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-windows-universal-installer.exe"
+        },
+        {
+          "name": "Rawline-1.2.5-windows32.zip",
+          "size": 186811079,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-windows32.zip"
+        },
+        {
+          "name": "Rawline-1.2.5-windows64.zip",
+          "size": 236579136,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-windows64.zip"
+        },
+        {
+          "name": "Rawline-1.2.5-windowslegacy64.zip",
+          "size": 198495236,
+          "url": "https://github.com/ttrroyy/Rawline/releases/download/rawline-1.2.5/Rawline-1.2.5-windowslegacy64.zip"
+        }
+      ],
+      "icon": "apps/Rawline/icon.png",
+      "screenshots": [
+        "apps/Rawline/screenshots/1.jpg",
+        "apps/Rawline/screenshots/2.jpg"
+      ]
+    },
+    {
+      "id": "Rawline Mobile",
+      "name": "Rawline Mobile",
+      "category": "communication",
+      "repo": "ttrroyy/RawlineMobile",
+      "repo_url": "https://github.com/ttrroyy/RawlineMobile",
+      "description": "Rawline: Android-клиент sing-box/Xray с поддержкой MRTT, qWDTT, CSQTT, WDTT Plus, FreeTurn, olcRTC, OpenFlux, DNS-туннелей и S3 Bypass",
+      "version": "rawline-1.2.6",
+      "release_title": "1.2.6",
+      "published_at": "2026-12-16T16:07:19Z",
+      "release_url": "https://github.com/ttrroyy/RawlineMobile/releases/tag/rawline-1.2.6",
+      "assets": [
+        {
+          "name": "RawlineMobile-1.2.6-arm64-v8a.apk",
+          "size": 166099427,
+          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.6/RawlineMobile-1.2.6-arm64-v8a.apk"
+        },
+        {
+          "name": "RawlineMobile-1.2.6-armeabi-v7a.apk",
+          "size": 167481343,
+          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.6/RawlineMobile-1.2.6-armeabi-v7a.apk"
+        },
+        {
+          "name": "RawlineMobile-1.2.6-universal.apk",
+          "size": 472748737,
+          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.6/RawlineMobile-1.2.6-universal.apk"
+        },
+        {
+          "name": "RawlineMobile-1.2.6-x86_64.apk",
+          "size": 177588091,
+          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.6/RawlineMobile-1.2.6-x86_64.apk"
+        }
+      ],
+      "icon": "apps/Rawline Mobile/icon.png",
+      "screenshots": [
+        "apps/Rawline Mobile/screenshots/1.jpg",
+        "apps/Rawline Mobile/screenshots/2.jpg",
+        "apps/Rawline Mobile/screenshots/3.jpg"
+      ]
+    },
+    {
+      "id": "OpenFlux Android",
+      "name": "OpenFlux Android",
+      "category": "communication",
+      "repo": "p1neappleXpress/OpenFluxAndroid",
+      "repo_url": "https://github.com/p1neappleXpress/OpenFluxAndroid",
+      "description": "OpenFlux wrapper for android devices",
+      "version": "v3.7.0",
+      "release_title": "OpenFluxAndroid v3.7.0",
+      "published_at": "2026-10-16T11:16:34Z",
+      "release_url": "https://github.com/p1neappleXpress/OpenFluxAndroid/releases/tag/v3.7.0",
+      "assets": [
+        {
+          "name": "OpenFluxAndroid-3.7.0-androidApp-arm64-v8a-release.apk",
+          "size": 26662399,
+          "url": "https://github.com/p1neappleXpress/OpenFluxAndroid/releases/download/v3.7.0/OpenFluxAndroid-3.7.0-androidApp-arm64-v8a-release.apk"
+        },
+        {
+          "name": "OpenFluxAndroid-3.7.0-androidApp-armeabi-v7a-release.apk",
+          "size": 27056591,
+          "url": "https://github.com/p1neappleXpress/OpenFluxAndroid/releases/download/v3.7.0/OpenFluxAndroid-3.7.0-androidApp-armeabi-v7a-release.apk"
+        },
+        {
+          "name": "OpenFluxAndroid-3.7.0-androidApp-universal-release.apk",
+          "size": 64836910,
+          "url": "https://github.com/p1neappleXpress/OpenFluxAndroid/releases/download/v3.7.0/OpenFluxAndroid-3.7.0-androidApp-universal-release.apk"
+        },
+        {
+          "name": "OpenFluxAndroid-3.7.0-androidApp-x86-release.apk",
+          "size": 27809611,
+          "url": "https://github.com/p1neappleXpress/OpenFluxAndroid/releases/download/v3.7.0/OpenFluxAndroid-3.7.0-androidApp-x86-release.apk"
+        },
+        {
+          "name": "OpenFluxAndroid-3.7.0-androidApp-x86_64-release.apk",
+          "size": 27439209,
+          "url": "https://github.com/p1neappleXpress/OpenFluxAndroid/releases/download/v3.7.0/OpenFluxAndroid-3.7.0-androidApp-x86_64-release.apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 598,
+          "url": "https://github.com/p1neappleXpress/OpenFluxAndroid/releases/download/v3.7.0/SHA256SUMS.txt"
+        }
+      ],
+      "icon": "apps/OpenFlux Android/icon.svg",
+      "screenshots": []
+    },
+    {
+      "id": "OpenFlux App",
+      "name": "OpenFlux App",
+      "category": "communication",
+      "repo": "damnurmum/OpenFlux-Android",
+      "repo_url": "https://github.com/damnurmum/OpenFlux-Android",
+      "description": "Android app for OpenFlux, an encrypted tunnel that looks like collaborative document editing (Yandex Docs, Mail.ru, Cups.online, Avito, Telemost and more): tunnel or SOCKS5 client, exit node on the phone and a VPS node wizard.",
+      "version": "v1.2.0",
+      "release_title": "OpenFlux Android v1.2.0",
+      "published_at": "2026-10-24T13:57:45Z",
+      "release_url": "https://github.com/damnurmum/OpenFlux-Android/releases/tag/v1.2.0",
+      "assets": [
+        {
+          "name": "OpenFlux-android-arm64-v8a-release.apk",
+          "size": 14379955,
+          "url": "https://github.com/damnurmum/OpenFlux-Android/releases/download/v1.2.0/OpenFlux-android-arm64-v8a-release.apk"
+        },
+        {
+          "name": "OpenFlux-android-armeabi-v7a-release.apk",
+          "size": 14768625,
+          "url": "https://github.com/damnurmum/OpenFlux-Android/releases/download/v1.2.0/OpenFlux-android-armeabi-v7a-release.apk"
+        },
+        {
+          "name": "OpenFlux-android-universal-release.apk",
+          "size": 52324705,
+          "url": "https://github.com/damnurmum/OpenFlux-Android/releases/download/v1.2.0/OpenFlux-android-universal-release.apk"
+        },
+        {
+          "name": "OpenFlux-android-x86-release.apk",
+          "size": 15513405,
+          "url": "https://github.com/damnurmum/OpenFlux-Android/releases/download/v1.2.0/OpenFlux-android-x86-release.apk"
+        },
+        {
+          "name": "OpenFlux-android-x86_64-release.apk",
+          "size": 15152120,
+          "url": "https://github.com/damnurmum/OpenFlux-Android/releases/download/v1.2.0/OpenFlux-android-x86_64-release.apk"
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": 518,
+          "url": "https://github.com/damnurmum/OpenFlux-Android/releases/download/v1.2.0/SHA256SUMS"
+        }
+      ],
+      "icon": "apps/OpenFlux App/icon.svg",
+      "screenshots": [
+        "apps/OpenFlux App/screenshots/1.jpg"
+      ]
+    },
+    {
+      "id": "Ghostlane",
+      "name": "Ghostlane",
+      "category": "communication",
+      "repo": "ghostlane-project/ghostlane",
+      "repo_url": "https://github.com/ghostlane-project/ghostlane",
+      "description": "A VPN client that hides the tunnel inside a WebRTC video call. olcRTC, plus Reality, Hysteria2 and XHTTP. Kotlin Multiplatform — Android, iOS, macOS, Windows, Linux.",
+      "version": "v1.0.533",
+      "release_title": "Ghostlane 1.0.533",
+      "published_at": "2026-12-18T15:38:50Z",
+      "release_url": "https://github.com/ghostlane-project/ghostlane/releases/tag/v1.0.533",
+      "assets": [
+        {
+          "name": "gate-report.json",
+          "size": 639,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/gate-report.json"
+        },
+        {
+          "name": "gate-report.md",
+          "size": 492,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/gate-report.md"
+        },
+        {
+          "name": "Ghostlane-1.0.533-android-armeabi-v7a-release.apk",
+          "size": 20584444,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-1.0.533-android-armeabi-v7a-release.apk"
+        },
+        {
+          "name": "Ghostlane-1.0.533-android-play.aab",
+          "size": 61700658,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-1.0.533-android-play.aab"
+        },
+        {
+          "name": "Ghostlane-1.0.533-android-release.apk",
+          "size": 56244519,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-1.0.533-android-release.apk"
+        },
+        {
+          "name": "Ghostlane-1.0.533-linux-amd64.AppImage",
+          "size": 107906240,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-1.0.533-linux-amd64.AppImage"
+        },
+        {
+          "name": "Ghostlane-1.0.533-macos-amd64.dmg",
+          "size": 114730418,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-1.0.533-macos-amd64.dmg"
+        },
+        {
+          "name": "Ghostlane-1.0.533-macos-arm64.dmg",
+          "size": 110578867,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-1.0.533-macos-arm64.dmg"
+        },
+        {
+          "name": "Ghostlane-1.0.533-windows-amd64-portable.zip",
+          "size": 102690195,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-1.0.533-windows-amd64-portable.zip"
+        },
+        {
+          "name": "Ghostlane-1.0.533-windows-amd64.exe",
+          "size": 104624128,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-1.0.533-windows-amd64.exe"
+        },
+        {
+          "name": "Ghostlane-1.0.533-windows-amd64.msi",
+          "size": 104028124,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-1.0.533-windows-amd64.msi"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-amd64.apk",
+          "size": 25140762,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-amd64.apk"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-amd64.deb",
+          "size": 24260538,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-amd64.deb"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-amd64.pkg.tar.zst",
+          "size": 22201256,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-amd64.pkg.tar.zst"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-amd64.rpm",
+          "size": 24121778,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-amd64.rpm"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-amd64.tar.gz",
+          "size": 23624643,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-amd64.tar.gz"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-arm64.apk",
+          "size": 23623022,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-arm64.apk"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-arm64.deb",
+          "size": 23165884,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-arm64.deb"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-arm64.pkg.tar.zst",
+          "size": 21119914,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-arm64.pkg.tar.zst"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-arm64.rpm",
+          "size": 22943017,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-arm64.rpm"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-arm64.tar.gz",
+          "size": 22101429,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-arm64.tar.gz"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-arm7.apk",
+          "size": 22821409,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-arm7.apk"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-arm7.deb",
+          "size": 22475148,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-arm7.deb"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-arm7.pkg.tar.zst",
+          "size": 20816038,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-arm7.pkg.tar.zst"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-arm7.rpm",
+          "size": 22237534,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-arm7.rpm"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-linux-arm7.tar.gz",
+          "size": 21528536,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-linux-arm7.tar.gz"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-router-aarch64-engine.upx",
+          "size": 6090128,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-router-aarch64-engine.upx"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-router-aarch64-SHA256SUMS",
+          "size": 1181,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-router-aarch64-SHA256SUMS"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-router-aarch64-SHA256SUMS.sig",
+          "size": 64,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-router-aarch64-SHA256SUMS.sig"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-router-aarch64.ipk",
+          "size": 12313719,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-router-aarch64.ipk"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-router-aarch64.tar.gz",
+          "size": 12414498,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-router-aarch64.tar.gz"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-router-mipsel-engine.upx",
+          "size": 5698720,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-router-mipsel-engine.upx"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-router-mipsel-SHA256SUMS",
+          "size": 728,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-router-mipsel-SHA256SUMS"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-router-mipsel-SHA256SUMS.sig",
+          "size": 64,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-router-mipsel-SHA256SUMS.sig"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-router-mipsel.ipk",
+          "size": 11453811,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-router-mipsel.ipk"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-router-mipsel.tar.gz",
+          "size": 11507742,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-router-mipsel.tar.gz"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-SHA256SUMS",
+          "size": 1588,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-SHA256SUMS"
+        },
+        {
+          "name": "ghostlane-cli-1.0.533-SHA256SUMS.sig",
+          "size": 64,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane-cli-1.0.533-SHA256SUMS.sig"
+        },
+        {
+          "name": "Ghostlane-linux-x64.AppImage",
+          "size": 107906240,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-linux-x64.AppImage"
+        },
+        {
+          "name": "Ghostlane-mac-arm64.dmg",
+          "size": 110578867,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-mac-arm64.dmg"
+        },
+        {
+          "name": "Ghostlane-mac-x64.dmg",
+          "size": 114730418,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-mac-x64.dmg"
+        },
+        {
+          "name": "Ghostlane-universal.apk",
+          "size": 56244519,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-universal.apk"
+        },
+        {
+          "name": "Ghostlane-win-x64.exe",
+          "size": 104624128,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-win-x64.exe"
+        },
+        {
+          "name": "Ghostlane-win-x64.msi",
+          "size": 104028124,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/Ghostlane-win-x64.msi"
+        },
+        {
+          "name": "ghostlane_1.0.533_aarch64_cortex-a53.apk",
+          "size": 12384793,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_aarch64_cortex-a53.apk"
+        },
+        {
+          "name": "ghostlane_1.0.533_aarch64_cortex-a53.ipk",
+          "size": 12313693,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_aarch64_cortex-a53.ipk"
+        },
+        {
+          "name": "ghostlane_1.0.533_aarch64_cortex-a72.apk",
+          "size": 12384794,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_aarch64_cortex-a72.apk"
+        },
+        {
+          "name": "ghostlane_1.0.533_aarch64_cortex-a72.ipk",
+          "size": 12313694,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_aarch64_cortex-a72.ipk"
+        },
+        {
+          "name": "ghostlane_1.0.533_aarch64_cortex-a76.apk",
+          "size": 12384793,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_aarch64_cortex-a76.apk"
+        },
+        {
+          "name": "ghostlane_1.0.533_aarch64_cortex-a76.ipk",
+          "size": 12313694,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_aarch64_cortex-a76.ipk"
+        },
+        {
+          "name": "ghostlane_1.0.533_aarch64_generic.apk",
+          "size": 12384761,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_aarch64_generic.apk"
+        },
+        {
+          "name": "ghostlane_1.0.533_aarch64_generic.ipk",
+          "size": 12313691,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_aarch64_generic.ipk"
+        },
+        {
+          "name": "ghostlane_1.0.533_mipsel_24kc.apk",
+          "size": 11467610,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_mipsel_24kc.apk"
+        },
+        {
+          "name": "ghostlane_1.0.533_mipsel_24kc.ipk",
+          "size": 11455388,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_mipsel_24kc.ipk"
+        },
+        {
+          "name": "ghostlane_1.0.533_mipsel_74kc.apk",
+          "size": 11467610,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_mipsel_74kc.apk"
+        },
+        {
+          "name": "ghostlane_1.0.533_mipsel_74kc.ipk",
+          "size": 11455387,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/ghostlane_1.0.533_mipsel_74kc.ipk"
+        },
+        {
+          "name": "install.sh",
+          "size": 7056,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/install.sh"
+        },
+        {
+          "name": "libghostlane_core.so",
+          "size": 67621328,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/libghostlane_core.so"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 6143,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.533/SHA256SUMS.txt"
+        }
+      ],
+      "icon": "apps/Ghostlane/icon.png",
+      "screenshots": [
+        "apps/Ghostlane/screenshots/1.jpg",
+        "apps/Ghostlane/screenshots/2.jpg",
+        "apps/Ghostlane/screenshots/3.jpg",
+        "apps/Ghostlane/screenshots/4.jpg",
+        "apps/Ghostlane/screenshots/5.jpg"
+      ]
+    },
+    {
+      "id": "LetsTune",
+      "name": "LetsTune",
+      "category": "communication",
+      "repo": "Memosik/LetsTune",
+      "repo_url": "https://github.com/Memosik/LetsTune",
+      "description": "LetsTune — VPN-клиент для Windows (CSQTT 2.5 / SRTP через DION): управление серверами из приложения, мультиссылки-подписки на несколько серверов, проверка доступности и перезапуск сервисов.",
+      "version": "v1.2.0",
+      "release_title": "LetsTune 1.2.0",
+      "published_at": "2026-12-17T12:23:37Z",
+      "release_url": "https://github.com/Memosik/LetsTune/releases/tag/v1.2.0",
+      "assets": [
+        {
+          "name": "LetsTune-1.2.0-portable.exe",
+          "size": 110556402,
+          "url": "https://github.com/Memosik/LetsTune/releases/download/v1.2.0/LetsTune-1.2.0-portable.exe"
+        }
+      ],
+      "icon": "apps/LetsTune/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "TUNA VPN",
+      "name": "TUNA VPN",
+      "category": "communication",
+      "repo": "lesovoi53/tuna-vpn",
+      "repo_url": "https://github.com/lesovoi53/tuna-vpn",
+      "description": "TUNA VPN for Android and TUNA Routing Builder for Windows: source, release binaries and documentation.",
+      "version": "v1.65.3",
+      "release_title": "TUNA VPN 1.65.3 · Routing Builder 2.4",
+      "published_at": "2026-10-23T20:32:54Z",
+      "release_url": "https://github.com/lesovoi53/tuna-vpn/releases/tag/v1.65.3",
+      "assets": [
+        {
+          "name": "RELEASE-NOTES.md",
+          "size": 7850,
+          "url": "https://github.com/lesovoi53/tuna-vpn/releases/download/v1.65.3/RELEASE-NOTES.md"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 454,
+          "url": "https://github.com/lesovoi53/tuna-vpn/releases/download/v1.65.3/SHA256SUMS.txt"
+        },
+        {
+          "name": "TUNA-VPN-1.65.3-arm64-v8a.apk",
+          "size": 60341111,
+          "url": "https://github.com/lesovoi53/tuna-vpn/releases/download/v1.65.3/TUNA-VPN-1.65.3-arm64-v8a.apk"
+        },
+        {
+          "name": "TUNA-VPN-1.65.3-sources.zip",
+          "size": 502541954,
+          "url": "https://github.com/lesovoi53/tuna-vpn/releases/download/v1.65.3/TUNA-VPN-1.65.3-sources.zip"
+        },
+        {
+          "name": "TunaRoutingBuilder-v2.4.exe",
+          "size": 14264854,
+          "url": "https://github.com/lesovoi53/tuna-vpn/releases/download/v1.65.3/TunaRoutingBuilder-v2.4.exe"
+        },
+        {
+          "name": "validation.json",
+          "size": 1099,
+          "url": "https://github.com/lesovoi53/tuna-vpn/releases/download/v1.65.3/validation.json"
+        }
+      ],
+      "icon": "apps/TUNA VPN/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "OlConnect",
+      "name": "OlConnect",
+      "category": "communication",
+      "repo": "Oleglog/OlConnect",
+      "repo_url": "https://github.com/Oleglog/OlConnect",
+      "description": "",
+      "version": "v2.0.0",
+      "release_title": "OlConnect 2.0.0 — сводный релиз (1.7.0 → 2.0.0)",
+      "published_at": "2026-11-09T11:01:46Z",
+      "release_url": "https://github.com/Oleglog/OlConnect/releases/tag/v2.0.0",
+      "assets": [
+        {
+          "name": "olcRTC-Client-v2.0.0-arm64-v8a.apk",
+          "size": 44902365,
+          "url": "https://github.com/Oleglog/OlConnect/releases/download/v2.0.0/olcRTC-Client-v2.0.0-arm64-v8a.apk"
+        },
+        {
+          "name": "olcRTC-Client-v2.0.0-armeabi-v7a.apk",
+          "size": 45503735,
+          "url": "https://github.com/Oleglog/OlConnect/releases/download/v2.0.0/olcRTC-Client-v2.0.0-armeabi-v7a.apk"
+        },
+        {
+          "name": "olcRTC-Client-v2.0.0-universal.apk",
+          "size": 65406892,
+          "url": "https://github.com/Oleglog/OlConnect/releases/download/v2.0.0/olcRTC-Client-v2.0.0-universal.apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 406,
+          "url": "https://github.com/Oleglog/OlConnect/releases/download/v2.0.0/SHA256SUMS.txt"
+        },
+        {
+          "name": "SIGNING_CERT_SHA256.txt",
+          "size": 65,
+          "url": "https://github.com/Oleglog/OlConnect/releases/download/v2.0.0/SIGNING_CERT_SHA256.txt"
+        }
+      ],
+      "icon": "apps/OlConnect/icon.svg",
+      "screenshots": []
+    },
+    {
+      "id": "MRTT",
+      "name": "MRTT",
+      "category": "communication",
+      "repo": "ttrroyy/MRTT",
+      "repo_url": "https://github.com/ttrroyy/MRTT",
+      "description": "Туннель через TURN-серверы звонков VK и MAX: Android-клиент и сервер",
+      "version": "v2.6",
+      "release_title": "MRTT 2.6",
+      "published_at": "2026-12-15T21:15:09Z",
+      "release_url": "https://github.com/ttrroyy/MRTT/releases/tag/v2.6",
+      "assets": [
+        {
+          "name": "MRTT-arm64-v8a.apk",
+          "size": 67361211,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/MRTT-arm64-v8a.apk"
+        },
+        {
+          "name": "MRTT-armeabi-v7a.apk",
+          "size": 67708664,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/MRTT-armeabi-v7a.apk"
+        },
+        {
+          "name": "MRTT-universal.apk",
+          "size": 85294902,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/MRTT-universal.apk"
+        },
+        {
+          "name": "MRTT-x86_64.apk",
+          "size": 68030330,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/MRTT-x86_64.apk"
+        },
+        {
+          "name": "mrtt_server-v2.6.tar.gz",
+          "size": 47397834,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/mrtt_server-v2.6.tar.gz"
+        },
+        {
+          "name": "mrtt_server-v2.6.tar.gz.sha256",
+          "size": 90,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/mrtt_server-v2.6.tar.gz.sha256"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 347,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/SHA256SUMS.txt"
+        }
+      ],
+      "icon": "apps/MRTT/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "Olcbox",
+      "name": "Olcbox",
+      "category": "communication",
+      "repo": "alananisimov/olcbox",
+      "repo_url": "https://github.com/alananisimov/olcbox",
+      "description": "multiplatform olcrtc client. original code on codeberg",
+      "version": "1.0.129-nightly",
+      "release_title": "Nightly Olcbox builds — 1.0.129",
+      "published_at": "2026-09-14T19:12:58Z",
+      "release_url": "https://github.com/alananisimov/olcbox/releases/tag/1.0.129-nightly",
+      "assets": [
+        {
+          "name": "Olcbox-1.0.129-android-arm64-v8a-release.apk",
+          "size": 14464063,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/Olcbox-1.0.129-android-arm64-v8a-release.apk"
+        },
+        {
+          "name": "Olcbox-1.0.129-android-armeabi-v7a-release.apk",
+          "size": 14833158,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/Olcbox-1.0.129-android-armeabi-v7a-release.apk"
+        },
+        {
+          "name": "Olcbox-1.0.129-android-universal-release.apk",
+          "size": 38688584,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/Olcbox-1.0.129-android-universal-release.apk"
+        },
+        {
+          "name": "Olcbox-1.0.129-ios-unsigned.ipa",
+          "size": 24397641,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/Olcbox-1.0.129-ios-unsigned.ipa"
+        },
+        {
+          "name": "Olcbox-1.0.129-linux-amd64.AppImage",
+          "size": 140838080,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/Olcbox-1.0.129-linux-amd64.AppImage"
+        },
+        {
+          "name": "Olcbox-1.0.129-macos-amd64.dmg",
+          "size": 147585019,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/Olcbox-1.0.129-macos-amd64.dmg"
+        },
+        {
+          "name": "Olcbox-1.0.129-macos-arm64.dmg",
+          "size": 143926915,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/Olcbox-1.0.129-macos-arm64.dmg"
+        },
+        {
+          "name": "Olcbox-1.0.129-windows-amd64-portable.zip",
+          "size": 138173907,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/Olcbox-1.0.129-windows-amd64-portable.zip"
+        },
+        {
+          "name": "Olcbox-1.0.129-windows-amd64.exe",
+          "size": 140322304,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/Olcbox-1.0.129-windows-amd64.exe"
+        },
+        {
+          "name": "Olcbox-1.0.129-windows-amd64.msi",
+          "size": 139620334,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/Olcbox-1.0.129-windows-amd64.msi"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 1035,
+          "url": "https://github.com/alananisimov/olcbox/releases/download/1.0.129-nightly/SHA256SUMS.txt"
+        }
+      ],
+      "icon": "apps/Olcbox/icon.png",
+      "screenshots": [
+        "apps/Olcbox/screenshots/1.jpg",
+        "apps/Olcbox/screenshots/2.jpg",
+        "apps/Olcbox/screenshots/3.jpg",
+        "apps/Olcbox/screenshots/4.jpg",
+        "apps/Olcbox/screenshots/5.jpg",
+        "apps/Olcbox/screenshots/6.jpg",
+        "apps/Olcbox/screenshots/7.jpg",
+        "apps/Olcbox/screenshots/8.jpg"
+      ]
+    },
+    {
+      "id": "Telegram Desktop",
+      "name": "Telegram Desktop",
+      "category": "communication",
+      "repo": "telegramdesktop/tdesktop",
+      "repo_url": "https://github.com/telegramdesktop/tdesktop",
+      "description": "Telegram Desktop messaging app",
+      "version": "v7.5.3",
+      "release_title": "v 7.5.3",
+      "published_at": "2026-12-11T09:15:49Z",
+      "release_url": "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.5.3",
+      "assets": [
+        {
+          "name": "td-portable-win-arm-7.5.3.zip",
+          "size": 85094154,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-portable-win-arm-7.5.3.zip"
+        },
+        {
+          "name": "td-portable-win-x64-7.5.3.zip",
+          "size": 92109485,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-portable-win-x64-7.5.3.zip"
+        },
+        {
+          "name": "td-portable-win-x86-7.5.3.zip",
+          "size": 83175812,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-portable-win-x86-7.5.3.zip"
+        },
+        {
+          "name": "td-setup-linux-x64-7.5.3.tar.xz",
+          "size": 95925832,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-setup-linux-x64-7.5.3.tar.xz"
+        },
+        {
+          "name": "td-setup-mac-7.5.3.dmg",
+          "size": 193942578,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-setup-mac-7.5.3.dmg"
+        },
+        {
+          "name": "td-setup-win-arm-7.5.3.exe",
+          "size": 63570680,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-setup-win-arm-7.5.3.exe"
+        },
+        {
+          "name": "td-setup-win-x64-7.5.3.exe",
+          "size": 70535400,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-setup-win-x64-7.5.3.exe"
+        },
+        {
+          "name": "td-setup-win-x86-7.5.3.exe",
+          "size": 64491888,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-setup-win-x86-7.5.3.exe"
+        },
+        {
+          "name": "tdesktop-7.5.3-full.tar.gz",
+          "size": 154370199,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/tdesktop-7.5.3-full.tar.gz"
+        }
+      ],
+      "icon": "apps/Telegram Desktop/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "AyuGram Desktop",
+      "name": "AyuGram Desktop",
+      "category": "communication",
+      "repo": "AyuGram/AyuGramDesktop",
+      "repo_url": "https://github.com/AyuGram/AyuGramDesktop",
+      "description": "Desktop Telegram client with good customization and Ghost mode.",
+      "version": "v7.2.9",
+      "release_title": "v7.2.9",
+      "published_at": "2026-10-05T05:55:27Z",
+      "release_url": "https://github.com/AyuGram/AyuGramDesktop/releases/tag/v7.2.9",
+      "assets": [
+        {
+          "name": "AyuGram.dmg",
+          "size": 183126508,
+          "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.2.9/AyuGram.dmg"
+        },
+        {
+          "name": "AyuGram.zip",
+          "size": 76067736,
+          "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.2.9/AyuGram.zip"
+        },
+        {
+          "name": "AyuGramDesktop-7.2.9-full.tar.gz",
+          "size": 85443548,
+          "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.2.9/AyuGramDesktop-7.2.9-full.tar.gz"
+        }
+      ],
+      "icon": "apps/AyuGram Desktop/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "Session",
+      "name": "Session",
+      "category": "communication",
+      "repo": "session-foundation/session-android",
+      "repo_url": "https://github.com/session-foundation/session-android",
+      "description": "Session Android - A Decentralized, Onion Routed, Private Messenger",
+      "version": "1.33.12",
+      "release_title": "1.33.12",
+      "published_at": "2026-12-18T05:31:28Z",
+      "release_url": "https://github.com/session-foundation/session-android/releases/tag/1.33.12",
+      "assets": [
+        {
+          "name": "app-play-release.aab",
+          "size": 91457613,
+          "url": "https://github.com/session-foundation/session-android/releases/download/1.33.12/app-play-release.aab"
+        },
+        {
+          "name": "session-1.33.12-arm64-v8a-play-release.apk",
+          "size": 59820720,
+          "url": "https://github.com/session-foundation/session-android/releases/download/1.33.12/session-1.33.12-arm64-v8a-play-release.apk"
+        },
+        {
+          "name": "session-1.33.12-armeabi-v7a-play-release.apk",
+          "size": 50775332,
+          "url": "https://github.com/session-foundation/session-android/releases/download/1.33.12/session-1.33.12-armeabi-v7a-play-release.apk"
+        },
+        {
+          "name": "session-1.33.12-universal-huawei-release.apk",
+          "size": 126723398,
+          "url": "https://github.com/session-foundation/session-android/releases/download/1.33.12/session-1.33.12-universal-huawei-release.apk"
+        },
+        {
+          "name": "session-1.33.12-universal-play-release.apk",
+          "size": 126767723,
+          "url": "https://github.com/session-foundation/session-android/releases/download/1.33.12/session-1.33.12-universal-play-release.apk"
+        },
+        {
+          "name": "session-1.33.12-x86-play-release.apk",
+          "size": 60999236,
+          "url": "https://github.com/session-foundation/session-android/releases/download/1.33.12/session-1.33.12-x86-play-release.apk"
+        },
+        {
+          "name": "session-1.33.12-x86_64-play-release.apk",
+          "size": 65178280,
+          "url": "https://github.com/session-foundation/session-android/releases/download/1.33.12/session-1.33.12-x86_64-play-release.apk"
+        },
+        {
+          "name": "signature.asc",
+          "size": 1980,
+          "url": "https://github.com/session-foundation/session-android/releases/download/1.33.12/signature.asc"
+        }
+      ],
+      "icon": "apps/Session/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "SimpleX Chat",
+      "name": "SimpleX Chat",
+      "category": "communication",
+      "repo": "simplex-chat/simplex-chat",
+      "repo_url": "https://github.com/simplex-chat/simplex-chat",
+      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+      "version": "v7.1.7",
+      "release_title": "v7.1.7",
+      "published_at": "2026-12-07T13:00:42Z",
+      "release_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.7",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 34523,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/LICENSE"
+        },
+        {
+          "name": "simplex-aarch64.apk",
+          "size": 93361833,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-aarch64.apk"
+        },
+        {
+          "name": "simplex-armv7a.apk",
+          "size": 100914869,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-armv7a.apk"
+        },
+        {
+          "name": "simplex-chat-macos-aarch64",
+          "size": 192685936,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-macos-aarch64"
+        },
+        {
+          "name": "simplex-chat-macos-x86-64",
+          "size": 93383040,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-macos-x86-64"
+        },
+        {
+          "name": "simplex-chat-ubuntu-22_04-aarch64",
+          "size": 114790120,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-22_04-aarch64"
+        },
+        {
+          "name": "simplex-chat-ubuntu-22_04-aarch64.deb",
+          "size": 17544528,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-22_04-aarch64.deb"
+        },
+        {
+          "name": "simplex-chat-ubuntu-22_04-x86_64",
+          "size": 90996288,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-22_04-x86_64"
+        },
+        {
+          "name": "simplex-chat-ubuntu-22_04-x86_64.deb",
+          "size": 14743880,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-22_04-x86_64.deb"
+        },
+        {
+          "name": "simplex-chat-ubuntu-24_04-aarch64",
+          "size": 114929408,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-24_04-aarch64"
+        },
+        {
+          "name": "simplex-chat-ubuntu-24_04-aarch64.deb",
+          "size": 17484238,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-24_04-aarch64.deb"
+        },
+        {
+          "name": "simplex-chat-ubuntu-24_04-x86_64",
+          "size": 90996256,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-24_04-x86_64"
+        },
+        {
+          "name": "simplex-chat-ubuntu-24_04-x86_64.deb",
+          "size": 14686746,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-24_04-x86_64.deb"
+        },
+        {
+          "name": "simplex-chat-windows-x86-64",
+          "size": 155480064,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-windows-x86-64"
+        },
+        {
+          "name": "simplex-desktop-aarch64.AppImage",
+          "size": 290073096,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-aarch64.AppImage"
+        },
+        {
+          "name": "simplex-desktop-macos-aarch64.dmg",
+          "size": 259073981,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-macos-aarch64.dmg"
+        },
+        {
+          "name": "simplex-desktop-macos-x86_64.dmg",
+          "size": 269353048,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-macos-x86_64.dmg"
+        },
+        {
+          "name": "simplex-desktop-ubuntu-22_04-aarch64.deb",
+          "size": 258567694,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-ubuntu-22_04-aarch64.deb"
+        },
+        {
+          "name": "simplex-desktop-ubuntu-22_04-x86_64.deb",
+          "size": 262407388,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-ubuntu-22_04-x86_64.deb"
+        },
+        {
+          "name": "simplex-desktop-ubuntu-24_04-aarch64.deb",
+          "size": 257312634,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-ubuntu-24_04-aarch64.deb"
+        },
+        {
+          "name": "simplex-desktop-ubuntu-24_04-x86_64.deb",
+          "size": 261382864,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-ubuntu-24_04-x86_64.deb"
+        },
+        {
+          "name": "simplex-desktop-windows-x86_64.msi",
+          "size": 224722944,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-windows-x86_64.msi"
+        },
+        {
+          "name": "simplex-desktop-x86_64.AppImage",
+          "size": 294898168,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-x86_64.AppImage"
+        },
+        {
+          "name": "simplex.apk",
+          "size": 93361833,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex.apk"
+        }
+      ],
+      "icon": "apps/SimpleX Chat/icon.png",
+      "screenshots": [
+        "apps/SimpleX Chat/screenshots/1.jpg",
+        "apps/SimpleX Chat/screenshots/2.jpg",
+        "apps/SimpleX Chat/screenshots/3.jpg",
+        "apps/SimpleX Chat/screenshots/4.jpg",
+        "apps/SimpleX Chat/screenshots/5.jpg",
+        "apps/SimpleX Chat/screenshots/6.jpg",
+        "apps/SimpleX Chat/screenshots/7.jpg",
+        "apps/SimpleX Chat/screenshots/8.jpg"
+      ]
+    },
+    {
+      "id": "Element X",
+      "name": "Element X",
+      "category": "communication",
+      "repo": "element-hq/element-x-android",
+      "repo_url": "https://github.com/element-hq/element-x-android",
+      "description": "Android Matrix messenger application using the Matrix Rust Sdk and Jetpack Compose",
+      "version": "v26.12.3",
+      "release_title": "Element X Android v26.12.3",
+      "published_at": "2026-12-17T14:15:40Z",
+      "release_url": "https://github.com/element-hq/element-x-android/releases/tag/v26.12.3",
+      "assets": [
+        {
+          "name": "202612030.apk",
+          "size": 352720053,
+          "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/202612030.apk"
+        },
+        {
+          "name": "app-fdroid-arm64-v8a-release-signed.apk",
+          "size": 122889689,
+          "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-arm64-v8a-release-signed.apk"
+        },
+        {
+          "name": "app-fdroid-armeabi-v7a-release-signed.apk",
+          "size": 93824505,
+          "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-armeabi-v7a-release-signed.apk"
+        },
+        {
+          "name": "app-fdroid-x86-release-signed.apk",
+          "size": 87880686,
+          "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-x86-release-signed.apk"
+        },
+        {
+          "name": "app-fdroid-x86_64-release-signed.apk",
+          "size": 134165929,
+          "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-x86_64-release-signed.apk"
+        },
+        {
+          "name": "app-gplay-release-mapping.txt.gz",
+          "size": 16274655,
+          "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-gplay-release-mapping.txt.gz"
+        },
+        {
+          "name": "app-gplay-release-signed.aab",
+          "size": 190855667,
+          "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-gplay-release-signed.aab"
+        }
+      ],
+      "icon": "apps/Element X/icon.png",
+      "screenshots": []
+    },
+    {
+      "id": "Delta Chat",
+      "name": "Delta Chat",
+      "category": "communication",
+      "repo": "deltachat/deltachat-android",
+      "repo_url": "https://github.com/deltachat/deltachat-android",
+      "description": "Decentralized private messenger with chat-shared tools and games for Android",
+      "version": "v2.69.0",
+      "release_title": "v2.69.0",
+      "published_at": "2026-11-10T16:34:20Z",
+      "release_url": "https://github.com/deltachat/deltachat-android/releases/tag/v2.69.0",
+      "assets": [
+        {
+          "name": "deltachat-gplay-release-2.69.0.apk",
+          "size": 69946203,
+          "url": "https://github.com/deltachat/deltachat-android/releases/download/v2.69.0/deltachat-gplay-release-2.69.0.apk"
+        }
+      ],
+      "icon": "apps/Delta Chat/icon.png",
+      "screenshots": [
+        "apps/Delta Chat/screenshots/1.jpg",
+        "apps/Delta Chat/screenshots/2.jpg",
+        "apps/Delta Chat/screenshots/3.jpg",
+        "apps/Delta Chat/screenshots/4.jpg",
+        "apps/Delta Chat/screenshots/5.jpg"
+      ]
+    },
+    {
+      "id": "bitchat",
+      "name": "bitchat",
+      "category": "communication",
+      "repo": "permissionlesstech/bitchat-android",
+      "repo_url": "https://github.com/permissionlesstech/bitchat-android",
+      "description": "decentralized mesh chat",
+      "version": "v2.2.0",
+      "release_title": "Bitchat Android v2.2.0",
+      "published_at": "2026-10-28T00:15:57Z",
+      "release_url": "https://github.com/permissionlesstech/bitchat-android/releases/tag/v2.2.0",
+      "assets": [
+        {
+          "name": "bitchat-android-arm64.apk",
+          "size": 20080172,
+          "url": "https://github.com/permissionlesstech/bitchat-android/releases/download/v2.2.0/bitchat-android-arm64.apk"
+        },
+        {
+          "name": "bitchat-android-play-upload.aab",
+          "size": 35593266,
+          "url": "https://github.com/permissionlesstech/bitchat-android/releases/download/v2.2.0/bitchat-android-play-upload.aab"
+        },
+        {
+          "name": "bitchat-android-universal.apk",
+          "size": 52013804,
+          "url": "https://github.com/permissionlesstech/bitchat-android/releases/download/v2.2.0/bitchat-android-universal.apk"
+        },
+        {
+          "name": "bitchat-android-wear-play-upload.aab",
+          "size": 6217726,
+          "url": "https://github.com/permissionlesstech/bitchat-android/releases/download/v2.2.0/bitchat-android-wear-play-upload.aab"
+        },
+        {
+          "name": "bitchat-android-wear.apk",
+          "size": 4777917,
+          "url": "https://github.com/permissionlesstech/bitchat-android/releases/download/v2.2.0/bitchat-android-wear.apk"
+        },
+        {
+          "name": "bitchat-android-x86_64.apk",
+          "size": 21947933,
+          "url": "https://github.com/permissionlesstech/bitchat-android/releases/download/v2.2.0/bitchat-android-x86_64.apk"
+        },
+        {
+          "name": "BITCHAT_BUILDINFO.json",
+          "size": 342,
+          "url": "https://github.com/permissionlesstech/bitchat-android/releases/download/v2.2.0/BITCHAT_BUILDINFO.json"
+        },
+        {
+          "name": "BITCHAT_SHA256SUMS",
+          "size": 756,
+          "url": "https://github.com/permissionlesstech/bitchat-android/releases/download/v2.2.0/BITCHAT_SHA256SUMS"
+        },
+        {
+          "name": "BITCHAT_SHA256SUMS.unsigned",
+          "size": 900,
+          "url": "https://github.com/permissionlesstech/bitchat-android/releases/download/v2.2.0/BITCHAT_SHA256SUMS.unsigned"
+        }
+      ],
+      "icon": "apps/bitchat/icon.png",
+      "screenshots": [
+        "apps/bitchat/screenshots/1.jpg",
+        "apps/bitchat/screenshots/2.jpg"
+      ]
+    },
+    {
+      "id": "Mumble",
+      "name": "Mumble",
+      "category": "communication",
+      "repo": "mumble-voip/mumble",
+      "repo_url": "https://github.com/mumble-voip/mumble",
+      "description": "Mumble is an open-source, low-latency, high quality voice chat software.",
+      "version": "v1.5.939",
+      "release_title": "v1.5.939",
+      "published_at": "2026-10-11T11:52:37Z",
+      "release_url": "https://github.com/mumble-voip/mumble/releases/tag/v1.5.939",
+      "assets": [
+        {
+          "name": "mumble-1.5.939.tar.gz",
+          "size": 26126871,
+          "url": "https://github.com/mumble-voip/mumble/releases/download/v1.5.939/mumble-1.5.939.tar.gz"
+        },
+        {
+          "name": "mumble-1.5.939.tar.gz.sig",
+          "size": 228,
+          "url": "https://github.com/mumble-voip/mumble/releases/download/v1.5.939/mumble-1.5.939.tar.gz.sig"
+        },
+        {
+          "name": "mumble_client-1.5.939.x64.exe",
+          "size": 49424160,
+          "url": "https://github.com/mumble-voip/mumble/releases/download/v1.5.939/mumble_client-1.5.939.x64.exe"
+        },
+        {
+          "name": "mumble_client-1.5.939.x64.exe.sig",
+          "size": 228,
+          "url": "https://github.com/mumble-voip/mumble/releases/download/v1.5.939/mumble_client-1.5.939.x64.exe.sig"
+        },
+        {
+          "name": "mumble_server-1.5.939.x64.exe",
+          "size": 40759808,
+          "url": "https://github.com/mumble-voip/mumble/releases/download/v1.5.939/mumble_server-1.5.939.x64.exe"
+        },
+        {
+          "name": "mumble_server-1.5.939.x64.exe.sig",
+          "size": 228,
+          "url": "https://github.com/mumble-voip/mumble/releases/download/v1.5.939/mumble_server-1.5.939.x64.exe.sig"
+        }
+      ],
+      "icon": "apps/Mumble/icon.png",
+      "screenshots": [
+        "apps/Mumble/screenshots/1.jpg"
+      ]
+    },
+    {
+      "id": "Organic Maps",
+      "name": "Organic Maps",
+      "category": "tools",
+      "repo": "organicmaps/organicmaps",
+      "repo_url": "https://github.com/organicmaps/organicmaps",
+      "description": "🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!",
+      "version": "2026.12.02-5-android",
+      "release_title": "2026.12.02-5-android",
+      "published_at": "2026-12-02T23:48:55Z",
+      "release_url": "https://github.com/organicmaps/organicmaps/releases/tag/2026.12.02-5-android",
+      "assets": [
+        {
+          "name": "OrganicMaps-26120205-web-release.apk",
+          "size": 66071726,
+          "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk"
+        },
+        {
+          "name": "OrganicMaps-26120205-web-release.apk.sha256sum",
+          "size": 103,
+          "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk.sha256sum"
+        }
+      ],
+      "icon": "apps/Organic Maps/icon.png",
+      "screenshots": [
+        "apps/Organic Maps/screenshots/1.jpg",
+        "apps/Organic Maps/screenshots/2.jpg",
+        "apps/Organic Maps/screenshots/3.jpg",
+        "apps/Organic Maps/screenshots/4.jpg"
+      ]
+    },
+    {
+      "id": "Termux",
+      "name": "Termux",
+      "category": "tools",
+      "repo": "termux/termux-app",
+      "repo_url": "https://github.com/termux/termux-app",
+      "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+      "version": "v0.118.3",
+      "release_title": "v0.118.3",
+      "published_at": "2025-05-22T22:47:26Z",
+      "release_url": "https://github.com/termux/termux-app/releases/tag/v0.118.3",
+      "assets": [
+        {
+          "name": "termux-app_v0.118.3+github-debug_arm64-v8a.apk",
+          "size": 35106607,
+          "url": "https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3%2Bgithub-debug_arm64-v8a.apk"
+        },
+        {
+          "name": "termux-app_v0.118.3+github-debug_armeabi-v7a.apk",
+          "size": 32250911,
+          "url": "https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3%2Bgithub-debug_armeabi-v7a.apk"
+        },
+        {
+          "name": "termux-app_v0.118.3+github-debug_sha256sums",
+          "size": 558,
+          "url": "https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3%2Bgithub-debug_sha256sums"
+        },
+        {
+          "name": "termux-app_v0.118.3+github-debug_universal.apk",
+          "size": 117775723,
+          "url": "https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3%2Bgithub-debug_universal.apk"
+        },
+        {
+          "name": "termux-app_v0.118.3+github-debug_x86.apk",
+          "size": 34345191,
+          "url": "https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3%2Bgithub-debug_x86.apk"
+        },
+        {
+          "name": "termux-app_v0.118.3+github-debug_x86_64.apk",
+          "size": 35189933,
+          "url": "https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3%2Bgithub-debug_x86_64.apk"
+        }
+      ],
+      "icon": "apps/Termux/icon.png",
+      "screenshots": [
+        "apps/Termux/screenshots/1.jpg",
+        "apps/Termux/screenshots/2.jpg",
+        "apps/Termux/screenshots/3.jpg",
+        "apps/Termux/screenshots/4.jpg"
+      ]
+    }
+  ],
+  "library": {
+    "tag": "library-latest",
+    "url": "https://github.com/RedstoHack/catalog/releases/tag/library-latest",
+    "max_mb": 1900,
+    "title": "All apps/programs",
+    "archives": [
+      {
+        "name": "Apps-part1of15.zip",
+        "size": 1978452547,
+        "apps": [
+          "KeePassDX",
+          "KeePassXC",
+          "Aegis",
+          "DroidFS",
+          "DroidCrypt",
+          "Mage",
+          "AgePony",
+          "Encrypt-Decrypt APK",
+          "Kryptos",
+          "age",
+          "v2rayNG",
+          "v2rayN"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part1of15.zip"
+      },
+      {
+        "name": "Apps-part2of15.zip",
+        "size": 1958846884,
+        "apps": [
+          "v2rayN"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part2of15.zip"
+      },
+      {
+        "name": "Apps-part3of15.zip",
+        "size": 1681465908,
+        "apps": [
+          "NekoBox",
+          "Hiddify",
+          "Throne"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part3of15.zip"
+      },
+      {
+        "name": "Apps-part4of15.zip",
+        "size": 1155705450,
+        "apps": [
+          "Karing",
+          "Xray Android",
+          "WG Tunnel"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part4of15.zip"
+      },
+      {
+        "name": "Apps-part5of15.zip",
+        "size": 1805739842,
+        "apps": [
+          "AmneziaVPN",
+          "InviZible Pro",
+          "ByeByeDPI",
+          "ByeDPI Android",
+          "Rawline"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part5of15.zip"
+      },
+      {
+        "name": "Apps-part6of15.zip",
+        "size": 1911825491,
+        "apps": [
+          "Rawline"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part6of15.zip"
+      },
+      {
+        "name": "Apps-part7of15.zip",
+        "size": 1941162526,
+        "apps": [
+          "Rawline"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part7of15.zip"
+      },
+      {
+        "name": "Apps-part8of15.zip",
+        "size": 1940109284,
+        "apps": [
+          "Rawline",
+          "Rawline Mobile",
+          "OpenFlux Android",
+          "OpenFlux App",
+          "Ghostlane"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part8of15.zip"
+      },
+      {
+        "name": "Apps-part9of15.zip",
+        "size": 1633957801,
+        "apps": [
+          "Ghostlane",
+          "LetsTune"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part9of15.zip"
+      },
+      {
+        "name": "Apps-part10of15.zip",
+        "size": 1068767394,
+        "apps": [
+          "TUNA VPN",
+          "OlConnect",
+          "MRTT"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part10of15.zip"
+      },
+      {
+        "name": "Apps-part11of15.zip",
+        "size": 1846070882,
+        "apps": [
+          "Olcbox",
+          "Telegram Desktop"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part11of15.zip"
+      },
+      {
+        "name": "Apps-part12of15.zip",
+        "size": 1882918417,
+        "apps": [
+          "AyuGram Desktop",
+          "Session",
+          "SimpleX Chat"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part12of15.zip"
+      },
+      {
+        "name": "Apps-part13of15.zip",
+        "size": 1752269127,
+        "apps": [
+          "SimpleX Chat"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part13of15.zip"
+      },
+      {
+        "name": "Apps-part14of15.zip",
+        "size": 1942925707,
+        "apps": [
+          "SimpleX Chat",
+          "Element X",
+          "Delta Chat"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part14of15.zip"
+      },
+      {
+        "name": "Apps-part15of15.zip",
+        "size": 577689842,
+        "apps": [
+          "bitchat",
+          "Mumble",
+          "Organic Maps",
+          "Termux"
+        ],
+        "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part15of15.zip"
+      }
+    ]
+  },
+  "updated_at": "2026-12-18T22:05:40Z"
+}
