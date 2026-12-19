@@ -25,17 +25,20 @@ import time
 import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import quote, unquote, urlparse
 
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 API = os.environ.get("GITHUB_API_URL", "https://api.github.com").rstrip("/")
+GITLAB_API = os.environ.get("GITLAB_API_URL", "https://gitlab.com/api/v4").rstrip("/")
 USER_AGENT = "app-catalog-sync"
 
 IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".avif"}
 ICON_EXT = IMAGE_EXT | {".ico"}
 BAD_CHARS = re.compile(r'[\\/:*?"<>|\x00-\x1f]')
 SCHEME_RE = re.compile(r"^(?:https?://)?(?:www\.)?github\.com/", re.I)
+GITLAB_RE = re.compile(r"^(?:https?://)?(?:www\.)?gitlab\.com/(.+?)(?:\.git)?(?:/-/.*)?/?$", re.I)
 REPO_RE = re.compile(r"^([\w.-]+)/([\w.-]+?)(?:\.git)?(?:[/?#].*)?$")
 
 DEFAULT_CONFIG = {
@@ -154,17 +157,24 @@ def parse_apps(path: Path, cats: Categories) -> list[dict]:
         parts = [p.strip() for p in line.split(",", 2)]
         parts += [""] * (3 - len(parts))
         url, name, cat_raw = parts
-        m = REPO_RE.match(SCHEME_RE.sub("", url.rstrip("/")))
-        if not m:
-            warn(f"apps.txt, line {line_no}: not a GitHub repository: \"{url}\" - skipped")
-            continue
-        owner, repo = m.group(1), m.group(2)
+        host = "github"
+        gl = GITLAB_RE.match(url)
+        if gl and gl.group(1).count("/") >= 1:
+            host = "gitlab"
+            owner, repo = gl.group(1).rsplit("/", 1)
+        else:
+            m = REPO_RE.match(SCHEME_RE.sub("", url.rstrip("/")))
+            if not m:
+                warn(f"apps.txt, line {line_no}: not a GitHub or GitLab repository: \"{url}\" - skipped")
+                continue
+            owner, repo = m.group(1), m.group(2)
         name = name or repo
         app_id = safe_name(name)
         if app_id.lower() in seen:
             sys.exit(f"apps.txt, line {line_no}: name \"{name}\" is already used on line {seen[app_id.lower()]}")
         seen[app_id.lower()] = line_no
         entries.append({
+            "host": host,
             "owner": owner,
             "repo": repo,
             "name": name,
@@ -259,26 +269,84 @@ def fetch_release(session: requests.Session, owner: str, repo: str):
     return info, rel
 
 
-def collect_app(api: requests.Session, entry: dict, prev_app: dict | None, apps_dir: Path) -> dict:
+def link_filename(link: dict, url: str) -> str:
+    """GitLab release links have labels, not file names - prefer the file name from the URL."""
+    base = unquote(urlparse(url).path.rsplit("/", 1)[-1])
+    return base if "." in base else (link.get("name") or base or "file")
+
+
+def fetch_release_gitlab(session: requests.Session, path: str):
+    """GitLab counterpart of fetch_release: returns (info, release in GitHub-like shape or None)."""
+    pid = quote(path, safe="")
+    r = http_get(session, f"{GITLAB_API}/projects/{pid}")
+    if r.status_code == 404:
+        raise RuntimeError("project not found (or it is private)")
+    if r.status_code != 200:
+        raise RuntimeError(f"GitLab API returned {r.status_code} for the project request")
+    info = r.json()
+    r = http_get(session, f"{GITLAB_API}/projects/{pid}/releases", params={"per_page": 10})
+    if r.status_code != 200:
+        raise RuntimeError(f"GitLab API returned {r.status_code} for the releases request")
+    rels = [x for x in r.json() if not x.get("upcoming_release")]
+    if not rels:
+        return info, None
+    x = rels[0]
+    stamp = x.get("released_at") or x.get("created_at")
+    assets, seen = [], set()
+    for link in (x.get("assets") or {}).get("links", []):
+        url = link.get("direct_asset_url") or link.get("url")
+        if not url:
+            continue
+        name = link_filename(link, url)
+        if name in seen:
+            name = f"{link.get('id', len(seen))}-{name}"
+        seen.add(name)
+        size = 0
+        try:                                   # links carry no size - ask the server
+            h = session.head(url, allow_redirects=True, timeout=(15, 30))
+            if h.status_code == 200:
+                size = int(h.headers.get("Content-Length") or 0)
+        except (requests.RequestException, ValueError):
+            pass
+        assets.append({"name": name, "size": size, "state": "uploaded",
+                       "browser_download_url": url, "updated_at": stamp})
+    tag = x["tag_name"]
+    web = info.get("web_url") or f"https://gitlab.com/{path}"
+    return info, {
+        "tag_name": tag,
+        "name": x.get("name") or tag,
+        "published_at": stamp,
+        "html_url": (x.get("_links") or {}).get("self") or f"{web}/-/releases/{quote(tag, safe='')}",
+        "assets": assets,
+    }
+
+
+def collect_app(api: requests.Session, gl: requests.Session, entry: dict,
+                prev_app: dict | None, apps_dir: Path) -> dict:
     owner, repo = entry["owner"], entry["repo"]
+    gitlab = entry.get("host") == "gitlab"
+    web = f"https://{'gitlab' if gitlab else 'github'}.com/{owner}/{repo}"
     base = {
         "id": entry["id"],
         "name": entry["name"],
         "category": entry["category"],
         "repo": f"{owner}/{repo}",
-        "repo_url": f"https://github.com/{owner}/{repo}",
+        "repo_url": web,
     }
     empty_release = {
         "description": "",
         "version": None,
         "release_title": None,
         "published_at": None,
-        "release_url": f"https://github.com/{owner}/{repo}/releases",
+        "release_url": f"{web}/-/releases" if gitlab else f"{web}/releases",
         "assets": [],
     }
 
     try:
-        info, rel = fetch_release(api, owner, repo)
+        if gitlab:
+            info, rel = fetch_release_gitlab(gl, f"{owner}/{repo}")
+        else:
+            info, rel = fetch_release(api, owner, repo)
     except (RuntimeError, requests.RequestException) as exc:
         warn(f"{entry['name']}: {exc}")
         if prev_app:
@@ -374,7 +442,9 @@ def download_all(apps: list[dict], cache_dir: Path) -> None:
             key = safe_name(a["name"])
             dest = folder / key
             fresh = key not in stamps or stamps[key] == a.get("updated_at")
-            if dest.exists() and dest.stat().st_size == a["size"] and fresh:
+            size_ok = dest.exists() and (dest.stat().st_size == a["size"]
+                                         or (a["size"] == 0 and key in stamps and dest.stat().st_size > 0))
+            if size_ok and fresh:
                 log(f"    = {a['name']} (cached)")
                 continue
             log(f"    ↓ {a['name']} ({fmt_size(a['size'])})")
@@ -578,10 +648,12 @@ def main() -> int:
     prev_apps = {a["id"]: a for a in prev.get("apps", [])}
 
     api = make_api_session()
+    gl = requests.Session()                    # no GitHub token must ever be sent to GitLab
+    gl.headers["User-Agent"] = USER_AGENT
     apps = []
     for e in entries:
-        log(f"• {e['owner']}/{e['repo']}  →  {e['name']}")
-        apps.append(collect_app(api, e, prev_apps.get(e["id"]), args.apps_dir))
+        log(f"• {e['host']}: {e['owner']}/{e['repo']}  →  {e['name']}")
+        apps.append(collect_app(api, gl, e, prev_apps.get(e["id"]), args.apps_dir))
 
     # -- do the archives need rebuilding?
     has_assets = any(a["assets"] for a in apps)
