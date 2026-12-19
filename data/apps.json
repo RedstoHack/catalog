@@ -541,28 +541,28 @@
       "repo": "norsehorse-dev/AgePonyAndroid",
       "repo_url": "https://github.com/norsehorse-dev/AgePonyAndroid",
       "description": "Kotlin implementation of the age encryption protocol for Android, with SSH key support. Encrypt and decrypt files locally — no servers, no accounts.",
-      "version": "v5.3.1",
-      "release_title": "AgePony 5.3.1",
-      "published_at": "2026-12-13T06:26:48Z",
-      "release_url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/tag/v5.3.1",
+      "version": "v5.4.0",
+      "release_title": "AgePony 5.4.0",
+      "published_at": "2026-12-19T06:53:42Z",
+      "release_url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/tag/v5.4.0",
       "assets": [
         {
-          "name": "AgePony-5.3.1-foss.apk",
-          "size": 6767495,
-          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.3.1/AgePony-5.3.1-foss.apk",
-          "updated_at": "2026-12-13T06:26:47Z"
+          "name": "AgePony-5.4.0-foss.apk",
+          "size": 7079104,
+          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.4.0/AgePony-5.4.0-foss.apk",
+          "updated_at": "2026-12-19T06:53:42Z"
         },
         {
-          "name": "AgePony-5.3.1-foss.apk.asc",
+          "name": "AgePony-5.4.0-foss.apk.asc",
           "size": 265,
-          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.3.1/AgePony-5.3.1-foss.apk.asc",
-          "updated_at": "2026-12-13T06:26:43Z"
+          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.4.0/AgePony-5.4.0-foss.apk.asc",
+          "updated_at": "2026-12-19T06:53:38Z"
         },
         {
-          "name": "AgePony-5.3.1-foss.apk.sha256",
+          "name": "AgePony-5.4.0-foss.apk.sha256",
           "size": 89,
-          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.3.1/AgePony-5.3.1-foss.apk.sha256",
-          "updated_at": "2026-12-13T06:26:43Z"
+          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.4.0/AgePony-5.4.0-foss.apk.sha256",
+          "updated_at": "2026-12-19T06:53:38Z"
         }
       ],
       "icon": "apps/AgePony/icon.png",
@@ -2878,154 +2878,154 @@
       "repo": "simplex-chat/simplex-chat",
       "repo_url": "https://github.com/simplex-chat/simplex-chat",
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
-      "version": "v7.1.7",
-      "release_title": "v7.1.7",
-      "published_at": "2026-12-07T13:00:42Z",
-      "release_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.7",
+      "version": "v7.1.10",
+      "release_title": "v7.1.10",
+      "published_at": "2026-12-18T15:20:36Z",
+      "release_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.10",
       "assets": [
         {
           "name": "LICENSE",
           "size": 34523,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/LICENSE",
-          "updated_at": "2026-12-07T13:00:44Z"
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/LICENSE",
+          "updated_at": "2026-12-18T15:20:38Z"
         },
         {
           "name": "simplex-aarch64.apk",
-          "size": 93361833,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-aarch64.apk",
-          "updated_at": "2026-12-07T13:05:03Z"
+          "size": 93365929,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-aarch64.apk",
+          "updated_at": "2026-12-18T15:22:14Z"
         },
         {
           "name": "simplex-armv7a.apk",
           "size": 100914869,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-armv7a.apk",
-          "updated_at": "2026-12-07T13:05:13Z"
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-armv7a.apk",
+          "updated_at": "2026-12-18T15:23:18Z"
         },
         {
           "name": "simplex-chat-macos-aarch64",
-          "size": 192685936,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-macos-aarch64",
-          "updated_at": "2026-12-07T14:05:34Z"
+          "size": 192706688,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-macos-aarch64",
+          "updated_at": "2026-12-18T19:20:57Z"
         },
         {
           "name": "simplex-chat-macos-x86-64",
-          "size": 93383040,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-macos-x86-64",
-          "updated_at": "2026-12-07T15:25:16Z"
+          "size": 93397240,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-macos-x86-64",
+          "updated_at": "2026-12-18T16:58:15Z"
         },
         {
           "name": "simplex-chat-ubuntu-22_04-aarch64",
-          "size": 114790120,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-22_04-aarch64",
-          "updated_at": "2026-12-07T13:44:26Z"
+          "size": 114790680,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-ubuntu-22_04-aarch64",
+          "updated_at": "2026-12-18T15:58:37Z"
         },
         {
           "name": "simplex-chat-ubuntu-22_04-aarch64.deb",
-          "size": 17544528,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-22_04-aarch64.deb",
-          "updated_at": "2026-12-07T13:44:30Z"
+          "size": 17545898,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-ubuntu-22_04-aarch64.deb",
+          "updated_at": "2026-12-18T15:58:41Z"
         },
         {
           "name": "simplex-chat-ubuntu-22_04-x86_64",
-          "size": 90996288,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-22_04-x86_64",
-          "updated_at": "2026-12-07T13:44:35Z"
+          "size": 91013280,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-ubuntu-22_04-x86_64",
+          "updated_at": "2026-12-18T16:05:21Z"
         },
         {
           "name": "simplex-chat-ubuntu-22_04-x86_64.deb",
-          "size": 14743880,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-22_04-x86_64.deb",
-          "updated_at": "2026-12-07T13:44:38Z"
+          "size": 14741038,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-ubuntu-22_04-x86_64.deb",
+          "updated_at": "2026-12-18T16:05:25Z"
         },
         {
           "name": "simplex-chat-ubuntu-24_04-aarch64",
-          "size": 114929408,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-24_04-aarch64",
-          "updated_at": "2026-12-07T13:34:19Z"
+          "size": 114929968,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-ubuntu-24_04-aarch64",
+          "updated_at": "2026-12-18T15:49:03Z"
         },
         {
           "name": "simplex-chat-ubuntu-24_04-aarch64.deb",
-          "size": 17484238,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-24_04-aarch64.deb",
-          "updated_at": "2026-12-07T13:34:22Z"
+          "size": 17489748,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-ubuntu-24_04-aarch64.deb",
+          "updated_at": "2026-12-18T15:49:08Z"
         },
         {
           "name": "simplex-chat-ubuntu-24_04-x86_64",
-          "size": 90996256,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-24_04-x86_64",
-          "updated_at": "2026-12-07T13:43:23Z"
+          "size": 91013248,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-ubuntu-24_04-x86_64",
+          "updated_at": "2026-12-18T15:58:51Z"
         },
         {
           "name": "simplex-chat-ubuntu-24_04-x86_64.deb",
-          "size": 14686746,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-24_04-x86_64.deb",
-          "updated_at": "2026-12-07T13:43:26Z"
+          "size": 14695546,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-ubuntu-24_04-x86_64.deb",
+          "updated_at": "2026-12-18T15:58:55Z"
         },
         {
           "name": "simplex-chat-windows-x86-64",
-          "size": 155480064,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-windows-x86-64",
-          "updated_at": "2026-12-07T13:44:20Z"
+          "size": 155495424,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-windows-x86-64",
+          "updated_at": "2026-12-18T16:06:08Z"
         },
         {
           "name": "simplex-desktop-aarch64.AppImage",
-          "size": 290073096,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-aarch64.AppImage",
-          "updated_at": "2026-12-07T14:11:04Z"
+          "size": 290069000,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-aarch64.AppImage",
+          "updated_at": "2026-12-18T16:24:55Z"
         },
         {
           "name": "simplex-desktop-macos-aarch64.dmg",
-          "size": 259073981,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-macos-aarch64.dmg",
-          "updated_at": "2026-12-07T14:34:46Z"
+          "size": 258962851,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-macos-aarch64.dmg",
+          "updated_at": "2026-12-18T19:54:30Z"
         },
         {
           "name": "simplex-desktop-macos-x86_64.dmg",
-          "size": 269353048,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-macos-x86_64.dmg",
-          "updated_at": "2026-12-07T16:06:51Z"
+          "size": 269433987,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-macos-x86_64.dmg",
+          "updated_at": "2026-12-18T17:46:32Z"
         },
         {
           "name": "simplex-desktop-ubuntu-22_04-aarch64.deb",
-          "size": 258567694,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-ubuntu-22_04-aarch64.deb",
-          "updated_at": "2026-12-07T14:10:17Z"
+          "size": 258532318,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-ubuntu-22_04-aarch64.deb",
+          "updated_at": "2026-12-18T16:24:09Z"
         },
         {
           "name": "simplex-desktop-ubuntu-22_04-x86_64.deb",
-          "size": 262407388,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-ubuntu-22_04-x86_64.deb",
-          "updated_at": "2026-12-07T14:08:53Z"
+          "size": 262396978,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-ubuntu-22_04-x86_64.deb",
+          "updated_at": "2026-12-18T16:29:43Z"
         },
         {
           "name": "simplex-desktop-ubuntu-24_04-aarch64.deb",
-          "size": 257312634,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-ubuntu-24_04-aarch64.deb",
-          "updated_at": "2026-12-07T13:48:08Z"
+          "size": 257362576,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-ubuntu-24_04-aarch64.deb",
+          "updated_at": "2026-12-18T16:02:57Z"
         },
         {
           "name": "simplex-desktop-ubuntu-24_04-x86_64.deb",
-          "size": 261382864,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-ubuntu-24_04-x86_64.deb",
-          "updated_at": "2026-12-07T14:05:40Z"
+          "size": 261338748,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-ubuntu-24_04-x86_64.deb",
+          "updated_at": "2026-12-18T16:16:14Z"
         },
         {
           "name": "simplex-desktop-windows-x86_64.msi",
-          "size": 224722944,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-windows-x86_64.msi",
-          "updated_at": "2026-12-07T13:59:49Z"
+          "size": 224739328,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-windows-x86_64.msi",
+          "updated_at": "2026-12-18T16:23:24Z"
         },
         {
           "name": "simplex-desktop-x86_64.AppImage",
-          "size": 294898168,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-x86_64.AppImage",
-          "updated_at": "2026-12-07T14:09:48Z"
+          "size": 294881784,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-x86_64.AppImage",
+          "updated_at": "2026-12-18T16:30:59Z"
         },
         {
           "name": "simplex.apk",
-          "size": 93361833,
-          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex.apk",
-          "updated_at": "2026-12-07T13:05:23Z"
+          "size": 93365929,
+          "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex.apk",
+          "updated_at": "2026-12-18T15:25:09Z"
         }
       ],
       "icon": "apps/SimpleX Chat/icon.png",
@@ -3352,7 +3352,7 @@
     "archives": [
       {
         "name": "Apps-part1of15.zip",
-        "size": 1978452547,
+        "size": 1978764156,
         "apps": [
           "KeePassDX",
           "KeePassXC",
@@ -3467,7 +3467,7 @@
       },
       {
         "name": "Apps-part12of15.zip",
-        "size": 1882918417,
+        "size": 1883005409,
         "apps": [
           "AyuGram Desktop",
           "Session",
@@ -3477,7 +3477,7 @@
       },
       {
         "name": "Apps-part13of15.zip",
-        "size": 1752269127,
+        "size": 1752254356,
         "apps": [
           "SimpleX Chat"
         ],
@@ -3485,7 +3485,7 @@
       },
       {
         "name": "Apps-part14of15.zip",
-        "size": 1942925707,
+        "size": 1942885687,
         "apps": [
           "SimpleX Chat",
           "Element X",
@@ -3506,5 +3506,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-19T04:16:04Z"
+  "updated_at": "2026-12-19T10:36:08Z"
 }
