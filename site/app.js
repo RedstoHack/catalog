@@ -327,11 +327,14 @@ function renderChrome() {
   brand.textContent = t("title");
 
   langBtn.textContent = lang === "ru" ? "EN" : "RU";
-  langBtn.title = langBtn.ariaLabel = t("langTitle");
+  langBtn.title = t("langTitle");
+  langBtn.setAttribute("aria-label", t("langTitle"));
 
   const next = theme === "dark" ? "light" : "dark";
   themeBtn.replaceChildren(theme === "dark" ? ICONS.sun() : ICONS.moon());
-  themeBtn.title = themeBtn.ariaLabel = next === "light" ? t("toLight") : t("toDark");
+  const themeLabel = next === "light" ? t("toLight") : t("toDark");
+  themeBtn.title = themeLabel;
+  themeBtn.setAttribute("aria-label", themeLabel);
 
   if (DATA && DATA.repo_url) ghLink.href = safeUrl(DATA.repo_url);
   if (!ghLink.firstChild) ghLink.append(ICONS.github());

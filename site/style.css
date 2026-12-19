@@ -282,7 +282,7 @@ h2 { font-size: 22px; margin: 32px 0 14px; }
   cursor: zoom-out;
 }
 .lightbox[hidden] { display: none; }
-.lightbox img { max-width: 100%; max-height: calc(100vh - 48px); width: auto; height: auto; object-fit: contain; border-radius: 8px; }
+.lightbox img { max-width: calc(100vw - 48px); max-height: calc(100vh - 48px); width: auto; height: auto; object-fit: contain; border-radius: 8px; }
 
 @media (max-width: 520px) {
   .row { gap: 12px; padding: 12px; }
