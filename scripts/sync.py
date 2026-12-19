@@ -29,7 +29,7 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-API = "https://api.github.com"
+API = os.environ.get("GITHUB_API_URL", "https://api.github.com").rstrip("/")
 USER_AGENT = "app-catalog-sync"
 
 IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".avif"}
@@ -293,7 +293,8 @@ def collect_app(api: requests.Session, entry: dict, prev_app: dict | None, apps_
             app = {**base, **empty_release, "description": description}
         else:
             assets = [
-                {"name": a["name"], "size": int(a["size"]), "url": a["browser_download_url"]}
+                {"name": a["name"], "size": int(a["size"]), "url": a["browser_download_url"],
+                 "updated_at": a.get("updated_at")}
                 for a in rel.get("assets", [])
                 if a.get("state", "uploaded") == "uploaded"
             ]
@@ -351,25 +352,36 @@ def download_all(apps: list[dict], cache_dir: Path) -> None:
         if not app["assets"]:
             continue
         folder = cache_dir / app["id"]
-        tag_file = folder / ".version"
-        if tag_file.exists() and tag_file.read_text(encoding="utf-8") != app["version"]:
+        manifest_file = folder / ".manifest.json"
+        manifest = load_json(manifest_file, {}) or {}
+        if manifest.get("version") not in (None, app["version"]):
             shutil.rmtree(folder)             # a new version is out - the old files are not needed
+            manifest = {}
         folder.mkdir(parents=True, exist_ok=True)
+        stamps: dict = manifest.get("assets", {})
 
         wanted = {safe_name(a["name"]) for a in app["assets"]}
         for f in folder.iterdir():
-            if f.name != ".version" and f.name not in wanted:
+            if f.name != ".manifest.json" and f.name not in wanted:
                 f.unlink()
+
+        def save_manifest() -> None:
+            manifest_file.write_text(
+                json.dumps({"version": app["version"], "assets": stamps}), encoding="utf-8")
 
         log(f"▸ {app['name']} {app['version']}")
         for a in app["assets"]:
-            dest = folder / safe_name(a["name"])
-            if dest.exists() and dest.stat().st_size == a["size"]:
+            key = safe_name(a["name"])
+            dest = folder / key
+            fresh = key not in stamps or stamps[key] == a.get("updated_at")
+            if dest.exists() and dest.stat().st_size == a["size"] and fresh:
                 log(f"    = {a['name']} (cached)")
                 continue
             log(f"    ↓ {a['name']} ({fmt_size(a['size'])})")
             download_file(a["url"], dest, a["size"])
-        tag_file.write_text(app["version"], encoding="utf-8")
+            stamps[key] = a.get("updated_at")
+            save_manifest()                   # remember progress even if a later file fails
+        save_manifest()
 
 
 # ───────────────────────────── archives ─────────────────────────────
@@ -379,12 +391,14 @@ def entry_cost(arcname: str, size: int) -> int:
     return size + 300 + 2 * len(arcname.encode("utf-8"))
 
 
-def plan_archives(apps: list[dict], cache_dir: Path, limit: int) -> list[dict]:
+def plan_archives(apps: list[dict], cache_dir: Path, limit: int) -> tuple[list[dict], list[dict]]:
     """
     Distributes files across archives. An app is kept in one archive whenever
     possible; when files do not fit, the next part is started.
+    Returns (parts, skipped) where skipped are single files larger than the limit.
     """
     parts: list[dict] = []
+    skipped: list[dict] = []
     cur = {"items": [], "size": 1024, "apps": []}
 
     def flush():
@@ -404,10 +418,12 @@ def plan_archives(apps: list[dict], cache_dir: Path, limit: int) -> list[dict]:
         items.append({"arc": f"{app['id']}/VERSION.txt", "data": version_txt, "size": len(version_txt)})
         for a in app["assets"]:
             path = cache_dir / app["id"] / safe_name(a["name"])
+            size = path.stat().st_size if path.exists() else a["size"]
             items.append({"arc": f"{app['id']}/{safe_name(a['name'])}", "path": path,
-                          "size": path.stat().st_size})
+                          "size": size, "app": app["name"]})
 
-        total = sum(entry_cost(i["arc"], i["size"]) for i in items)
+        total = sum(entry_cost(i["arc"], i["size"]) for i in items
+                    if entry_cost(i["arc"], i["size"]) <= limit - 1024)
         if cur["items"] and cur["size"] + total > limit and total <= limit - 1024:
             flush()                            # move the whole app to a new part
 
@@ -416,6 +432,7 @@ def plan_archives(apps: list[dict], cache_dir: Path, limit: int) -> list[dict]:
             if cost > limit - 1024:
                 warn(f"{it['arc']} ({fmt_size(it['size'])}) is larger than the archive limit - "
                      f"left out of the archives, available via the direct link only")
+                skipped.append(it)
                 continue
             if cur["items"] and cur["size"] + cost > limit:
                 flush()
@@ -424,16 +441,20 @@ def plan_archives(apps: list[dict], cache_dir: Path, limit: int) -> list[dict]:
             if app["id"] not in cur["apps"]:
                 cur["apps"].append(app["id"])
     flush()
-    return parts
+    return parts, skipped
 
 
 def build_archives(apps: list[dict], cache_dir: Path, dist_dir: Path,
-                   limit: int, prefix: str) -> list[dict]:
+                   limit: int, prefix: str) -> tuple[list[dict], list[dict]]:
     if dist_dir.exists():
         shutil.rmtree(dist_dir)
     dist_dir.mkdir(parents=True)
 
-    parts = plan_archives(apps, cache_dir, limit)
+    parts, skipped = plan_archives(apps, cache_dir, limit)
+    expected = sum(len(a["assets"]) for a in apps)
+    planned = sum(1 for p in parts for it in p["items"] if "path" in it) + len(skipped)
+    if planned != expected:
+        raise RuntimeError(f"internal check failed: {expected} files expected, {planned} planned")
     n = len(parts)
     result = []
     for i, part in enumerate(parts, 1):
@@ -447,12 +468,16 @@ def build_archives(apps: list[dict], cache_dir: Path, dist_dir: Path,
                     zf.writestr(it["arc"], it["data"])
                 else:
                     zf.write(it["path"], it["arc"])
+        with zipfile.ZipFile(path) as zf:
+            if len(zf.namelist()) != len(part["items"]):
+                raise RuntimeError(f"{name}: archive has {len(zf.namelist())} entries, "
+                                   f"expected {len(part['items'])}")
         size = path.stat().st_size
         if size >= 2 * 1024 ** 3:
             raise RuntimeError(f"{name} is {fmt_size(size)} - over the GitHub limit. "
                                f"Lower max_archive_mb in config.json")
         result.append({"name": name, "size": size, "apps": part["apps"]})
-    return result
+    return result, skipped
 
 
 def version_changes(apps: list[dict], prev_apps: dict[str, dict]) -> list[str]:
@@ -466,6 +491,8 @@ def version_changes(apps: list[dict], prev_apps: dict[str, dict]) -> list[str]:
             lines.append(f"- **{a['name']}**: added ({a['version']})")
         elif old != a["version"]:
             lines.append(f"- **{a['name']}**: {old} -> {a['version']}")
+        elif app_differs(a, prev_apps[a["id"]]):
+            lines.append(f"- **{a['name']}**: files changed ({a['version']})")
     current = {a["id"] for a in apps}
     for app_id, old in prev_apps.items():
         if app_id not in current:
@@ -474,7 +501,7 @@ def version_changes(apps: list[dict], prev_apps: dict[str, dict]) -> list[str]:
 
 
 def write_release_notes(apps: list[dict], archives: list[dict], dist_dir: Path,
-                        changes: list[str]) -> None:
+                        changes: list[str], skipped: list[dict] | None = None) -> None:
     by_id = {a["id"]: a for a in apps}
     lines = ["Automatically collected latest releases.", "", f"Updated: {now_iso()}", ""]
     lines += ["### Updated apps", ""] + (changes or ["- No version changes"]) + [""]
@@ -484,14 +511,37 @@ def write_release_notes(apps: list[dict], archives: list[dict], dist_dir: Path,
             app = by_id[app_id]
             lines.append(f"- **{app['name']}** — {app['version']}")
         lines.append("")
+    if skipped:
+        lines += ["### Not included (file is larger than the archive limit)", ""]
+        lines += [f"- **{it['app']}**: {it['arc'].split('/', 1)[1]} ({fmt_size(it['size'])})" for it in skipped]
+        lines.append("")
     (dist_dir / "RELEASE_NOTES.md").write_text("\n".join(lines), encoding="utf-8")
 
 
 # ───────────────────────────── main ─────────────────────────────
 
-def fingerprint(apps: list[dict]) -> list:
-    return [[a["id"], a.get("version"), [[x["name"], x["size"]] for x in a.get("assets", [])]]
-            for a in apps]
+def app_differs(n: dict, o: dict) -> bool:
+    """True if version, file list, sizes or upload times of one app differ."""
+    if n.get("version") != o.get("version"):
+        return True
+    na = sorted(n.get("assets", []), key=lambda x: x["name"])
+    oa = sorted(o.get("assets", []), key=lambda x: x["name"])
+    if len(na) != len(oa):
+        return True
+    for x, y in zip(na, oa):
+        if x["name"] != y["name"] or x["size"] != y["size"]:
+            return True
+        # older data files have no upload time - do not rebuild just because of that
+        if "updated_at" in y and x.get("updated_at") != y.get("updated_at"):
+            return True
+    return False
+
+
+def apps_differ(new: list[dict], old: list[dict]) -> bool:
+    """True if any app changed, or apps were added, removed or reordered."""
+    if [a["id"] for a in new] != [a["id"] for a in old]:
+        return True
+    return any(app_differs(n, o) for n, o in zip(new, old))
 
 
 def main() -> int:
@@ -506,9 +556,16 @@ def main() -> int:
                     help="owner/repo that hosts the catalog (defaults to GITHUB_REPOSITORY)")
     ap.add_argument("--max-mb", type=int, help="max size of one archive in MB (overrides config.json)")
     ap.add_argument("--force", action="store_true", help="rebuild archives even if nothing changed")
+    ap.add_argument("--check", action="store_true",
+                    help="only decide whether archives must be rebuilt (sets the archives_changed output), write nothing")
     ap.add_argument("--metadata-only", action="store_true",
                     help="only refresh data/apps.json, no downloads or archives (for testing)")
     args = ap.parse_args()
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
 
     cfg = load_config(args.config)
     limit_mb = args.max_mb or int(cfg["max_archive_mb"])
@@ -532,7 +589,7 @@ def main() -> int:
     changed = bool(
         has_assets and not args.metadata_only and (
             args.force
-            or fingerprint(apps) != fingerprint(prev.get("apps", []))
+            or apps_differ(apps, prev.get("apps", []))
             or not prev_lib
             or prev_lib.get("max_mb") != limit_mb
             or any(not x["name"].startswith(cfg["archive_prefix"]) for x in prev_lib.get("archives", []))
@@ -540,12 +597,17 @@ def main() -> int:
         )
     )
 
+    if args.check:
+        set_output("archives_changed", "true" if changed else "false")
+        log(f"\nCheck only: archives need rebuilding: {'yes' if changed else 'no'}")
+        return 0
+
     library = prev_lib if has_assets else None
     if changed:
         log("\nChanges found - downloading releases and building archives")
         download_all(apps, args.cache)
-        archives = build_archives(apps, args.cache, args.dist, limit, cfg["archive_prefix"])
-        write_release_notes(apps, archives, args.dist, version_changes(apps, prev_apps))
+        archives, skipped = build_archives(apps, args.cache, args.dist, limit, cfg["archive_prefix"])
+        write_release_notes(apps, archives, args.dist, version_changes(apps, prev_apps), skipped)
         tag = cfg["release_tag"]
         repo_url = f"https://github.com/{args.repo}" if args.repo else None
         for arc in archives:
