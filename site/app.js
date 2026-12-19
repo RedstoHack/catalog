@@ -276,7 +276,7 @@ function viewApp(id) {
     ? el("div", { class: "files" }, app.assets.map((a) =>
         el("a", { class: "file", href: safeUrl(a.url), rel: "noopener" },
           el("span", { class: "fname" }, a.name),
-          el("span", { class: "fsize" }, fmtSize(a.size)))))
+          el("span", { class: "fsize" }, a.size ? fmtSize(a.size) : ""))))
     : el("p", { class: "note" }, t("noFiles"));
 
   show(
