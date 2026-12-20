@@ -541,28 +541,28 @@
       "repo": "norsehorse-dev/AgePonyAndroid",
       "repo_url": "https://github.com/norsehorse-dev/AgePonyAndroid",
       "description": "Kotlin implementation of the age encryption protocol for Android, with SSH key support. Encrypt and decrypt files locally — no servers, no accounts.",
-      "version": "v5.4.0",
-      "release_title": "AgePony 5.4.0",
-      "published_at": "2026-12-19T06:53:42Z",
-      "release_url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/tag/v5.4.0",
+      "version": "v5.4.1",
+      "release_title": "AgePony 5.4.1",
+      "published_at": "2026-12-20T07:48:13Z",
+      "release_url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/tag/v5.4.1",
       "assets": [
         {
-          "name": "AgePony-5.4.0-foss.apk",
+          "name": "AgePony-5.4.1-foss.apk",
           "size": 7079104,
-          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.4.0/AgePony-5.4.0-foss.apk",
-          "updated_at": "2026-12-19T06:53:42Z"
+          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.4.1/AgePony-5.4.1-foss.apk",
+          "updated_at": "2026-12-20T07:48:12Z"
         },
         {
-          "name": "AgePony-5.4.0-foss.apk.asc",
+          "name": "AgePony-5.4.1-foss.apk.asc",
           "size": 265,
-          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.4.0/AgePony-5.4.0-foss.apk.asc",
-          "updated_at": "2026-12-19T06:53:38Z"
+          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.4.1/AgePony-5.4.1-foss.apk.asc",
+          "updated_at": "2026-12-20T07:48:09Z"
         },
         {
-          "name": "AgePony-5.4.0-foss.apk.sha256",
+          "name": "AgePony-5.4.1-foss.apk.sha256",
           "size": 89,
-          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.4.0/AgePony-5.4.0-foss.apk.sha256",
-          "updated_at": "2026-12-19T06:53:38Z"
+          "url": "https://github.com/norsehorse-dev/AgePonyAndroid/releases/download/v5.4.1/AgePony-5.4.1-foss.apk.sha256",
+          "updated_at": "2026-12-20T07:48:09Z"
         }
       ],
       "icon": "apps/AgePony/icon.png",
@@ -3506,5 +3506,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-19T10:36:08Z"
+  "updated_at": "2026-12-20T10:46:29Z"
 }
