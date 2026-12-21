@@ -1914,7 +1914,7 @@
       "category": "communication",
       "repo": "ttrroyy/RawlineMobile",
       "repo_url": "https://github.com/ttrroyy/RawlineMobile",
-      "description": "Rawline: Android-клиент sing-box/Xray с поддержкой MRTT, qWDTT, CSQTT, WDTT Plus, FreeTurn, olcRTC, OpenFlux, DNS-туннелей и S3 Bypass",
+      "description": "RawlineMobile: клиент sing-box/Xray для Android с поддержкой MRTT, qWDTT, WDTT Plus, CSQTT, FreeTurn, olcRTC, OpenFlux, DNS-туннелей и S3 Bypass",
       "version": "rawline-1.2.6",
       "release_title": "1.2.6",
       "published_at": "2026-12-16T16:07:19Z",
@@ -3512,5 +3512,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-20T19:15:59Z"
+  "updated_at": "2026-12-21T12:38:35Z"
 }
