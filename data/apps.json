@@ -1388,70 +1388,70 @@
       "repo": "KaringX/karing",
       "repo_url": "https://github.com/KaringX/karing",
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
-      "version": "v1.2.28.3100",
-      "release_title": "v1.2.28.3100",
-      "published_at": "2026-12-13T10:06:37Z",
-      "release_url": "https://github.com/KaringX/karing/releases/tag/v1.2.28.3100",
+      "version": "v1.2.29.3210",
+      "release_title": "v1.2.29.3210",
+      "published_at": "2026-12-23T04:20:40Z",
+      "release_url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3210",
       "assets": [
         {
-          "name": "karing_1.2.28.3100_android_arm.apk",
-          "size": 108211178,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm.apk",
-          "updated_at": "2026-12-13T10:03:32Z"
+          "name": "karing_1.2.29.3210_android_arm.apk",
+          "size": 107484314,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_android_arm.apk",
+          "updated_at": "2026-12-23T03:37:00Z"
         },
         {
-          "name": "karing_1.2.28.3100_android_arm64-v8a.apk",
-          "size": 61647250,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm64-v8a.apk",
-          "updated_at": "2026-12-13T10:04:11Z"
+          "name": "karing_1.2.29.3210_android_arm64-v8a.apk",
+          "size": 61137014,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_android_arm64-v8a.apk",
+          "updated_at": "2026-12-23T03:39:59Z"
         },
         {
-          "name": "karing_1.2.28.3100_android_armeabi-v7a.apk",
-          "size": 62081736,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_armeabi-v7a.apk",
-          "updated_at": "2026-12-13T10:05:50Z"
+          "name": "karing_1.2.29.3210_android_armeabi-v7a.apk",
+          "size": 61757744,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_android_armeabi-v7a.apk",
+          "updated_at": "2026-12-23T03:42:46Z"
         },
         {
-          "name": "karing_1.2.28.3100_linux_amd64.AppImage",
-          "size": 73677304,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.AppImage",
-          "updated_at": "2026-12-13T10:44:58Z"
+          "name": "karing_1.2.29.3210_linux_amd64.AppImage",
+          "size": 116922872,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_linux_amd64.AppImage",
+          "updated_at": "2026-12-23T05:20:39Z"
         },
         {
-          "name": "karing_1.2.28.3100_linux_amd64.deb",
-          "size": 50923412,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.deb",
-          "updated_at": "2026-12-13T10:17:37Z"
+          "name": "karing_1.2.29.3210_linux_amd64.deb",
+          "size": 88465232,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_linux_amd64.deb",
+          "updated_at": "2026-12-23T03:48:19Z"
         },
         {
-          "name": "karing_1.2.28.3100_linux_amd64.rpm",
-          "size": 62916993,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.rpm",
-          "updated_at": "2026-12-13T10:31:38Z"
+          "name": "karing_1.2.29.3210_linux_amd64.rpm",
+          "size": 112480918,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_linux_amd64.rpm",
+          "updated_at": "2026-12-23T04:20:15Z"
         },
         {
-          "name": "karing_1.2.28.3100_macos_universal.dmg",
-          "size": 121489913,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_macos_universal.dmg",
-          "updated_at": "2026-12-13T10:24:01Z"
+          "name": "karing_1.2.29.3210_macos_universal.dmg",
+          "size": 120900603,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_macos_universal.dmg",
+          "updated_at": "2026-12-23T03:41:39Z"
         },
         {
-          "name": "karing_1.2.28.3100_macos_universal.pkg",
-          "size": 122280816,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_macos_universal.pkg",
-          "updated_at": "2026-12-13T10:08:53Z"
+          "name": "karing_1.2.29.3210_macos_universal.pkg",
+          "size": 121681875,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_macos_universal.pkg",
+          "updated_at": "2026-12-23T03:42:14Z"
         },
         {
-          "name": "karing_1.2.28.3100_windows_x64.exe",
-          "size": 52417846,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_windows_x64.exe",
-          "updated_at": "2026-12-13T10:06:14Z"
+          "name": "karing_1.2.29.3210_windows_x64.exe",
+          "size": 52605841,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_windows_x64.exe",
+          "updated_at": "2026-12-23T03:35:22Z"
         },
         {
-          "name": "karing_1.2.28.3100_windows_x64.zip",
-          "size": 75623047,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_windows_x64.zip",
-          "updated_at": "2026-12-13T10:06:34Z"
+          "name": "karing_1.2.29.3210_windows_x64.zip",
+          "size": 75748982,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_windows_x64.zip",
+          "updated_at": "2026-12-23T03:35:53Z"
         }
       ],
       "icon": "apps/Karing/icon.png",
@@ -2446,17 +2446,17 @@
       "category": "communication",
       "repo": "Memosik/LetsTune",
       "repo_url": "https://github.com/Memosik/LetsTune",
-      "description": "LetsTune — VPN-клиент для Windows (CSQTT 2.5 / SRTP через DION): управление серверами из приложения, API-мультиссылки на несколько серверов со сроком действия, проверка доступности и перезапуск сервисов.",
-      "version": "v1.3.0",
-      "release_title": "LetsTune 1.3.0",
-      "published_at": "2026-12-20T17:58:11Z",
-      "release_url": "https://github.com/Memosik/LetsTune/releases/tag/v1.3.0",
+      "description": "LetsTune — VPN-клиент для Windows (CSQTT 2.5 / SRTP через DION): управление серверами из приложения, API-мультиссылки на несколько серверов со сроком действия (подгружаются с сервера на любом ПК), проверка доступности и перезапуск сервисов.",
+      "version": "v1.4.0",
+      "release_title": "LetsTune 1.4.0",
+      "published_at": "2026-12-23T09:54:01Z",
+      "release_url": "https://github.com/Memosik/LetsTune/releases/tag/v1.4.0",
       "assets": [
         {
-          "name": "LetsTune-1.3.0-portable.exe",
-          "size": 110560133,
-          "url": "https://github.com/Memosik/LetsTune/releases/download/v1.3.0/LetsTune-1.3.0-portable.exe",
-          "updated_at": "2026-12-20T17:58:37Z"
+          "name": "LetsTune-1.4.0-portable.exe",
+          "size": 110557584,
+          "url": "https://github.com/Memosik/LetsTune/releases/download/v1.4.0/LetsTune-1.4.0-portable.exe",
+          "updated_at": "2026-12-23T09:54:31Z"
         }
       ],
       "icon": "apps/LetsTune/icon.png",
@@ -3266,22 +3266,22 @@
       "repo": "organicmaps/organicmaps",
       "repo_url": "https://github.com/organicmaps/organicmaps",
       "description": "🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!",
-      "version": "2026.12.02-5-android",
-      "release_title": "2026.12.02-5-android",
-      "published_at": "2026-12-02T23:48:55Z",
-      "release_url": "https://github.com/organicmaps/organicmaps/releases/tag/2026.12.02-5-android",
+      "version": "2026.12.23-1-android",
+      "release_title": "2026.12.23-1-android",
+      "published_at": "2026-12-23T00:54:29Z",
+      "release_url": "https://github.com/organicmaps/organicmaps/releases/tag/2026.12.23-1-android",
       "assets": [
         {
-          "name": "OrganicMaps-26120205-web-release.apk",
-          "size": 66071726,
-          "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk",
-          "updated_at": "2026-12-02T23:48:54Z"
+          "name": "OrganicMaps-26122301-web-release.apk",
+          "size": 66138937,
+          "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.23-1-android/OrganicMaps-26122301-web-release.apk",
+          "updated_at": "2026-12-23T00:54:29Z"
         },
         {
-          "name": "OrganicMaps-26120205-web-release.apk.sha256sum",
+          "name": "OrganicMaps-26122301-web-release.apk.sha256sum",
           "size": 103,
-          "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk.sha256sum",
-          "updated_at": "2026-12-02T23:48:52Z"
+          "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.23-1-android/OrganicMaps-26122301-web-release.apk.sha256sum",
+          "updated_at": "2026-12-23T00:54:26Z"
         }
       ],
       "icon": "apps/Organic Maps/icon.png",
@@ -3395,7 +3395,7 @@
       },
       {
         "name": "Apps-part4of15.zip",
-        "size": 1155705450,
+        "size": 1283621350,
         "apps": [
           "Karing",
           "Xray Android",
@@ -3445,7 +3445,7 @@
       },
       {
         "name": "Apps-part9of15.zip",
-        "size": 1639585646,
+        "size": 1639583097,
         "apps": [
           "Ghostlane",
           "LetsTune"
@@ -3501,7 +3501,7 @@
       },
       {
         "name": "Apps-part15of15.zip",
-        "size": 577689842,
+        "size": 577757053,
         "apps": [
           "bitchat",
           "Mumble",
@@ -3512,5 +3512,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-22T17:40:24Z"
+  "updated_at": "2026-12-23T12:08:23Z"
 }
