@@ -1388,70 +1388,70 @@
       "repo": "KaringX/karing",
       "repo_url": "https://github.com/KaringX/karing",
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
-      "version": "v1.2.29.3211",
-      "release_title": "v1.2.29.3211",
-      "published_at": "2026-12-24T03:40:08Z",
-      "release_url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3211",
+      "version": "v1.2.29.3212",
+      "release_title": "v1.2.29.3212",
+      "published_at": "2026-12-24T10:20:18Z",
+      "release_url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3212",
       "assets": [
         {
-          "name": "karing_1.2.29.3211_android_arm.apk",
-          "size": 107479838,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_android_arm.apk",
-          "updated_at": "2026-12-24T03:09:00Z"
+          "name": "karing_1.2.29.3212_android_arm.apk",
+          "size": 107495918,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_android_arm.apk",
+          "updated_at": "2026-12-24T10:06:52Z"
         },
         {
-          "name": "karing_1.2.29.3211_android_arm64-v8a.apk",
-          "size": 61136410,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_android_arm64-v8a.apk",
-          "updated_at": "2026-12-24T03:08:25Z"
+          "name": "karing_1.2.29.3212_android_arm64-v8a.apk",
+          "size": 61143506,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_android_arm64-v8a.apk",
+          "updated_at": "2026-12-24T10:07:51Z"
         },
         {
-          "name": "karing_1.2.29.3211_android_armeabi-v7a.apk",
-          "size": 61751724,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_android_armeabi-v7a.apk",
-          "updated_at": "2026-12-24T03:07:55Z"
+          "name": "karing_1.2.29.3212_android_armeabi-v7a.apk",
+          "size": 61762956,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_android_armeabi-v7a.apk",
+          "updated_at": "2026-12-24T10:08:15Z"
         },
         {
-          "name": "karing_1.2.29.3211_linux_amd64.AppImage",
-          "size": 116914680,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_linux_amd64.AppImage",
-          "updated_at": "2026-12-24T03:55:21Z"
+          "name": "karing_1.2.29.3212_linux_amd64.AppImage",
+          "size": 116918776,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_linux_amd64.AppImage",
+          "updated_at": "2026-12-24T10:45:44Z"
         },
         {
-          "name": "karing_1.2.29.3211_linux_amd64.deb",
-          "size": 88454968,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_linux_amd64.deb",
-          "updated_at": "2026-12-24T03:22:41Z"
+          "name": "karing_1.2.29.3212_linux_amd64.deb",
+          "size": 88489134,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_linux_amd64.deb",
+          "updated_at": "2026-12-24T10:20:14Z"
         },
         {
-          "name": "karing_1.2.29.3211_linux_amd64.rpm",
-          "size": 112490889,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_linux_amd64.rpm",
-          "updated_at": "2026-12-24T03:40:06Z"
+          "name": "karing_1.2.29.3212_linux_amd64.rpm",
+          "size": 112502516,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_linux_amd64.rpm",
+          "updated_at": "2026-12-24T10:34:29Z"
         },
         {
-          "name": "karing_1.2.29.3211_macos_universal.dmg",
-          "size": 120906429,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_macos_universal.dmg",
-          "updated_at": "2026-12-24T03:07:35Z"
+          "name": "karing_1.2.29.3212_macos_universal.dmg",
+          "size": 120935875,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_macos_universal.dmg",
+          "updated_at": "2026-12-24T10:08:56Z"
         },
         {
-          "name": "karing_1.2.29.3211_macos_universal.pkg",
-          "size": 121685852,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_macos_universal.pkg",
-          "updated_at": "2026-12-24T03:05:25Z"
+          "name": "karing_1.2.29.3212_macos_universal.pkg",
+          "size": 121705738,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_macos_universal.pkg",
+          "updated_at": "2026-12-24T10:10:17Z"
         },
         {
-          "name": "karing_1.2.29.3211_windows_x64.exe",
-          "size": 52602177,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_windows_x64.exe",
-          "updated_at": "2026-12-24T03:00:10Z"
+          "name": "karing_1.2.29.3212_windows_x64.exe",
+          "size": 52602104,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_windows_x64.exe",
+          "updated_at": "2026-12-24T10:10:48Z"
         },
         {
-          "name": "karing_1.2.29.3211_windows_x64.zip",
-          "size": 75752045,
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_windows_x64.zip",
-          "updated_at": "2026-12-24T03:04:45Z"
+          "name": "karing_1.2.29.3212_windows_x64.zip",
+          "size": 75747893,
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_windows_x64.zip",
+          "updated_at": "2026-12-24T10:11:09Z"
         }
       ],
       "icon": "apps/Karing/icon.png",
@@ -3111,16 +3111,16 @@
       "repo": "deltachat/deltachat-android",
       "repo_url": "https://github.com/deltachat/deltachat-android",
       "description": "Decentralized private messenger with chat-shared tools and games for Android",
-      "version": "v2.69.0",
-      "release_title": "v2.69.0",
-      "published_at": "2026-11-10T16:34:20Z",
-      "release_url": "https://github.com/deltachat/deltachat-android/releases/tag/v2.69.0",
+      "version": "v2.73.0",
+      "release_title": "v2.73.0",
+      "published_at": "2026-12-24T12:08:42Z",
+      "release_url": "https://github.com/deltachat/deltachat-android/releases/tag/v2.73.0",
       "assets": [
         {
-          "name": "deltachat-gplay-release-2.69.0.apk",
-          "size": 69946203,
-          "url": "https://github.com/deltachat/deltachat-android/releases/download/v2.69.0/deltachat-gplay-release-2.69.0.apk",
-          "updated_at": "2026-11-10T16:34:14Z"
+          "name": "deltachat-gplay-release-2.73.0.apk",
+          "size": 70582524,
+          "url": "https://github.com/deltachat/deltachat-android/releases/download/v2.73.0/deltachat-gplay-release-2.73.0.apk",
+          "updated_at": "2026-12-24T12:08:39Z"
         }
       ],
       "icon": "apps/Delta Chat/icon.png",
@@ -3395,7 +3395,7 @@
       },
       {
         "name": "Apps-part4of15.zip",
-        "size": 1283610967,
+        "size": 1283740371,
         "apps": [
           "Karing",
           "Xray Android",
@@ -3491,7 +3491,7 @@
       },
       {
         "name": "Apps-part14of15.zip",
-        "size": 1942885687,
+        "size": 1943522008,
         "apps": [
           "SimpleX Chat",
           "Element X",
@@ -3512,5 +3512,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-24T05:14:33Z"
+  "updated_at": "2026-12-24T12:25:20Z"
 }
