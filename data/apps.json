@@ -38,22 +38,22 @@
       "repo": "Kunzisoft/KeePassDX",
       "repo_url": "https://github.com/Kunzisoft/KeePassDX",
       "description": "Lightweight vault and password manager for Android, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.",
-      "version": "4.6.2",
-      "release_title": "🔓 Love lock",
-      "published_at": "2026-12-13T12:18:24Z",
-      "release_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.2",
+      "version": "4.6.3",
+      "release_title": "🎊 Glistening Garlands",
+      "published_at": "2026-12-24T16:43:13Z",
+      "release_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.3",
       "assets": [
         {
-          "name": "KeePassDX-4.6.2-free.apk",
-          "size": 16365888,
-          "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.2/KeePassDX-4.6.2-free.apk",
-          "updated_at": "2026-12-13T12:16:52Z"
+          "name": "KeePassDX-4.6.3-free.apk",
+          "size": 16381366,
+          "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.3/KeePassDX-4.6.3-free.apk",
+          "updated_at": "2026-12-24T16:42:55Z"
         },
         {
-          "name": "KeePassDX-4.6.2-libre.apk",
-          "size": 16359011,
-          "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.2/KeePassDX-4.6.2-libre.apk",
-          "updated_at": "2026-12-13T12:16:54Z"
+          "name": "KeePassDX-4.6.3-libre.apk",
+          "size": 16374273,
+          "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.3/KeePassDX-4.6.3-libre.apk",
+          "updated_at": "2026-12-24T16:43:11Z"
         }
       ],
       "icon": "apps/KeePassDX/icon.png",
@@ -3358,7 +3358,7 @@
     "archives": [
       {
         "name": "Apps-part1of15.zip",
-        "size": 1980561668,
+        "size": 1980592408,
         "apps": [
           "KeePassDX",
           "KeePassXC",
@@ -3512,5 +3512,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-24T12:25:20Z"
+  "updated_at": "2026-12-24T20:37:32Z"
 }
