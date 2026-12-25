@@ -1656,28 +1656,28 @@
       "repo": "Gedsh/InviZible",
       "repo_url": "https://github.com/Gedsh/InviZible",
       "description": "Android application for online privacy and security",
-      "version": "v2.7.9-beta",
-      "release_title": "InviZible Pro Beta v2.7.9",
-      "published_at": "2026-12-12T19:55:53Z",
-      "release_url": "https://github.com/Gedsh/InviZible/releases/tag/v2.7.9-beta",
+      "version": "v2.8.0-beta",
+      "release_title": "InviZible Pro Beta v2.8.0",
+      "published_at": "2026-12-24T21:30:54Z",
+      "release_url": "https://github.com/Gedsh/InviZible/releases/tag/v2.8.0-beta",
       "assets": [
         {
-          "name": "Invizible_Pro__beta_ver.2.7.9.apk",
-          "size": 47079006,
-          "url": "https://github.com/Gedsh/InviZible/releases/download/v2.7.9-beta/Invizible_Pro__beta_ver.2.7.9.apk",
-          "updated_at": "2026-12-12T19:52:22Z"
+          "name": "Invizible_Pro__beta_ver.2.8.0.apk",
+          "size": 47123610,
+          "url": "https://github.com/Gedsh/InviZible/releases/download/v2.8.0-beta/Invizible_Pro__beta_ver.2.8.0.apk",
+          "updated_at": "2026-12-24T21:27:54Z"
         },
         {
-          "name": "Invizible_Pro__beta_ver.2.7.9_arm64.apk",
-          "size": 47857317,
-          "url": "https://github.com/Gedsh/InviZible/releases/download/v2.7.9-beta/Invizible_Pro__beta_ver.2.7.9_arm64.apk",
-          "updated_at": "2026-12-12T19:53:30Z"
+          "name": "Invizible_Pro__beta_ver.2.8.0_arm64.apk",
+          "size": 47891430,
+          "url": "https://github.com/Gedsh/InviZible/releases/download/v2.8.0-beta/Invizible_Pro__beta_ver.2.8.0_arm64.apk",
+          "updated_at": "2026-12-24T21:29:18Z"
         },
         {
-          "name": "Invizible_Pro__beta_ver.2.7.9_x86_64.apk",
-          "size": 50157784,
-          "url": "https://github.com/Gedsh/InviZible/releases/download/v2.7.9-beta/Invizible_Pro__beta_ver.2.7.9_x86_64.apk",
-          "updated_at": "2026-12-12T19:54:34Z"
+          "name": "Invizible_Pro__beta_ver.2.8.0_x86_64.apk",
+          "size": 50200769,
+          "url": "https://github.com/Gedsh/InviZible/releases/download/v2.8.0-beta/Invizible_Pro__beta_ver.2.8.0_x86_64.apk",
+          "updated_at": "2026-12-24T21:30:51Z"
         }
       ],
       "icon": "apps/InviZible Pro/icon.png",
@@ -3405,7 +3405,7 @@
       },
       {
         "name": "Apps-part5of15.zip",
-        "size": 1805739842,
+        "size": 1805861544,
         "apps": [
           "AmneziaVPN",
           "InviZible Pro",
@@ -3512,5 +3512,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-24T20:37:32Z"
+  "updated_at": "2026-12-25T04:55:25Z"
 }
