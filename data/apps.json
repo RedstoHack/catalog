@@ -1464,34 +1464,34 @@
       "repo": "SaeedDev94/Xray",
       "repo_url": "https://github.com/SaeedDev94/Xray",
       "description": "Xray GUI Client For Android",
-      "version": "v13.4.0",
-      "release_title": "v13.4.0",
-      "published_at": "2026-12-17T17:35:20Z",
-      "release_url": "https://github.com/SaeedDev94/Xray/releases/tag/v13.4.0",
+      "version": "v13.5.0",
+      "release_title": "v13.5.0",
+      "published_at": "2026-12-25T10:03:50Z",
+      "release_url": "https://github.com/SaeedDev94/Xray/releases/tag/v13.5.0",
       "assets": [
         {
-          "name": "Xray-v13.4.0-1321.apk",
-          "size": 41577983,
-          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.4.0/Xray-v13.4.0-1321.apk",
-          "updated_at": "2026-12-17T17:35:19Z"
+          "name": "Xray-v13.5.0-1331.apk",
+          "size": 42496855,
+          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.5.0/Xray-v13.5.0-1331.apk",
+          "updated_at": "2026-12-25T10:03:34Z"
         },
         {
-          "name": "Xray-v13.4.0-1322.apk",
-          "size": 42347519,
-          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.4.0/Xray-v13.4.0-1322.apk",
-          "updated_at": "2026-12-17T17:35:18Z"
+          "name": "Xray-v13.5.0-1332.apk",
+          "size": 43365047,
+          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.5.0/Xray-v13.5.0-1332.apk",
+          "updated_at": "2026-12-25T10:03:33Z"
         },
         {
-          "name": "Xray-v13.4.0-1323.apk",
-          "size": 41670215,
-          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.4.0/Xray-v13.4.0-1323.apk",
-          "updated_at": "2026-12-17T17:35:18Z"
+          "name": "Xray-v13.5.0-1333.apk",
+          "size": 42606235,
+          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.5.0/Xray-v13.5.0-1333.apk",
+          "updated_at": "2026-12-25T10:03:47Z"
         },
         {
-          "name": "Xray-v13.4.0-1324.apk",
-          "size": 44858097,
-          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.4.0/Xray-v13.4.0-1324.apk",
-          "updated_at": "2026-12-17T17:35:19Z"
+          "name": "Xray-v13.5.0-1334.apk",
+          "size": 45941557,
+          "url": "https://github.com/SaeedDev94/Xray/releases/download/v13.5.0/Xray-v13.5.0-1334.apk",
+          "updated_at": "2026-12-25T10:03:49Z"
         }
       ],
       "icon": "apps/Xray Android/icon.png",
@@ -3395,7 +3395,7 @@
       },
       {
         "name": "Apps-part4of15.zip",
-        "size": 1283740371,
+        "size": 1287696251,
         "apps": [
           "Karing",
           "Xray Android",
@@ -3512,5 +3512,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-25T04:55:25Z"
+  "updated_at": "2026-12-25T12:04:15Z"
 }
