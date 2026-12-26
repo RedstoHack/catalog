@@ -57,3 +57,4 @@ https://github.com/mumble-voip/mumble, Mumble, Communication
 # -- Tools
 https://github.com/organicmaps/organicmaps, Organic Maps, Tools
 https://github.com/termux/termux-app, Termux, Tools
+https://github.com/RedstoHack/FakeGPS, FakeGPS, Tools
