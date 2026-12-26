@@ -27,7 +27,7 @@
       "icon": "🧰",
       "description": "Handy everyday utilities",
       "description_ru": "Полезные утилиты на каждый день",
-      "count": 2
+      "count": 3
     }
   ],
   "apps": [
@@ -3266,22 +3266,22 @@
       "repo": "organicmaps/organicmaps",
       "repo_url": "https://github.com/organicmaps/organicmaps",
       "description": "🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!",
-      "version": "2026.12.23-1-android",
-      "release_title": "2026.12.23-1-android",
-      "published_at": "2026-12-23T00:54:29Z",
-      "release_url": "https://github.com/organicmaps/organicmaps/releases/tag/2026.12.23-1-android",
+      "version": "2026.12.26-2-android",
+      "release_title": "2026.12.26-2-android",
+      "published_at": "2026-12-26T12:13:08Z",
+      "release_url": "https://github.com/organicmaps/organicmaps/releases/tag/2026.12.26-2-android",
       "assets": [
         {
-          "name": "OrganicMaps-26122301-web-release.apk",
-          "size": 66138937,
-          "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.23-1-android/OrganicMaps-26122301-web-release.apk",
-          "updated_at": "2026-12-23T00:54:29Z"
+          "name": "OrganicMaps-26122602-web-release.apk",
+          "size": 66138957,
+          "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.26-2-android/OrganicMaps-26122602-web-release.apk",
+          "updated_at": "2026-12-26T12:13:08Z"
         },
         {
-          "name": "OrganicMaps-26122301-web-release.apk.sha256sum",
+          "name": "OrganicMaps-26122602-web-release.apk.sha256sum",
           "size": 103,
-          "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.23-1-android/OrganicMaps-26122301-web-release.apk.sha256sum",
-          "updated_at": "2026-12-23T00:54:26Z"
+          "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.26-2-android/OrganicMaps-26122602-web-release.apk.sha256sum",
+          "updated_at": "2026-12-26T12:13:05Z"
         }
       ],
       "icon": "apps/Organic Maps/icon.png",
@@ -3348,6 +3348,28 @@
         "apps/Termux/screenshots/3.jpg",
         "apps/Termux/screenshots/4.jpg"
       ]
+    },
+    {
+      "id": "FakeGPS",
+      "name": "FakeGPS",
+      "category": "tools",
+      "repo": "RedstoHack/FakeGPS",
+      "repo_url": "https://github.com/RedstoHack/FakeGPS",
+      "description": "FakeGPS App for Android",
+      "version": "1.0",
+      "release_title": "1.0 First release",
+      "published_at": "2026-12-26T08:53:15Z",
+      "release_url": "https://github.com/RedstoHack/FakeGPS/releases/tag/1.0",
+      "assets": [
+        {
+          "name": "FakeGPS-1.0.apk",
+          "size": 94097,
+          "url": "https://github.com/RedstoHack/FakeGPS/releases/download/1.0/FakeGPS-1.0.apk",
+          "updated_at": "2026-12-26T08:41:14Z"
+        }
+      ],
+      "icon": null,
+      "screenshots": []
     }
   ],
   "library": {
@@ -3501,16 +3523,17 @@
       },
       {
         "name": "Apps-part15of15.zip",
-        "size": 577757053,
+        "size": 577851541,
         "apps": [
           "bitchat",
           "Mumble",
           "Organic Maps",
-          "Termux"
+          "Termux",
+          "FakeGPS"
         ],
         "url": "https://github.com/RedstoHack/catalog/releases/download/library-latest/Apps-part15of15.zip"
       }
     ]
   },
-  "updated_at": "2026-12-26T04:55:20Z"
+  "updated_at": "2026-12-26T15:57:17Z"
 }
