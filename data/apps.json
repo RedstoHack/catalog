@@ -3368,7 +3368,7 @@
           "updated_at": "2026-12-26T08:41:14Z"
         }
       ],
-      "icon": null,
+      "icon": "apps/FakeGPS/icon.png",
       "screenshots": [
         "apps/FakeGPS/screenshots/1.jpg",
         "apps/FakeGPS/screenshots/2.jpg",
@@ -3539,5 +3539,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-26T16:41:51Z"
+  "updated_at": "2026-12-26T16:44:24Z"
 }
