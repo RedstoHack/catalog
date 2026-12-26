@@ -3369,7 +3369,11 @@
         }
       ],
       "icon": null,
-      "screenshots": []
+      "screenshots": [
+        "apps/FakeGPS/screenshots/1.jpg",
+        "apps/FakeGPS/screenshots/2.jpg",
+        "apps/FakeGPS/screenshots/3.jpg"
+      ]
     }
   ],
   "library": {
@@ -3535,5 +3539,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-26T15:57:17Z"
+  "updated_at": "2026-12-26T16:41:51Z"
 }
