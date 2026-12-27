@@ -2567,52 +2567,82 @@
       "repo": "ttrroyy/MRTT",
       "repo_url": "https://github.com/ttrroyy/MRTT",
       "description": "Туннель через TURN-серверы звонков VK и MAX: Android-клиент и сервер",
-      "version": "v2.6",
-      "release_title": "MRTT 2.6",
-      "published_at": "2026-12-15T21:15:09Z",
-      "release_url": "https://github.com/ttrroyy/MRTT/releases/tag/v2.6",
+      "version": "v2.7",
+      "release_title": "MRTT 2.7",
+      "published_at": "2026-12-27T07:03:57Z",
+      "release_url": "https://github.com/ttrroyy/MRTT/releases/tag/v2.7",
       "assets": [
         {
           "name": "MRTT-arm64-v8a.apk",
-          "size": 67361211,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/MRTT-arm64-v8a.apk",
-          "updated_at": "2026-12-15T21:15:07Z"
+          "size": 57135998,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/MRTT-arm64-v8a.apk",
+          "updated_at": "2026-12-27T07:03:30Z"
         },
         {
           "name": "MRTT-armeabi-v7a.apk",
-          "size": 67708664,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/MRTT-armeabi-v7a.apk",
-          "updated_at": "2026-12-15T21:15:06Z"
+          "size": 57487977,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/MRTT-armeabi-v7a.apk",
+          "updated_at": "2026-12-27T07:03:24Z"
+        },
+        {
+          "name": "mrtt-panel-install.sh",
+          "size": 7378,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt-panel-install.sh",
+          "updated_at": "2026-12-27T07:03:30Z"
+        },
+        {
+          "name": "mrtt-panel-linux-amd64",
+          "size": 46567586,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt-panel-linux-amd64",
+          "updated_at": "2026-12-27T07:03:27Z"
+        },
+        {
+          "name": "mrtt-panel-linux-arm64",
+          "size": 45875362,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt-panel-linux-arm64",
+          "updated_at": "2026-12-27T07:03:33Z"
+        },
+        {
+          "name": "mrtt-panel-linux-armv7",
+          "size": 46137506,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt-panel-linux-armv7",
+          "updated_at": "2026-12-27T07:03:36Z"
+        },
+        {
+          "name": "mrtt-panel-SHA256SUMS.txt",
+          "size": 355,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt-panel-SHA256SUMS.txt",
+          "updated_at": "2026-12-27T07:03:31Z"
         },
         {
           "name": "MRTT-universal.apk",
-          "size": 85294902,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/MRTT-universal.apk",
-          "updated_at": "2026-12-15T21:15:07Z"
+          "size": 75206703,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/MRTT-universal.apk",
+          "updated_at": "2026-12-27T07:03:28Z"
         },
         {
           "name": "MRTT-x86_64.apk",
-          "size": 68030330,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/MRTT-x86_64.apk",
-          "updated_at": "2026-12-15T21:15:06Z"
+          "size": 57812509,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/MRTT-x86_64.apk",
+          "updated_at": "2026-12-27T07:03:23Z"
         },
         {
-          "name": "mrtt_server-v2.6.tar.gz",
-          "size": 47397834,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/mrtt_server-v2.6.tar.gz",
-          "updated_at": "2026-12-15T21:14:51Z"
+          "name": "mrtt_server-v2.7.tar.gz",
+          "size": 36949331,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt_server-v2.7.tar.gz",
+          "updated_at": "2026-12-27T07:03:10Z"
         },
         {
-          "name": "mrtt_server-v2.6.tar.gz.sha256",
+          "name": "mrtt_server-v2.7.tar.gz.sha256",
           "size": 90,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/mrtt_server-v2.6.tar.gz.sha256",
-          "updated_at": "2026-12-15T21:14:54Z"
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt_server-v2.7.tar.gz.sha256",
+          "updated_at": "2026-12-27T07:03:13Z"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 347,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.6/SHA256SUMS.txt",
-          "updated_at": "2026-12-15T21:14:37Z"
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/SHA256SUMS.txt",
+          "updated_at": "2026-12-27T07:02:57Z"
         }
       ],
       "icon": "apps/MRTT/icon.png",
@@ -3480,7 +3510,7 @@
       },
       {
         "name": "Apps-part10of15.zip",
-        "size": 1068783398,
+        "size": 1156171816,
         "apps": [
           "TUNA VPN",
           "OlConnect",
@@ -3539,5 +3569,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-27T04:39:49Z"
+  "updated_at": "2026-12-27T11:50:44Z"
 }
