@@ -1340,40 +1340,40 @@
       "repo": "throneproj/ThroneForAndroid",
       "repo_url": "https://github.com/throneproj/ThroneForAndroid",
       "description": "Android GUI proxy utility (Empowered by sing-box)",
-      "version": "v2.1.2",
-      "release_title": "v2.1.2",
-      "published_at": "2026-12-17T04:03:40Z",
-      "release_url": "https://github.com/throneproj/ThroneForAndroid/releases/tag/v2.1.2",
+      "version": "v2.2.0",
+      "release_title": "v2.2.0",
+      "published_at": "2026-12-29T11:19:48Z",
+      "release_url": "https://github.com/throneproj/ThroneForAndroid/releases/tag/v2.2.0",
       "assets": [
         {
           "name": "SHA256SUMS",
           "size": 278,
-          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/SHA256SUMS",
-          "updated_at": "2026-12-17T04:03:36Z"
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.0/SHA256SUMS",
+          "updated_at": "2026-12-29T11:19:30Z"
         },
         {
-          "name": "Throne-2.1.2-arm64-v8a.apk",
-          "size": 43504768,
-          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/Throne-2.1.2-arm64-v8a.apk",
-          "updated_at": "2026-12-17T04:03:39Z"
+          "name": "Throne-2.2.0-arm64-v8a.apk",
+          "size": 46921166,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.0/Throne-2.2.0-arm64-v8a.apk",
+          "updated_at": "2026-12-29T11:19:46Z"
         },
         {
-          "name": "Throne-2.1.2-armeabi-v7a.apk",
-          "size": 43746846,
-          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/Throne-2.1.2-armeabi-v7a.apk",
-          "updated_at": "2026-12-17T04:03:38Z"
+          "name": "Throne-2.2.0-armeabi-v7a.apk",
+          "size": 47417428,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.0/Throne-2.2.0-armeabi-v7a.apk",
+          "updated_at": "2026-12-29T11:19:33Z"
         },
         {
-          "name": "Throne-2.1.2-x86_64.apk",
-          "size": 45944777,
-          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/Throne-2.1.2-x86_64.apk",
-          "updated_at": "2026-12-17T04:03:38Z"
+          "name": "Throne-2.2.0-x86_64.apk",
+          "size": 49599191,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.0/Throne-2.2.0-x86_64.apk",
+          "updated_at": "2026-12-29T11:19:34Z"
         },
         {
           "name": "throne-update.json",
           "size": 834,
-          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/throne-update.json",
-          "updated_at": "2026-12-17T04:03:36Z"
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.0/throne-update.json",
+          "updated_at": "2026-12-29T11:19:30Z"
         }
       ],
       "icon": "apps/Throne/icon.png",
@@ -2065,376 +2065,376 @@
       "repo": "ghostlane-project/ghostlane",
       "repo_url": "https://github.com/ghostlane-project/ghostlane",
       "description": "A VPN client that hides the tunnel inside a WebRTC video call. olcRTC, plus Reality, Hysteria2 and XHTTP. Kotlin Multiplatform — Android, iOS, macOS, Windows, Linux.",
-      "version": "v1.0.558",
-      "release_title": "Ghostlane 1.0.558",
-      "published_at": "2026-12-28T02:39:35Z",
-      "release_url": "https://github.com/ghostlane-project/ghostlane/releases/tag/v1.0.558",
+      "version": "v1.0.560",
+      "release_title": "Ghostlane 1.0.560",
+      "published_at": "2026-12-29T10:09:16Z",
+      "release_url": "https://github.com/ghostlane-project/ghostlane/releases/tag/v1.0.560",
       "assets": [
         {
           "name": "gate-report.json",
-          "size": 52049,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/gate-report.json",
-          "updated_at": "2026-12-28T02:37:42Z"
+          "size": 52075,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/gate-report.json",
+          "updated_at": "2026-12-29T10:06:12Z"
         },
         {
           "name": "gate-report.md",
-          "size": 9222,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/gate-report.md",
-          "updated_at": "2026-12-28T02:37:44Z"
+          "size": 9623,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/gate-report.md",
+          "updated_at": "2026-12-29T10:06:13Z"
         },
         {
-          "name": "Ghostlane-1.0.558-android-armeabi-v7a-release.apk",
-          "size": 21531590,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-1.0.558-android-armeabi-v7a-release.apk",
-          "updated_at": "2026-12-28T02:32:07Z"
+          "name": "Ghostlane-1.0.560-android-armeabi-v7a-release.apk",
+          "size": 21674146,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-1.0.560-android-armeabi-v7a-release.apk",
+          "updated_at": "2026-12-29T10:02:37Z"
         },
         {
-          "name": "Ghostlane-1.0.558-android-play.aab",
-          "size": 65107540,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-1.0.558-android-play.aab",
-          "updated_at": "2026-12-28T02:32:11Z"
+          "name": "Ghostlane-1.0.560-android-play.aab",
+          "size": 65591769,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-1.0.560-android-play.aab",
+          "updated_at": "2026-12-29T10:02:40Z"
         },
         {
-          "name": "Ghostlane-1.0.558-android-release.apk",
-          "size": 59326475,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-1.0.558-android-release.apk",
-          "updated_at": "2026-12-28T02:32:15Z"
+          "name": "Ghostlane-1.0.560-android-release.apk",
+          "size": 59787795,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-1.0.560-android-release.apk",
+          "updated_at": "2026-12-29T10:02:46Z"
         },
         {
-          "name": "Ghostlane-1.0.558-linux-amd64.AppImage",
-          "size": 130710008,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-1.0.558-linux-amd64.AppImage",
-          "updated_at": "2026-12-28T02:37:53Z"
+          "name": "Ghostlane-1.0.560-linux-amd64.AppImage",
+          "size": 130976248,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-1.0.560-linux-amd64.AppImage",
+          "updated_at": "2026-12-29T10:06:19Z"
         },
         {
-          "name": "Ghostlane-1.0.558-macos-amd64.dmg",
-          "size": 108377835,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-1.0.558-macos-amd64.dmg",
-          "updated_at": "2026-12-28T02:38:07Z"
+          "name": "Ghostlane-1.0.560-macos-amd64.dmg",
+          "size": 108625064,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-1.0.560-macos-amd64.dmg",
+          "updated_at": "2026-12-29T10:06:42Z"
         },
         {
-          "name": "Ghostlane-1.0.558-macos-arm64.dmg",
-          "size": 103605009,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-1.0.558-macos-arm64.dmg",
-          "updated_at": "2026-12-28T02:38:28Z"
+          "name": "Ghostlane-1.0.560-macos-arm64.dmg",
+          "size": 103849707,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-1.0.560-macos-arm64.dmg",
+          "updated_at": "2026-12-29T10:07:43Z"
         },
         {
-          "name": "Ghostlane-1.0.558-windows-amd64-portable.zip",
-          "size": 104155106,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-1.0.558-windows-amd64-portable.zip",
-          "updated_at": "2026-12-28T02:38:52Z"
+          "name": "Ghostlane-1.0.560-windows-amd64-portable.zip",
+          "size": 104459073,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-1.0.560-windows-amd64-portable.zip",
+          "updated_at": "2026-12-29T10:08:26Z"
         },
         {
-          "name": "Ghostlane-1.0.558-windows-amd64.exe",
-          "size": 106389256,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-1.0.558-windows-amd64.exe",
-          "updated_at": "2026-12-28T02:39:00Z"
+          "name": "Ghostlane-1.0.560-windows-amd64.exe",
+          "size": 106692360,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-1.0.560-windows-amd64.exe",
+          "updated_at": "2026-12-29T10:08:31Z"
         },
         {
-          "name": "Ghostlane-1.0.558-windows-amd64.msi",
-          "size": 105766912,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-1.0.558-windows-amd64.msi",
-          "updated_at": "2026-12-28T02:39:05Z"
+          "name": "Ghostlane-1.0.560-windows-amd64.msi",
+          "size": 106070016,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-1.0.560-windows-amd64.msi",
+          "updated_at": "2026-12-29T10:08:36Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-amd64.apk",
-          "size": 26862431,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-amd64.apk",
-          "updated_at": "2026-12-28T02:33:16Z"
+          "name": "ghostlane-cli-1.0.560-linux-amd64.apk",
+          "size": 27137949,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-amd64.apk",
+          "updated_at": "2026-12-29T10:03:33Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-amd64.deb",
-          "size": 26011120,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-amd64.deb",
-          "updated_at": "2026-12-28T02:33:19Z"
+          "name": "ghostlane-cli-1.0.560-linux-amd64.deb",
+          "size": 26266360,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-amd64.deb",
+          "updated_at": "2026-12-29T10:03:35Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-amd64.pkg.tar.zst",
-          "size": 23818610,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-amd64.pkg.tar.zst",
-          "updated_at": "2026-12-28T02:33:40Z"
+          "name": "ghostlane-cli-1.0.560-linux-amd64.pkg.tar.zst",
+          "size": 24087730,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-amd64.pkg.tar.zst",
+          "updated_at": "2026-12-29T10:03:38Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-amd64.rpm",
-          "size": 25848344,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-amd64.rpm",
-          "updated_at": "2026-12-28T02:33:54Z"
+          "name": "ghostlane-cli-1.0.560-linux-amd64.rpm",
+          "size": 26104954,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-amd64.rpm",
+          "updated_at": "2026-12-29T10:03:45Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-amd64.tar.gz",
-          "size": 25328157,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-amd64.tar.gz",
-          "updated_at": "2026-12-28T02:34:09Z"
+          "name": "ghostlane-cli-1.0.560-linux-amd64.tar.gz",
+          "size": 25578766,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-amd64.tar.gz",
+          "updated_at": "2026-12-29T10:03:47Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-arm64.apk",
-          "size": 25292319,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-arm64.apk",
-          "updated_at": "2026-12-28T02:34:24Z"
+          "name": "ghostlane-cli-1.0.560-linux-arm64.apk",
+          "size": 25553397,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-arm64.apk",
+          "updated_at": "2026-12-29T10:03:51Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-arm64.deb",
-          "size": 24854168,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-arm64.deb",
-          "updated_at": "2026-12-28T02:34:27Z"
+          "name": "ghostlane-cli-1.0.560-linux-arm64.deb",
+          "size": 25089056,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-arm64.deb",
+          "updated_at": "2026-12-29T10:03:53Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-arm64.pkg.tar.zst",
-          "size": 22649869,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-arm64.pkg.tar.zst",
-          "updated_at": "2026-12-28T02:34:30Z"
+          "name": "ghostlane-cli-1.0.560-linux-arm64.pkg.tar.zst",
+          "size": 22871362,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-arm64.pkg.tar.zst",
+          "updated_at": "2026-12-29T10:04:08Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-arm64.rpm",
-          "size": 24610303,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-arm64.rpm",
-          "updated_at": "2026-12-28T02:34:44Z"
+          "name": "ghostlane-cli-1.0.560-linux-arm64.rpm",
+          "size": 24840456,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-arm64.rpm",
+          "updated_at": "2026-12-29T10:04:11Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-arm64.tar.gz",
-          "size": 23718292,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-arm64.tar.gz",
-          "updated_at": "2026-12-28T02:34:58Z"
+          "name": "ghostlane-cli-1.0.560-linux-arm64.tar.gz",
+          "size": 23944117,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-arm64.tar.gz",
+          "updated_at": "2026-12-29T10:04:14Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-arm7.apk",
-          "size": 24581789,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-arm7.apk",
-          "updated_at": "2026-12-28T02:35:02Z"
+          "name": "ghostlane-cli-1.0.560-linux-arm7.apk",
+          "size": 24803677,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-arm7.apk",
+          "updated_at": "2026-12-29T10:04:16Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-arm7.deb",
-          "size": 24180850,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-arm7.deb",
-          "updated_at": "2026-12-28T02:35:20Z"
+          "name": "ghostlane-cli-1.0.560-linux-arm7.deb",
+          "size": 24425652,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-arm7.deb",
+          "updated_at": "2026-12-29T10:04:19Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-arm7.pkg.tar.zst",
-          "size": 22339137,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-arm7.pkg.tar.zst",
-          "updated_at": "2026-12-28T02:35:32Z"
+          "name": "ghostlane-cli-1.0.560-linux-arm7.pkg.tar.zst",
+          "size": 22581667,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-arm7.pkg.tar.zst",
+          "updated_at": "2026-12-29T10:04:25Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-arm7.rpm",
-          "size": 23918245,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-arm7.rpm",
-          "updated_at": "2026-12-28T02:35:35Z"
+          "name": "ghostlane-cli-1.0.560-linux-arm7.rpm",
+          "size": 24163259,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-arm7.rpm",
+          "updated_at": "2026-12-29T10:04:27Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-linux-arm7.tar.gz",
-          "size": 23175976,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-linux-arm7.tar.gz",
-          "updated_at": "2026-12-28T02:35:38Z"
+          "name": "ghostlane-cli-1.0.560-linux-arm7.tar.gz",
+          "size": 23411782,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-linux-arm7.tar.gz",
+          "updated_at": "2026-12-29T10:04:30Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-router-aarch64-engine.upx",
-          "size": 6474168,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-router-aarch64-engine.upx",
-          "updated_at": "2026-12-28T02:35:44Z"
+          "name": "ghostlane-cli-1.0.560-router-aarch64-engine.upx",
+          "size": 6526356,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-router-aarch64-engine.upx",
+          "updated_at": "2026-12-29T10:04:45Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-router-aarch64-SHA256SUMS",
+          "name": "ghostlane-cli-1.0.560-router-aarch64-SHA256SUMS",
           "size": 1181,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-router-aarch64-SHA256SUMS",
-          "updated_at": "2026-12-28T02:35:41Z"
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-router-aarch64-SHA256SUMS",
+          "updated_at": "2026-12-29T10:04:33Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-router-aarch64-SHA256SUMS.sig",
+          "name": "ghostlane-cli-1.0.560-router-aarch64-SHA256SUMS.sig",
           "size": 64,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-router-aarch64-SHA256SUMS.sig",
-          "updated_at": "2026-12-28T02:35:42Z"
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-router-aarch64-SHA256SUMS.sig",
+          "updated_at": "2026-12-29T10:04:34Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-router-aarch64.ipk",
-          "size": 12994040,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-router-aarch64.ipk",
-          "updated_at": "2026-12-28T02:35:59Z"
+          "name": "ghostlane-cli-1.0.560-router-aarch64.ipk",
+          "size": 13088943,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-router-aarch64.ipk",
+          "updated_at": "2026-12-29T10:04:53Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-router-aarch64.tar.gz",
-          "size": 13105523,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-router-aarch64.tar.gz",
-          "updated_at": "2026-12-28T02:36:01Z"
+          "name": "ghostlane-cli-1.0.560-router-aarch64.tar.gz",
+          "size": 13205068,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-router-aarch64.tar.gz",
+          "updated_at": "2026-12-29T10:04:55Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-router-mipsel-engine.upx",
-          "size": 6054808,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-router-mipsel-engine.upx",
-          "updated_at": "2026-12-28T02:37:14Z"
+          "name": "ghostlane-cli-1.0.560-router-mipsel-engine.upx",
+          "size": 6103644,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-router-mipsel-engine.upx",
+          "updated_at": "2026-12-29T10:05:30Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-router-mipsel-SHA256SUMS",
+          "name": "ghostlane-cli-1.0.560-router-mipsel-SHA256SUMS",
           "size": 728,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-router-mipsel-SHA256SUMS",
-          "updated_at": "2026-12-28T02:37:03Z"
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-router-mipsel-SHA256SUMS",
+          "updated_at": "2026-12-29T10:05:16Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-router-mipsel-SHA256SUMS.sig",
+          "name": "ghostlane-cli-1.0.560-router-mipsel-SHA256SUMS.sig",
           "size": 64,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-router-mipsel-SHA256SUMS.sig",
-          "updated_at": "2026-12-28T02:37:05Z"
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-router-mipsel-SHA256SUMS.sig",
+          "updated_at": "2026-12-29T10:05:18Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-router-mipsel.ipk",
-          "size": 12131428,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-router-mipsel.ipk",
-          "updated_at": "2026-12-28T02:37:17Z"
+          "name": "ghostlane-cli-1.0.560-router-mipsel.ipk",
+          "size": 12228154,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-router-mipsel.ipk",
+          "updated_at": "2026-12-29T10:05:42Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-router-mipsel.tar.gz",
-          "size": 12188694,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-router-mipsel.tar.gz",
-          "updated_at": "2026-12-28T02:37:19Z"
+          "name": "ghostlane-cli-1.0.560-router-mipsel.tar.gz",
+          "size": 12285628,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-router-mipsel.tar.gz",
+          "updated_at": "2026-12-29T10:06:01Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-SHA256SUMS",
+          "name": "ghostlane-cli-1.0.560-SHA256SUMS",
           "size": 1588,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-SHA256SUMS",
-          "updated_at": "2026-12-28T02:33:12Z"
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-SHA256SUMS",
+          "updated_at": "2026-12-29T10:03:29Z"
         },
         {
-          "name": "ghostlane-cli-1.0.558-SHA256SUMS.sig",
+          "name": "ghostlane-cli-1.0.560-SHA256SUMS.sig",
           "size": 64,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-cli-1.0.558-SHA256SUMS.sig",
-          "updated_at": "2026-12-28T02:33:13Z"
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-cli-1.0.560-SHA256SUMS.sig",
+          "updated_at": "2026-12-29T10:03:30Z"
         },
         {
           "name": "Ghostlane-linux-x64.AppImage",
-          "size": 130710008,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-linux-x64.AppImage",
-          "updated_at": "2026-12-28T02:37:59Z"
+          "size": 130976248,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-linux-x64.AppImage",
+          "updated_at": "2026-12-29T10:06:37Z"
         },
         {
           "name": "Ghostlane-mac-arm64.dmg",
-          "size": 103605009,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-mac-arm64.dmg",
-          "updated_at": "2026-12-28T02:38:46Z"
+          "size": 103849707,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-mac-arm64.dmg",
+          "updated_at": "2026-12-29T10:07:47Z"
         },
         {
           "name": "Ghostlane-mac-x64.dmg",
-          "size": 108377835,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-mac-x64.dmg",
-          "updated_at": "2026-12-28T02:38:23Z"
+          "size": 108625064,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-mac-x64.dmg",
+          "updated_at": "2026-12-29T10:07:25Z"
         },
         {
           "name": "ghostlane-speed-results.json",
-          "size": 136842,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane-speed-results.json",
-          "updated_at": "2026-12-28T02:39:34Z"
+          "size": 140081,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane-speed-results.json",
+          "updated_at": "2026-12-29T10:09:14Z"
         },
         {
           "name": "Ghostlane-universal.apk",
-          "size": 59326475,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-universal.apk",
-          "updated_at": "2026-12-28T02:32:33Z"
+          "size": 59787795,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-universal.apk",
+          "updated_at": "2026-12-29T10:03:03Z"
         },
         {
           "name": "Ghostlane-win-x64.exe",
-          "size": 106389256,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-win-x64.exe",
-          "updated_at": "2026-12-28T02:39:12Z"
+          "size": 106692360,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-win-x64.exe",
+          "updated_at": "2026-12-29T10:08:54Z"
         },
         {
           "name": "Ghostlane-win-x64.msi",
-          "size": 105766912,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/Ghostlane-win-x64.msi",
-          "updated_at": "2026-12-28T02:39:29Z"
+          "size": 106070016,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/Ghostlane-win-x64.msi",
+          "updated_at": "2026-12-29T10:09:10Z"
         },
         {
-          "name": "ghostlane_1.0.558_aarch64_cortex-a53.apk",
-          "size": 13069509,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_aarch64_cortex-a53.apk",
-          "updated_at": "2026-12-28T02:36:17Z"
+          "name": "ghostlane_1.0.560_aarch64_cortex-a53.apk",
+          "size": 13167870,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_aarch64_cortex-a53.apk",
+          "updated_at": "2026-12-29T10:04:57Z"
         },
         {
-          "name": "ghostlane_1.0.558_aarch64_cortex-a53.ipk",
-          "size": 12995916,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_aarch64_cortex-a53.ipk",
-          "updated_at": "2026-12-28T02:36:21Z"
+          "name": "ghostlane_1.0.560_aarch64_cortex-a53.ipk",
+          "size": 13090781,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_aarch64_cortex-a53.ipk",
+          "updated_at": "2026-12-29T10:04:59Z"
         },
         {
-          "name": "ghostlane_1.0.558_aarch64_cortex-a72.apk",
-          "size": 13069510,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_aarch64_cortex-a72.apk",
-          "updated_at": "2026-12-28T02:36:25Z"
+          "name": "ghostlane_1.0.560_aarch64_cortex-a72.apk",
+          "size": 13167872,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_aarch64_cortex-a72.apk",
+          "updated_at": "2026-12-29T10:05:02Z"
         },
         {
-          "name": "ghostlane_1.0.558_aarch64_cortex-a72.ipk",
-          "size": 12995917,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_aarch64_cortex-a72.ipk",
-          "updated_at": "2026-12-28T02:36:39Z"
+          "name": "ghostlane_1.0.560_aarch64_cortex-a72.ipk",
+          "size": 13090781,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_aarch64_cortex-a72.ipk",
+          "updated_at": "2026-12-29T10:05:04Z"
         },
         {
-          "name": "ghostlane_1.0.558_aarch64_cortex-a76.apk",
-          "size": 13069508,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_aarch64_cortex-a76.apk",
-          "updated_at": "2026-12-28T02:36:42Z"
+          "name": "ghostlane_1.0.560_aarch64_cortex-a76.apk",
+          "size": 13167871,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_aarch64_cortex-a76.apk",
+          "updated_at": "2026-12-29T10:05:06Z"
         },
         {
-          "name": "ghostlane_1.0.558_aarch64_cortex-a76.ipk",
-          "size": 12995918,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_aarch64_cortex-a76.ipk",
-          "updated_at": "2026-12-28T02:36:44Z"
+          "name": "ghostlane_1.0.560_aarch64_cortex-a76.ipk",
+          "size": 13090779,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_aarch64_cortex-a76.ipk",
+          "updated_at": "2026-12-29T10:05:09Z"
         },
         {
-          "name": "ghostlane_1.0.558_aarch64_generic.apk",
-          "size": 13069486,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_aarch64_generic.apk",
-          "updated_at": "2026-12-28T02:36:59Z"
+          "name": "ghostlane_1.0.560_aarch64_generic.apk",
+          "size": 13167865,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_aarch64_generic.apk",
+          "updated_at": "2026-12-29T10:05:13Z"
         },
         {
-          "name": "ghostlane_1.0.558_aarch64_generic.ipk",
-          "size": 12995914,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_aarch64_generic.ipk",
-          "updated_at": "2026-12-28T02:37:02Z"
+          "name": "ghostlane_1.0.560_aarch64_generic.ipk",
+          "size": 13090780,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_aarch64_generic.ipk",
+          "updated_at": "2026-12-29T10:05:15Z"
         },
         {
-          "name": "ghostlane_1.0.558_mipsel_24kc.apk",
-          "size": 12143053,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_mipsel_24kc.apk",
-          "updated_at": "2026-12-28T02:37:21Z"
+          "name": "ghostlane_1.0.560_mipsel_24kc.apk",
+          "size": 12238098,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_mipsel_24kc.apk",
+          "updated_at": "2026-12-29T10:06:03Z"
         },
         {
-          "name": "ghostlane_1.0.558_mipsel_24kc.ipk",
-          "size": 12131922,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_mipsel_24kc.ipk",
-          "updated_at": "2026-12-28T02:37:35Z"
+          "name": "ghostlane_1.0.560_mipsel_24kc.ipk",
+          "size": 12229150,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_mipsel_24kc.ipk",
+          "updated_at": "2026-12-29T10:06:05Z"
         },
         {
-          "name": "ghostlane_1.0.558_mipsel_74kc.apk",
-          "size": 12143053,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_mipsel_74kc.apk",
-          "updated_at": "2026-12-28T02:37:38Z"
+          "name": "ghostlane_1.0.560_mipsel_74kc.apk",
+          "size": 12238097,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_mipsel_74kc.apk",
+          "updated_at": "2026-12-29T10:06:07Z"
         },
         {
-          "name": "ghostlane_1.0.558_mipsel_74kc.ipk",
-          "size": 12131923,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/ghostlane_1.0.558_mipsel_74kc.ipk",
-          "updated_at": "2026-12-28T02:37:41Z"
+          "name": "ghostlane_1.0.560_mipsel_74kc.ipk",
+          "size": 12229153,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/ghostlane_1.0.560_mipsel_74kc.ipk",
+          "updated_at": "2026-12-29T10:06:10Z"
         },
         {
           "name": "install.sh",
-          "size": 10491,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/install.sh",
-          "updated_at": "2026-12-28T02:35:39Z"
+          "size": 10971,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/install.sh",
+          "updated_at": "2026-12-29T10:04:31Z"
         },
         {
           "name": "libghostlane_core.so",
-          "size": 70767216,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/libghostlane_core.so",
-          "updated_at": "2026-12-28T02:33:11Z"
+          "size": 71245112,
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/libghostlane_core.so",
+          "updated_at": "2026-12-29T10:03:27Z"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 6238,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/SHA256SUMS.txt",
-          "updated_at": "2026-12-28T02:39:31Z"
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/SHA256SUMS.txt",
+          "updated_at": "2026-12-29T10:09:11Z"
         },
         {
           "name": "SHA256SUMS.txt.sig",
           "size": 64,
-          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.558/SHA256SUMS.txt.sig",
-          "updated_at": "2026-12-28T02:39:32Z"
+          "url": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.560/SHA256SUMS.txt.sig",
+          "updated_at": "2026-12-29T10:09:13Z"
         }
       ],
       "icon": "apps/Ghostlane/icon.png",
@@ -3447,7 +3447,7 @@
       },
       {
         "name": "Apps-part3of15.zip",
-        "size": 1681465908,
+        "size": 1692207302,
         "apps": [
           "NekoBox",
           "Hiddify",
@@ -3505,7 +3505,7 @@
       },
       {
         "name": "Apps-part9of15.zip",
-        "size": 1987699583,
+        "size": 1983547366,
         "apps": [
           "OpenFlux App",
           "Ghostlane"
@@ -3514,7 +3514,7 @@
       },
       {
         "name": "Apps-part10of15.zip",
-        "size": 1464263648,
+        "size": 1478797223,
         "apps": [
           "Ghostlane",
           "LetsTune",
@@ -3575,5 +3575,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-28T14:11:46Z"
+  "updated_at": "2026-12-29T13:29:37Z"
 }
