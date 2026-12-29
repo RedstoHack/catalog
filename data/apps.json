@@ -1915,34 +1915,34 @@
       "repo": "ttrroyy/RawlineMobile",
       "repo_url": "https://github.com/ttrroyy/RawlineMobile",
       "description": "RawlineMobile: клиент sing-box/Xray для Android с поддержкой MRTT, qWDTT, WDTT Plus, CSQTT, FreeTurn, olcRTC, OpenFlux, DNS-туннелей и S3 Bypass",
-      "version": "rawline-1.2.8",
-      "release_title": "RawlineMobile 1.2.8",
-      "published_at": "2026-12-28T11:17:53Z",
-      "release_url": "https://github.com/ttrroyy/RawlineMobile/releases/tag/rawline-1.2.8",
+      "version": "rawline-1.2.9",
+      "release_title": "RawlineMobile 1.2.9",
+      "published_at": "2026-12-29T21:37:30Z",
+      "release_url": "https://github.com/ttrroyy/RawlineMobile/releases/tag/rawline-1.2.9",
       "assets": [
         {
-          "name": "RawlineMobile-1.2.8-arm64-v8a.apk",
-          "size": 175218463,
-          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.8/RawlineMobile-1.2.8-arm64-v8a.apk",
-          "updated_at": "2026-12-28T11:16:35Z"
+          "name": "RawlineMobile-1.2.9-arm64-v8a.apk",
+          "size": 177776541,
+          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.9/RawlineMobile-1.2.9-arm64-v8a.apk",
+          "updated_at": "2026-12-29T21:37:03Z"
         },
         {
-          "name": "RawlineMobile-1.2.8-armeabi-v7a.apk",
-          "size": 176008673,
-          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.8/RawlineMobile-1.2.8-armeabi-v7a.apk",
-          "updated_at": "2026-12-28T11:16:24Z"
+          "name": "RawlineMobile-1.2.9-armeabi-v7a.apk",
+          "size": 178604599,
+          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.9/RawlineMobile-1.2.9-armeabi-v7a.apk",
+          "updated_at": "2026-12-29T21:37:03Z"
         },
         {
-          "name": "RawlineMobile-1.2.8-universal.apk",
-          "size": 494800994,
-          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.8/RawlineMobile-1.2.8-universal.apk",
-          "updated_at": "2026-12-28T11:17:52Z"
+          "name": "RawlineMobile-1.2.9-universal.apk",
+          "size": 502616948,
+          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.9/RawlineMobile-1.2.9-universal.apk",
+          "updated_at": "2026-12-29T21:37:28Z"
         },
         {
-          "name": "RawlineMobile-1.2.8-x86_64.apk",
-          "size": 187203596,
-          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.8/RawlineMobile-1.2.8-x86_64.apk",
-          "updated_at": "2026-12-28T11:16:49Z"
+          "name": "RawlineMobile-1.2.9-x86_64.apk",
+          "size": 189982538,
+          "url": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.9/RawlineMobile-1.2.9-x86_64.apk",
+          "updated_at": "2026-12-29T21:37:04Z"
         }
       ],
       "icon": "apps/Rawline Mobile/icon.png",
@@ -2573,82 +2573,82 @@
       "repo": "ttrroyy/MRTT",
       "repo_url": "https://github.com/ttrroyy/MRTT",
       "description": "Туннель через TURN-серверы звонков VK и MAX: Android-клиент и сервер",
-      "version": "v2.7",
-      "release_title": "MRTT 2.7",
-      "published_at": "2026-12-27T07:03:57Z",
-      "release_url": "https://github.com/ttrroyy/MRTT/releases/tag/v2.7",
+      "version": "v2.8",
+      "release_title": "MRTT 2.8",
+      "published_at": "2026-12-29T19:11:19Z",
+      "release_url": "https://github.com/ttrroyy/MRTT/releases/tag/v2.8",
       "assets": [
         {
           "name": "MRTT-arm64-v8a.apk",
-          "size": 57135998,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/MRTT-arm64-v8a.apk",
-          "updated_at": "2026-12-27T07:03:30Z"
+          "size": 57337207,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/MRTT-arm64-v8a.apk",
+          "updated_at": "2026-12-29T19:15:45Z"
         },
         {
           "name": "MRTT-armeabi-v7a.apk",
-          "size": 57487977,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/MRTT-armeabi-v7a.apk",
-          "updated_at": "2026-12-27T07:03:24Z"
+          "size": 57689025,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/MRTT-armeabi-v7a.apk",
+          "updated_at": "2026-12-29T19:15:47Z"
         },
         {
           "name": "mrtt-panel-install.sh",
           "size": 7378,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt-panel-install.sh",
-          "updated_at": "2026-12-27T07:03:30Z"
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/mrtt-panel-install.sh",
+          "updated_at": "2026-12-29T19:15:27Z"
         },
         {
           "name": "mrtt-panel-linux-amd64",
-          "size": 46567586,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt-panel-linux-amd64",
-          "updated_at": "2026-12-27T07:03:27Z"
+          "size": 46686370,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/mrtt-panel-linux-amd64",
+          "updated_at": "2026-12-29T19:15:51Z"
         },
         {
           "name": "mrtt-panel-linux-arm64",
-          "size": 45875362,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt-panel-linux-arm64",
-          "updated_at": "2026-12-27T07:03:33Z"
+          "size": 46006434,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/mrtt-panel-linux-arm64",
+          "updated_at": "2026-12-29T19:16:09Z"
         },
         {
           "name": "mrtt-panel-linux-armv7",
-          "size": 46137506,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt-panel-linux-armv7",
-          "updated_at": "2026-12-27T07:03:36Z"
+          "size": 46268578,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/mrtt-panel-linux-armv7",
+          "updated_at": "2026-12-29T19:15:56Z"
         },
         {
           "name": "mrtt-panel-SHA256SUMS.txt",
           "size": 355,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt-panel-SHA256SUMS.txt",
-          "updated_at": "2026-12-27T07:03:31Z"
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/mrtt-panel-SHA256SUMS.txt",
+          "updated_at": "2026-12-29T19:15:24Z"
         },
         {
           "name": "MRTT-universal.apk",
-          "size": 75206703,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/MRTT-universal.apk",
-          "updated_at": "2026-12-27T07:03:28Z"
+          "size": 75488456,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/MRTT-universal.apk",
+          "updated_at": "2026-12-29T19:15:49Z"
         },
         {
           "name": "MRTT-x86_64.apk",
-          "size": 57812509,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/MRTT-x86_64.apk",
-          "updated_at": "2026-12-27T07:03:23Z"
+          "size": 58014871,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/MRTT-x86_64.apk",
+          "updated_at": "2026-12-29T19:15:46Z"
         },
         {
-          "name": "mrtt_server-v2.7.tar.gz",
-          "size": 36949331,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt_server-v2.7.tar.gz",
-          "updated_at": "2026-12-27T07:03:10Z"
+          "name": "mrtt_server-v2.8.tar.gz",
+          "size": 36969043,
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/mrtt_server-v2.8.tar.gz",
+          "updated_at": "2026-12-29T19:11:18Z"
         },
         {
-          "name": "mrtt_server-v2.7.tar.gz.sha256",
+          "name": "mrtt_server-v2.8.tar.gz.sha256",
           "size": 90,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/mrtt_server-v2.7.tar.gz.sha256",
-          "updated_at": "2026-12-27T07:03:13Z"
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/mrtt_server-v2.8.tar.gz.sha256",
+          "updated_at": "2026-12-29T19:11:16Z"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 347,
-          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.7/SHA256SUMS.txt",
-          "updated_at": "2026-12-27T07:02:57Z"
+          "url": "https://github.com/ttrroyy/MRTT/releases/download/v2.8/SHA256SUMS.txt",
+          "updated_at": "2026-12-29T19:15:22Z"
         }
       ],
       "icon": "apps/MRTT/icon.png",
@@ -2752,64 +2752,64 @@
       "repo": "telegramdesktop/tdesktop",
       "repo_url": "https://github.com/telegramdesktop/tdesktop",
       "description": "Telegram Desktop messaging app",
-      "version": "v7.5.4",
-      "release_title": "v 7.5.4",
-      "published_at": "2026-12-22T10:12:34Z",
-      "release_url": "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.5.4",
+      "version": "v7.6.0",
+      "release_title": "v 7.6.0",
+      "published_at": "2026-12-29T20:12:04Z",
+      "release_url": "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.6.0",
       "assets": [
         {
-          "name": "td-portable-win-arm-7.5.4.zip",
-          "size": 85476947,
-          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-portable-win-arm-7.5.4.zip",
-          "updated_at": "2026-12-22T10:33:00Z"
+          "name": "td-portable-win-arm-7.6.0.zip",
+          "size": 86547819,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.6.0/td-portable-win-arm-7.6.0.zip",
+          "updated_at": "2026-12-29T20:29:24Z"
         },
         {
-          "name": "td-portable-win-x64-7.5.4.zip",
-          "size": 92540611,
-          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-portable-win-x64-7.5.4.zip",
-          "updated_at": "2026-12-22T10:29:06Z"
+          "name": "td-portable-win-x64-7.6.0.zip",
+          "size": 93594532,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.6.0/td-portable-win-x64-7.6.0.zip",
+          "updated_at": "2026-12-29T20:25:01Z"
         },
         {
-          "name": "td-portable-win-x86-7.5.4.zip",
-          "size": 83551416,
-          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-portable-win-x86-7.5.4.zip",
-          "updated_at": "2026-12-22T10:25:04Z"
+          "name": "td-portable-win-x86-7.6.0.zip",
+          "size": 84496569,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.6.0/td-portable-win-x86-7.6.0.zip",
+          "updated_at": "2026-12-29T20:21:05Z"
         },
         {
-          "name": "td-setup-linux-x64-7.5.4.tar.xz",
-          "size": 96282316,
-          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-linux-x64-7.5.4.tar.xz",
-          "updated_at": "2026-12-22T10:42:14Z"
+          "name": "td-setup-linux-x64-7.6.0.tar.xz",
+          "size": 97387800,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.6.0/td-setup-linux-x64-7.6.0.tar.xz",
+          "updated_at": "2026-12-29T20:36:19Z"
         },
         {
-          "name": "td-setup-mac-7.5.4.dmg",
-          "size": 194776904,
-          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-mac-7.5.4.dmg",
-          "updated_at": "2026-12-22T10:39:32Z"
+          "name": "td-setup-mac-7.6.0.dmg",
+          "size": 194543372,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.6.0/td-setup-mac-7.6.0.dmg",
+          "updated_at": "2026-12-29T20:33:53Z"
         },
         {
-          "name": "td-setup-win-arm-7.5.4.exe",
-          "size": 63815880,
-          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-arm-7.5.4.exe",
-          "updated_at": "2026-12-22T10:30:37Z"
+          "name": "td-setup-win-arm-7.6.0.exe",
+          "size": 64467464,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.6.0/td-setup-win-arm-7.6.0.exe",
+          "updated_at": "2026-12-29T20:27:14Z"
         },
         {
-          "name": "td-setup-win-x64-7.5.4.exe",
-          "size": 70837512,
-          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x64-7.5.4.exe",
-          "updated_at": "2026-12-22T10:26:56Z"
+          "name": "td-setup-win-x64-7.6.0.exe",
+          "size": 71542088,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.6.0/td-setup-win-x64-7.6.0.exe",
+          "updated_at": "2026-12-29T20:22:49Z"
         },
         {
-          "name": "td-setup-win-x86-7.5.4.exe",
-          "size": 64741640,
-          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x86-7.5.4.exe",
-          "updated_at": "2026-12-22T10:23:07Z"
+          "name": "td-setup-win-x86-7.6.0.exe",
+          "size": 65377824,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.6.0/td-setup-win-x86-7.6.0.exe",
+          "updated_at": "2026-12-29T20:19:06Z"
         },
         {
-          "name": "tdesktop-7.5.4-full.tar.gz",
-          "size": 154750663,
-          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/tdesktop-7.5.4-full.tar.gz",
-          "updated_at": "2026-12-22T10:21:11Z"
+          "name": "tdesktop-7.6.0-full.tar.gz",
+          "size": 155033601,
+          "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.6.0/tdesktop-7.6.0-full.tar.gz",
+          "updated_at": "2026-12-29T20:16:42Z"
         }
       ],
       "icon": "apps/Telegram Desktop/icon.png",
@@ -3495,7 +3495,7 @@
       },
       {
         "name": "Apps-part8of15.zip",
-        "size": 1931108069,
+        "size": 1946856969,
         "apps": [
           "Rawline",
           "Rawline Mobile",
@@ -3514,7 +3514,7 @@
       },
       {
         "name": "Apps-part10of15.zip",
-        "size": 1478797223,
+        "size": 1480084235,
         "apps": [
           "Ghostlane",
           "LetsTune",
@@ -3526,7 +3526,7 @@
       },
       {
         "name": "Apps-part11of15.zip",
-        "size": 1849628743,
+        "size": 1855845923,
         "apps": [
           "Olcbox",
           "Telegram Desktop"
@@ -3575,5 +3575,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-29T13:29:37Z"
+  "updated_at": "2026-12-29T21:52:42Z"
 }
