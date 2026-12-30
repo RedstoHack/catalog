@@ -2064,7 +2064,7 @@
       "category": "communication",
       "repo": "ghostlane-project/ghostlane",
       "repo_url": "https://github.com/ghostlane-project/ghostlane",
-      "description": "A VPN client that hides the tunnel inside a WebRTC video call. olcRTC, plus Reality, Hysteria2 and XHTTP. Kotlin Multiplatform — Android, iOS, macOS, Windows, Linux.",
+      "description": "VPN-клиент с открытым кодом для Android, iPhone, Windows, macOS, Linux и роутеров. Туннель внутри видеозвонка (olcRTC), WebTunnel, VLESS Reality, XHTTP, Hysteria2, Trojan, Shadowsocks, VMess. / Open-source VPN client: a tunnel inside a video call.",
       "version": "v1.0.560",
       "release_title": "Ghostlane 1.0.560",
       "published_at": "2026-12-29T10:09:16Z",
@@ -3575,5 +3575,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-29T21:52:42Z"
+  "updated_at": "2026-12-30T05:04:46Z"
 }
