@@ -2816,28 +2816,28 @@
       "repo": "AyuGram/AyuGramDesktop",
       "repo_url": "https://github.com/AyuGram/AyuGramDesktop",
       "description": "Desktop Telegram client with good customization and Ghost mode.",
-      "version": "v7.2.9",
-      "release_title": "v7.2.9",
-      "published_at": "2026-10-05T05:55:27Z",
-      "release_url": "https://github.com/AyuGram/AyuGramDesktop/releases/tag/v7.2.9",
+      "version": "v7.6.0",
+      "release_title": "v7.6.0",
+      "published_at": "2026-12-31T16:25:42Z",
+      "release_url": "https://github.com/AyuGram/AyuGramDesktop/releases/tag/v7.6.0",
       "assets": [
         {
           "name": "AyuGram.dmg",
-          "size": 183126508,
-          "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.2.9/AyuGram.dmg",
-          "updated_at": "2026-10-05T06:04:21Z"
+          "size": 235134286,
+          "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.6.0/AyuGram.dmg",
+          "updated_at": "2026-12-31T14:17:42Z"
         },
         {
           "name": "AyuGram.zip",
-          "size": 76067736,
-          "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.2.9/AyuGram.zip",
-          "updated_at": "2026-10-05T05:46:16Z"
+          "size": 101168918,
+          "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.6.0/AyuGram.zip",
+          "updated_at": "2026-12-31T14:56:16Z"
         },
         {
-          "name": "AyuGramDesktop-7.2.9-full.tar.gz",
-          "size": 85443548,
-          "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.2.9/AyuGramDesktop-7.2.9-full.tar.gz",
-          "updated_at": "2026-10-05T05:54:21Z"
+          "name": "AyuGramDesktop-7.6.0-full.tar.gz",
+          "size": 168073737,
+          "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.6.0/AyuGramDesktop-7.6.0-full.tar.gz",
+          "updated_at": "2026-12-31T14:20:51Z"
         }
       ],
       "icon": "apps/AyuGram Desktop/icon.png",
@@ -3529,7 +3529,7 @@
       },
       {
         "name": "Apps-part12of15.zip",
-        "size": 1883005409,
+        "size": 1937035424,
         "apps": [
           "AyuGram Desktop",
           "Session",
@@ -3539,7 +3539,7 @@
       },
       {
         "name": "Apps-part13of15.zip",
-        "size": 1752254356,
+        "size": 1857963490,
         "apps": [
           "SimpleX Chat"
         ],
@@ -3569,5 +3569,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-31T13:11:14Z"
+  "updated_at": "2026-12-31T21:22:45Z"
 }
