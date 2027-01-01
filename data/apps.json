@@ -1210,124 +1210,136 @@
       "repo": "hiddify/hiddify-app",
       "repo_url": "https://github.com/hiddify/hiddify-app",
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
-      "version": "v5.9.15",
-      "release_title": "v5.9.15",
-      "published_at": "2026-11-19T07:44:59Z",
-      "release_url": "https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15",
+      "version": "v6.4.0",
+      "release_title": "v6.4.0",
+      "published_at": "2026-12-31T23:39:21Z",
+      "release_url": "https://github.com/hiddify/hiddify-app/releases/tag/v6.4.0",
       "assets": [
         {
           "name": "Hiddify-Android-arm64.apk",
-          "size": 67260345,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-arm64.apk",
-          "updated_at": "2026-11-19T07:45:07Z"
+          "size": 68624564,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-arm64.apk",
+          "updated_at": "2026-12-31T23:39:38Z"
         },
         {
           "name": "Hiddify-Android-arm7.apk",
-          "size": 65520115,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-arm7.apk",
-          "updated_at": "2026-11-19T07:45:07Z"
+          "size": 70055060,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-arm7.apk",
+          "updated_at": "2026-12-31T23:39:27Z"
         },
         {
           "name": "Hiddify-Android-universal.apk",
-          "size": 187973042,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-universal.apk",
-          "updated_at": "2026-11-19T07:45:14Z"
+          "size": 192368318,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-universal.apk",
+          "updated_at": "2026-12-31T23:39:46Z"
         },
         {
           "name": "Hiddify-Android-x86_64.apk",
-          "size": 70429596,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-x86_64.apk",
-          "updated_at": "2026-11-19T07:45:08Z"
+          "size": 72049970,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-x86_64.apk",
+          "updated_at": "2026-12-31T23:39:38Z"
         },
         {
           "name": "Hiddify-Debian-arm64.deb",
-          "size": 54700510,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Debian-arm64.deb",
-          "updated_at": "2026-11-19T07:45:05Z"
+          "size": 52724924,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Debian-arm64.deb",
+          "updated_at": "2026-12-31T23:39:44Z"
         },
         {
           "name": "Hiddify-Debian-x64.deb",
-          "size": 57827856,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Debian-x64.deb",
-          "updated_at": "2026-11-19T07:45:07Z"
+          "size": 55910926,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Debian-x64.deb",
+          "updated_at": "2026-12-31T23:39:25Z"
         },
         {
           "name": "Hiddify-iOS.ipa",
-          "size": 117699653,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa",
-          "updated_at": "2026-11-19T07:45:08Z"
+          "size": 129194803,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-iOS.ipa",
+          "updated_at": "2026-12-31T23:39:42Z"
         },
         {
           "name": "Hiddify-Linux-arm64.AppImage",
-          "size": 69876232,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-arm64.AppImage",
-          "updated_at": "2026-11-19T07:45:07Z"
+          "size": 69339656,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-arm64.AppImage",
+          "updated_at": "2026-12-31T23:39:25Z"
         },
         {
           "name": "Hiddify-Linux-arm64.AppImage.tar.gz",
-          "size": 69307104,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-arm64.AppImage.tar.gz",
-          "updated_at": "2026-11-19T07:45:07Z"
+          "size": 68748644,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-arm64.AppImage.tar.gz",
+          "updated_at": "2026-12-31T23:39:28Z"
+        },
+        {
+          "name": "Hiddify-Linux-arm64.AppImage.zsync",
+          "size": 237233,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-arm64.AppImage.zsync",
+          "updated_at": "2026-12-31T23:39:26Z"
         },
         {
           "name": "Hiddify-Linux-x64.AppImage",
-          "size": 73644536,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-x64.AppImage",
-          "updated_at": "2026-11-19T07:45:06Z"
+          "size": 74164728,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-x64.AppImage",
+          "updated_at": "2026-12-31T23:39:34Z"
         },
         {
           "name": "Hiddify-Linux-x64.AppImage.tar.gz",
-          "size": 73069200,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-x64.AppImage.tar.gz",
-          "updated_at": "2026-11-19T07:45:07Z"
+          "size": 73569795,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-x64.AppImage.tar.gz",
+          "updated_at": "2026-12-31T23:39:40Z"
+        },
+        {
+          "name": "Hiddify-Linux-x64.AppImage.zsync",
+          "size": 253721,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-x64.AppImage.zsync",
+          "updated_at": "2026-12-31T23:39:28Z"
         },
         {
           "name": "Hiddify-MacOS-Installer.pkg",
-          "size": 125540614,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-MacOS-Installer.pkg",
-          "updated_at": "2026-11-19T07:45:08Z"
+          "size": 139302137,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-MacOS-Installer.pkg",
+          "updated_at": "2026-12-31T23:39:33Z"
         },
         {
           "name": "Hiddify-MacOS.dmg",
-          "size": 125188029,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-MacOS.dmg",
-          "updated_at": "2026-11-19T07:45:09Z"
+          "size": 138736918,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-MacOS.dmg",
+          "updated_at": "2026-12-31T23:39:42Z"
         },
         {
           "name": "Hiddify-rpm-arm64.rpm",
-          "size": 65180452,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-rpm-arm64.rpm",
-          "updated_at": "2026-11-19T07:45:07Z"
+          "size": 68410986,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-rpm-arm64.rpm",
+          "updated_at": "2026-12-31T23:39:51Z"
         },
         {
           "name": "Hiddify-rpm-x64.rpm",
-          "size": 68637690,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-rpm-x64.rpm",
-          "updated_at": "2026-11-19T07:45:07Z"
+          "size": 71719488,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-rpm-x64.rpm",
+          "updated_at": "2026-12-31T23:39:52Z"
         },
         {
           "name": "Hiddify-Windows-Portable-x64.zip",
-          "size": 70480719,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Portable-x64.zip",
-          "updated_at": "2026-11-19T07:45:06Z"
+          "size": 72763931,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Portable-x64.zip",
+          "updated_at": "2026-12-31T23:39:36Z"
         },
         {
           "name": "Hiddify-Windows-Setup-x64.exe",
-          "size": 51208848,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Setup-x64.exe",
-          "updated_at": "2026-11-19T07:45:06Z"
+          "size": 54793704,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Setup-x64.exe",
+          "updated_at": "2026-12-31T23:39:55Z"
         },
         {
           "name": "Hiddify-Windows-Setup-x64.Msix",
-          "size": 71786050,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Setup-x64.Msix",
-          "updated_at": "2026-11-20T12:32:59Z"
+          "size": 77574535,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Setup-x64.Msix",
+          "updated_at": "2026-12-31T23:39:37Z"
         },
         {
           "name": "install.sh",
-          "size": 13740,
-          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/install.sh",
-          "updated_at": "2026-11-19T07:45:02Z"
+          "size": 21143,
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/install.sh",
+          "updated_at": "2026-12-31T23:39:41Z"
         }
       ],
       "icon": "apps/Hiddify/icon.png",
@@ -1340,40 +1352,40 @@
       "repo": "throneproj/ThroneForAndroid",
       "repo_url": "https://github.com/throneproj/ThroneForAndroid",
       "description": "Android GUI proxy utility (Empowered by sing-box)",
-      "version": "v2.2.0",
-      "release_title": "v2.2.0",
-      "published_at": "2026-12-29T11:19:48Z",
-      "release_url": "https://github.com/throneproj/ThroneForAndroid/releases/tag/v2.2.0",
+      "version": "v2.2.2",
+      "release_title": "v2.2.2",
+      "published_at": "2027-01-01T02:38:36Z",
+      "release_url": "https://github.com/throneproj/ThroneForAndroid/releases/tag/v2.2.2",
       "assets": [
         {
           "name": "SHA256SUMS",
           "size": 278,
-          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.0/SHA256SUMS",
-          "updated_at": "2026-12-29T11:19:30Z"
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.2/SHA256SUMS",
+          "updated_at": "2027-01-01T02:38:19Z"
         },
         {
-          "name": "Throne-2.2.0-arm64-v8a.apk",
-          "size": 46921166,
-          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.0/Throne-2.2.0-arm64-v8a.apk",
-          "updated_at": "2026-12-29T11:19:46Z"
+          "name": "Throne-2.2.2-arm64-v8a.apk",
+          "size": 46990549,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.2/Throne-2.2.2-arm64-v8a.apk",
+          "updated_at": "2027-01-01T02:38:35Z"
         },
         {
-          "name": "Throne-2.2.0-armeabi-v7a.apk",
-          "size": 47417428,
-          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.0/Throne-2.2.0-armeabi-v7a.apk",
-          "updated_at": "2026-12-29T11:19:33Z"
+          "name": "Throne-2.2.2-armeabi-v7a.apk",
+          "size": 47485295,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.2/Throne-2.2.2-armeabi-v7a.apk",
+          "updated_at": "2027-01-01T02:38:21Z"
         },
         {
-          "name": "Throne-2.2.0-x86_64.apk",
-          "size": 49599191,
-          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.0/Throne-2.2.0-x86_64.apk",
-          "updated_at": "2026-12-29T11:19:34Z"
+          "name": "Throne-2.2.2-x86_64.apk",
+          "size": 49672978,
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.2/Throne-2.2.2-x86_64.apk",
+          "updated_at": "2027-01-01T02:38:32Z"
         },
         {
           "name": "throne-update.json",
           "size": 834,
-          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.0/throne-update.json",
-          "updated_at": "2026-12-29T11:19:30Z"
+          "url": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.2/throne-update.json",
+          "updated_at": "2027-01-01T02:38:19Z"
         }
       ],
       "icon": "apps/Throne/icon.png",
@@ -3441,7 +3453,7 @@
       },
       {
         "name": "Apps-part3of15.zip",
-        "size": 1692207302,
+        "size": 1757639506,
         "apps": [
           "NekoBox",
           "Hiddify",
@@ -3569,5 +3581,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-31T21:22:45Z"
+  "updated_at": "2027-01-01T05:41:03Z"
 }
