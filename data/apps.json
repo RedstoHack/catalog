@@ -1331,9 +1331,9 @@
         },
         {
           "name": "Hiddify-Windows-Setup-x64.Msix",
-          "size": 78103419,
+          "size": 78111034,
           "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Windows-Setup-x64.Msix",
-          "updated_at": "2027-01-02T00:17:53Z"
+          "updated_at": "2027-01-02T10:12:01Z"
         },
         {
           "name": "install.sh",
@@ -1521,46 +1521,46 @@
       "repo": "wgtunnel/android",
       "repo_url": "https://github.com/wgtunnel/android",
       "description": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
-      "version": "5.14.0",
-      "release_title": "5.14.0",
-      "published_at": "2026-12-16T08:18:59Z",
-      "release_url": "https://github.com/wgtunnel/android/releases/tag/5.14.0",
+      "version": "5.15.0",
+      "release_title": "5.15.0",
+      "published_at": "2027-01-02T06:24:05Z",
+      "release_url": "https://github.com/wgtunnel/android/releases/tag/5.15.0",
       "assets": [
         {
-          "name": "wgtunnel-fdroid-v5.14.0-arm64.apk",
-          "size": 19855474,
-          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-fdroid-v5.14.0-arm64.apk",
-          "updated_at": "2026-12-16T08:18:54Z"
+          "name": "wgtunnel-fdroid-v5.15.0-arm64.apk",
+          "size": 21229385,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.15.0/wgtunnel-fdroid-v5.15.0-arm64.apk",
+          "updated_at": "2027-01-02T06:24:01Z"
         },
         {
-          "name": "wgtunnel-fdroid-v5.14.0-armv7.apk",
-          "size": 19395302,
-          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-fdroid-v5.14.0-armv7.apk",
-          "updated_at": "2026-12-16T08:18:55Z"
+          "name": "wgtunnel-fdroid-v5.15.0-armv7.apk",
+          "size": 20736445,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.15.0/wgtunnel-fdroid-v5.15.0-armv7.apk",
+          "updated_at": "2027-01-02T06:24:01Z"
         },
         {
-          "name": "wgtunnel-fdroid-v5.14.0.apk",
-          "size": 57704415,
-          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-fdroid-v5.14.0.apk",
-          "updated_at": "2026-12-16T08:18:56Z"
+          "name": "wgtunnel-fdroid-v5.15.0.apk",
+          "size": 59750070,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.15.0/wgtunnel-fdroid-v5.15.0.apk",
+          "updated_at": "2027-01-02T06:24:02Z"
         },
         {
-          "name": "wgtunnel-standalone-v5.14.0-arm64.apk",
-          "size": 19878066,
-          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-standalone-v5.14.0-arm64.apk",
-          "updated_at": "2026-12-16T08:18:54Z"
+          "name": "wgtunnel-standalone-v5.15.0-arm64.apk",
+          "size": 21256361,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.15.0/wgtunnel-standalone-v5.15.0-arm64.apk",
+          "updated_at": "2027-01-02T06:24:01Z"
         },
         {
-          "name": "wgtunnel-standalone-v5.14.0-armv7.apk",
-          "size": 19417894,
-          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-standalone-v5.14.0-armv7.apk",
-          "updated_at": "2026-12-16T08:18:54Z"
+          "name": "wgtunnel-standalone-v5.15.0-armv7.apk",
+          "size": 20763421,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.15.0/wgtunnel-standalone-v5.15.0-armv7.apk",
+          "updated_at": "2027-01-02T06:24:02Z"
         },
         {
-          "name": "wgtunnel-standalone-v5.14.0.apk",
-          "size": 57727007,
-          "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-standalone-v5.14.0.apk",
-          "updated_at": "2026-12-16T08:18:59Z"
+          "name": "wgtunnel-standalone-v5.15.0.apk",
+          "size": 59777046,
+          "url": "https://github.com/wgtunnel/android/releases/download/5.15.0/wgtunnel-standalone-v5.15.0.apk",
+          "updated_at": "2027-01-02T06:24:04Z"
         }
       ],
       "icon": "apps/WG Tunnel/icon.png",
@@ -3465,7 +3465,7 @@
       },
       {
         "name": "Apps-part3of15.zip",
-        "size": 1768299105,
+        "size": 1768306720,
         "apps": [
           "NekoBox",
           "Hiddify",
@@ -3475,7 +3475,7 @@
       },
       {
         "name": "Apps-part4of15.zip",
-        "size": 1288548255,
+        "size": 1298082825,
         "apps": [
           "Karing",
           "Xray Android",
@@ -3593,5 +3593,5 @@
       }
     ]
   },
-  "updated_at": "2027-01-02T01:20:33Z"
+  "updated_at": "2027-01-02T12:10:43Z"
 }
